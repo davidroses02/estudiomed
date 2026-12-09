@@ -1,0 +1,23 @@
+{
+  "parte": "apuntes",
+  "actualizado": "2026-12-09",
+  "preguntas": [
+    {
+      "id": "ap-001",
+      "tema": "Valvulopatías",
+      "enunciado": "Mujer de 74 años, hipertensa, que consulta por disnea de esfuerzo progresiva y dos episodios de síncope al subir escaleras en el último mes. En la exploración presenta un pulso carotídeo de ascenso lento y amplitud disminuida, y un soplo sistólico eyectivo en foco aórtico irradiado a carótidas, con el segundo ruido muy disminuido. **¿Cuál es el diagnóstico más probable?**",
+      "opciones": [
+        "Miocardiopatía hipertrófica obstructiva.",
+        "Estenosis aórtica severa.",
+        "Insuficiencia mitral crónica.",
+        "Comunicación interventricular."
+      ],
+      "correcta": 2,
+      "explicacion": [
+        "Disnea, síncope de esfuerzo y angina en una paciente mayor, con pulso *parvus et tardus* y un segundo ruido muy disminuido, es el cuadro típico de la estenosis aórtica severa.",
+        "En la miocardiopatía hipertrófica obstructiva el pulso es de ascenso rápido (a veces bífido) y el soplo aumenta con la maniobra de Valsalva."
+      ],
+      "fuente": "Ejemplo de formato (no es una pregunta real del bloque)"
+    }
+  ]
+}

@@ -1,0 +1,2328 @@
+{
+ "parte": "examenes",
+ "actualizado": "2026-12-10",
+ "preguntas": [
+  {
+   "id": "ex-e19-01",
+   "tema": "Síndrome coronario crónico",
+   "enunciado": "Varón de 66 años con **angina estable en clase funcional III**. La coronariografía muestra **enfermedad de tres vasos**, con una puntuación **SYNTAX menor de 22** (complejidad anatómica baja). No es diabético. **¿Cuál es la actitud terapéutica correcta?**",
+   "opciones": [
+    "Cirugía de revascularización coronaria.",
+    "Revascularización percutánea con stents.",
+    "Tratamiento médico.",
+    "1 y 2 son correctas."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "Con una angina limitante y **enfermedad multivaso**, está indicado revascularizar. Cuando la **puntuación SYNTAX es baja (0–22)** y el paciente no es diabético, la **cirugía y el intervencionismo percutáneo ofrecen resultados similares**, y las guías recomiendan ambas opciones. La elección se hace con el **Heart Team**. Con SYNTAX intermedio o alto, o con diabetes, se prefiere la cirugía.",
+    "**1 y 2.** Las dos son correctas por separado, pero elegir solo una deja fuera la otra opción igualmente válida.",
+    "**3.** Con angina en clase III y anatomía de tres vasos, quedarse solo con el tratamiento médico deja al paciente sintomático."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 1 (la imagen original se describe en el enunciado)"
+  },
+  {
+   "id": "ex-e19-02",
+   "tema": "SCACEST e infarto",
+   "enunciado": "Varón de 57 años que llega a urgencias por **dolor retroesternal de varias horas** de evolución. El ECG muestra **elevación del ST de V1 a V5**, con ondas T altas. **¿Cuál es el diagnóstico?**",
+   "opciones": [
+    "Infarto con elevación del ST de cara anterior.",
+    "Infarto sin elevación del ST de cara inferior.",
+    "Angina inestable con cambios eléctricos.",
+    "Angina estable con cambios eléctricos."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "Dolor torácico prolongado con **elevación del ST en las precordiales (V1–V5)** es un **SCACEST de cara anterior**. La derivación con el ST elevado señala la pared afectada: V1–V4 corresponden a la cara anterior.",
+    "**2.** Hay elevación del ST, y no en II, III y aVF.",
+    "**3.** La angina inestable no tiene elevación persistente del ST.",
+    "**4.** La angina estable aparece con el esfuerzo, dura pocos minutos y no se acompaña de elevación del ST."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 2 (la imagen original se describe en el enunciado)"
+  },
+  {
+   "id": "ex-e19-03",
+   "tema": "SCACEST e infarto",
+   "enunciado": "En el paciente anterior, con un **SCACEST anterior** (elevación del ST de V1 a V5), **¿cuál es la arteria responsable más probable?**",
+   "opciones": [
+    "Arteria coronaria derecha.",
+    "Arteria circunfleja.",
+    "Arteria descendente anterior.",
+    "Arteria descendente posterior."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "La **cara anterior** (V1–V4) depende de la **descendente anterior**. Si la elevación se extiende a V5–V6, I y aVL, la oclusión suele ser proximal o hay una afectación anterolateral extensa.",
+    "**1.** La coronaria derecha irriga habitualmente la cara inferior (II, III, aVF) y el VD.",
+    "**2.** La circunfleja irriga la cara lateral (I, aVL, V5–V6).",
+    "**4.** La descendente posterior irriga la parte inferior del septo y la cara inferior."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 3"
+  },
+  {
+   "id": "ex-e19-04",
+   "tema": "SCACEST e infarto",
+   "enunciado": "Paciente con **dolor retroesternal de una hora y media** de evolución, atendido en un hospital **con sala de hemodinámica disponible**. El ECG muestra un **SCACEST**. **¿Cuál es la actitud más correcta?**",
+   "opciones": [
+    "Remitirlo a la UCI para hacer una trombólisis intravenosa.",
+    "Remitirlo a la planta de cardiología.",
+    "Llevarlo a la sala de cateterismo para hacer una angioplastia primaria.",
+    "Seriar ECG y marcadores de daño cardiaco en urgencias."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "En el SCACEST de menos de 12 horas, la reperfusión de elección es la **angioplastia primaria** si puede hacerse en **menos de 120 minutos** desde el diagnóstico. Si el hospital tiene hemodinámica, es la opción indicada.",
+    "**1.** La fibrinólisis se reserva para cuando la angioplastia no puede hacerse a tiempo.",
+    "**2.** Mandarlo a planta retrasa la reperfusión: cada minuto cuenta.",
+    "**4.** Con un ECG diagnóstico de SCACEST no hay que esperar a las troponinas."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 4 (la imagen original se describe en el enunciado)"
+  },
+  {
+   "id": "ex-e19-05",
+   "tema": "Electrocardiografía",
+   "enunciado": "ECG en ritmo sinusal con un **PR corto** y un **empastamiento inicial del QRS (onda delta)**, que ensancha el complejo. **¿Cuál es el diagnóstico?**",
+   "opciones": [
+    "Infarto inferior.",
+    "Síndrome de Wolff-Parkinson-White (preexcitación).",
+    "Hipertrofia biventricular.",
+    "Bloqueo AV de primer grado."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "**PR corto + onda delta + QRS ancho** es el patrón de **preexcitación** por una vía accesoria. Si además hay taquicardias, es un síndrome de Wolff-Parkinson-White. La onda delta puede simular ondas Q de necrosis (pseudoinfarto).",
+    "**1.** Las ondas delta negativas pueden parecer ondas Q inferiores, pero el PR corto delata la preexcitación.",
+    "**3.** La hipertrofia biventricular no acorta el PR ni produce onda delta.",
+    "**4.** En el bloqueo de primer grado el PR es **largo** (más de 200 ms)."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 5 (la imagen original se describe en el enunciado)"
+  },
+  {
+   "id": "ex-e19-06",
+   "tema": "Enfermedades del pericardio",
+   "enunciado": "Varón de 45 años, fumador, con dolor torácico epigástrico y disnea. Está intranquilo, sudoroso, con PA de 100/50 mmHg y FC de 122 lpm. El ecocardiograma transtorácico muestra un **derrame pericárdico importante**. **¿Cuál es la siguiente exploración que debe hacerse?**",
+   "opciones": [
+    "Una TC.",
+    "Medir la presión arterial en inspiración y en espiración.",
+    "Solicitar cirugía cardiaca urgente.",
+    "Ninguna: puede darse de alta."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "Ante un **derrame pericárdico** con hipotensión y taquicardia, la duda es si hay **taponamiento**. La forma más rápida de comprobarlo a pie de cama es buscar el **pulso paradójico**: una caída de la presión sistólica de **más de 10 mmHg en inspiración**.",
+    "**1.** La TC no es necesaria para valorar el compromiso hemodinámico, y trasladar a un paciente inestable es arriesgado.",
+    "**3.** El tratamiento del taponamiento es la **pericardiocentesis**, no la cirugía, salvo causas concretas.",
+    "**4.** Un paciente con derrame importante e hipotensión no puede irse de alta."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 6 (la imagen original se describe en el enunciado)"
+  },
+  {
+   "id": "ex-e19-07",
+   "tema": "Miocardiopatías y miocarditis",
+   "enunciado": "Mujer de 35 años con **dolor torácico de esfuerzo**, sin factores de riesgo. Tiene un **soplo sistólico que aumenta con la maniobra de Valsalva**, y el ECG muestra ondas Q, alteraciones de la repolarización y criterios de hipertrofia del VI. El ecocardiograma muestra una **hipertrofia septal asimétrica**. **Señale la opción FALSA:**",
+   "opciones": [
+    "Es una enfermedad hereditaria.",
+    "Se asocia a muerte súbita.",
+    "La fibrilación auricular es más frecuente en estos pacientes.",
+    "La disnea no aparecerá hasta que desarrolle disfunción sistólica del VI."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "Es una **miocardiopatía hipertrófica obstructiva**. En ella la **disnea** es el síntoma más frecuente, y se debe a la **disfunción diastólica** (un VI rígido con presiones de llenado altas) y a la obstrucción, con la función sistólica **conservada**. Por eso la opción 4 es falsa.",
+    "**1.** Es la cardiopatía hereditaria más frecuente: autosómica dominante, por mutaciones del sarcómero.",
+    "**2.** Es la causa más frecuente de muerte súbita en jóvenes deportistas.",
+    "**3.** La FA es frecuente por la dilatación de la aurícula izquierda, y se tolera mal."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 7 (la imagen original se describe en el enunciado)"
+  },
+  {
+   "id": "ex-e19-08",
+   "tema": "Tumores cardiacos",
+   "enunciado": "Mujer de 67 años con palpitaciones, disnea, **febrícula, anemia y VSG muy elevada**, con hemocultivos negativos. Se ausculta un **ruido protodiastólico** y un **soplo diastólico mitral que solo aparece en decúbito lateral izquierdo**. El ecocardiograma muestra una **masa móvil en la aurícula izquierda**. **¿Cuál es el diagnóstico más probable?**",
+   "opciones": [
+    "Gran verruga mitral.",
+    "Mixoma auricular izquierdo.",
+    "Trombo gigante en la aurícula derecha.",
+    "Cor triatriatum."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "El **mixoma** es el tumor cardiaco primario más frecuente en adultos y suele estar en la **aurícula izquierda**, anclado al septo. Da **síntomas constitucionales** (fiebre, anemia, VSG alta), embolias y una obstrucción mitral que **cambia con la postura**. El ruido protodiastólico es el «**plop tumoral**».",
+    "**1.** Una vegetación de endocarditis daría hemocultivos positivos y no obstrucción postural.",
+    "**3.** La masa está en la aurícula **izquierda**, no en la derecha.",
+    "**4.** El cor triatriatum es una membrana congénita que divide la aurícula izquierda, no una masa móvil."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 8 (la imagen original se describe en el enunciado)"
+  },
+  {
+   "id": "ex-e19-09",
+   "tema": "Insuficiencia cardiaca",
+   "enunciado": "Paciente de 72 años con **miocardiopatía dilatada idiopática**, FEVI del 32 %, insuficiencia mitral grado II/IV y disnea de pequeños esfuerzos pese a tratamiento médico óptimo. El ECG muestra un **bloqueo completo de rama izquierda** con QRS ancho. **¿Qué intervención está indicada?**",
+   "opciones": [
+    "Reparación mitral percutánea.",
+    "Reparación mitral quirúrgica.",
+    "Trasplante cardiaco.",
+    "Marcapasos de resincronización cardiaca."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "Con **IC sintomática, FEVI de 35 % o menos y bloqueo de rama izquierda** con QRS ancho, pese al tratamiento óptimo, está indicada la **resincronización cardiaca (TRC)**. Mejora los síntomas y la supervivencia, y a menudo reduce la insuficiencia mitral funcional.",
+    "**1 y 2.** La insuficiencia mitral es solo moderada (II/IV) y funcional: se corrige primero la asincronía.",
+    "**3.** Un paciente de 72 años con una opción eficaz pendiente no es candidato a trasplante en este momento."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 10 (la imagen original se describe en el enunciado)"
+  },
+  {
+   "id": "ex-e19-10",
+   "tema": "Valvulopatía mitral",
+   "enunciado": "En el ecocardiograma de una paciente, la válvula mitral está engrosada, la aurícula izquierda dilatada y el Doppler continuo transmitral muestra un **gradiente medio de 11 mmHg**, un **área por tiempo de hemipresión de 1,1 cm²** y un **flujo de regurgitación sistólico** hacia la aurícula. **¿Cuál es el diagnóstico?**",
+   "opciones": [
+    "Estenosis valvular aórtica.",
+    "Doble lesión aórtica con predominio de la insuficiencia.",
+    "Doble lesión mitral con predominio de la estenosis.",
+    "Derrame pericárdico."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "El Doppler está en la **válvula mitral**: un gradiente medio de 11 mmHg y un área de 1,1 cm² indican una **estenosis mitral importante**, y el flujo sistólico hacia la aurícula indica una **insuficiencia** asociada. Es una **doble lesión mitral con predominio de la estenosis**, típica de la cardiopatía reumática.",
+    "**1 y 2.** El estudio es de la válvula mitral, no de la aórtica.",
+    "**4.** No se describe ningún espacio libre de ecos alrededor del corazón."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 11 (la imagen original se describe en el enunciado)"
+  },
+  {
+   "id": "ex-e19-11",
+   "tema": "Valvulopatía mitral",
+   "enunciado": "En relación con el estudio anterior (doble lesión mitral reumática con predominio de la estenosis), **¿cuál de las siguientes afirmaciones es FALSA?**",
+   "opciones": [
+    "El modo M visualiza el septo, la válvula mitral y la pared posterior del VI.",
+    "El Doppler muestra una insuficiencia aórtica.",
+    "En el modo 2D se observa dilatación de la aurícula izquierda.",
+    "La válvula mitral está engrosada, con la pendiente EF disminuida."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "El Doppler continuo está colocado en la **válvula mitral** y muestra estenosis e insuficiencia **mitral**, no aórtica. Por eso la opción 2 es falsa.",
+    "**1.** El modo M a nivel mitral atraviesa el septo, la válvula mitral y la pared posterior del VI.",
+    "**3.** La estenosis mitral dilata la aurícula izquierda por la sobrecarga de presión.",
+    "**4.** En la estenosis mitral el modo M muestra velos engrosados con una **pendiente EF disminuida** (la válvula se cierra lentamente en diástole)."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 12 (la imagen original se describe en el enunciado)"
+  },
+  {
+   "id": "ex-e19-12",
+   "tema": "SCASEST",
+   "enunciado": "Varón de 64 años, hipertenso y con cardiopatía isquémica, que acude a urgencias por **dolor torácico opresivo en reposo**. En triaje tiene PA de 155/95 mmHg y saturación del 95 %. **¿Cuál es la conducta más correcta?**",
+   "opciones": [
+    "Mandarlo a la sala de espera; le avisarán para hacer pruebas.",
+    "Atenderlo en el box de emergencia vital.",
+    "Avisar al cardiólogo de guardia para que lo valore.",
+    "Hacer un ECG en menos de 10 minutos."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "Ante todo **dolor torácico sugestivo de isquemia**, el primer paso es un **ECG en menos de 10 minutos** desde el primer contacto. Ese ECG decide si es un SCACEST (reperfusión urgente) o no.",
+    "**1.** Dejarlo en la sala de espera sin ECG puede retrasar el diagnóstico de un infarto.",
+    "**2.** Está estable: no necesita el box de emergencia vital, sino un ECG inmediato.",
+    "**3.** Avisar al cardiólogo puede ser necesario, pero después del ECG."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 13"
+  },
+  {
+   "id": "ex-e19-13",
+   "tema": "SCASEST",
+   "enunciado": "**¿En qué paciente está indicada una coronariografía urgente (en menos de 2 horas)?**",
+   "opciones": [
+    "Mujer de 66 años, diabética, con un único episodio de dolor en reposo.",
+    "Varón de 77 años con dos episodios de dolor de 30 minutos sin cambios en el ECG.",
+    "Varón de 55 años con isquemia anterior extensa en una ergometría isotópica tras una semana de doble antiagregación.",
+    "Paciente de 55 años con dolor torácico refractario, disnea y saturación del 80 % pese al oxígeno, con descenso del ST anterolateral que no mejora con nitroglicerina intravenosa."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "En el SCASEST, la estrategia **invasiva inmediata (menos de 2 horas)** se reserva para el **muy alto riesgo**: inestabilidad hemodinámica o shock, **dolor refractario** al tratamiento, **insuficiencia cardiaca aguda**, arritmias malignas o complicaciones mecánicas. El paciente 4 tiene dolor refractario con insuficiencia respiratoria.",
+    "**1 y 2.** Son pacientes de riesgo que necesitan estudio, pero no inmediato.",
+    "**3.** La isquemia extensa en una prueba no invasiva indica una coronariografía **preferente**, no en menos de 2 horas."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 14"
+  },
+  {
+   "id": "ex-e19-14",
+   "tema": "Enfermedades del pericardio",
+   "enunciado": "**En la pericarditis constrictiva:**",
+   "opciones": [
+    "Siempre hay dolor precordial.",
+    "La punción pericárdica alivia los síntomas.",
+    "Hay un aumento de la presión venosa central.",
+    "El ECG muestra elevación del ST «en guirnalda»."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "En la **pericarditis constrictiva** el pericardio rígido impide el llenado: hay **presión venosa central elevada**, ingurgitación yugular con **signo de Kussmaul**, hepatomegalia, ascitis y edemas.",
+    "**1.** Habitualmente **no** duele: es un cuadro crónico de insuficiencia cardiaca derecha.",
+    "**2.** No hay derrame que evacuar: el problema es el pericardio engrosado. El tratamiento es la **pericardiectomía**.",
+    "**4.** La elevación difusa del ST es de la pericarditis **aguda**."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 15"
+  },
+  {
+   "id": "ex-e19-15",
+   "tema": "Enfermedades del pericardio",
+   "enunciado": "**¿Cuál de las siguientes medidas NO está indicada en el taponamiento cardiaco?**",
+   "opciones": [
+    "Líquidos intravenosos.",
+    "Diuréticos.",
+    "Pericardiocentesis.",
+    "Todas podrían ser útiles."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "En el taponamiento, el corazón comprimido solo se llena gracias a una **presión venosa alta**. Los **diuréticos** (y los vasodilatadores) bajan la precarga y pueden precipitar el shock: están **contraindicados**.",
+    "**1.** La expansión de volumen ayuda a mantener el llenado mientras se prepara la punción.",
+    "**3.** La pericardiocentesis es el tratamiento.",
+    "**4.** No todas son útiles: los diuréticos son perjudiciales."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 16. Se repite en otro examen recordado por alumnos"
+  },
+  {
+   "id": "ex-e19-16",
+   "tema": "Enfermedades del pericardio",
+   "enunciado": "**El dolor de la pericarditis aguda es:**",
+   "opciones": [
+    "Continuo.",
+    "De corta duración (10–15 minutos).",
+    "No varía con la tos.",
+    "No varía con la postura, pero lo desencadena el esfuerzo."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "El dolor de la pericarditis aguda es **continuo** durante horas o días, **pleurítico** (empeora con la inspiración profunda y la **tos**) y **postural**: mejora al sentarse inclinado hacia delante y empeora en decúbito.",
+    "**2.** La duración breve es propia de la angina.",
+    "**3.** Sí varía con la tos, por su componente pleurítico.",
+    "**4.** Varía con la postura y no depende del esfuerzo."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 17"
+  },
+  {
+   "id": "ex-e19-17",
+   "tema": "Enfermedades del pericardio",
+   "enunciado": "Sobre el dolor torácico de la pericarditis y el de la cardiopatía isquémica, **¿cuál de las siguientes afirmaciones es cierta?**",
+   "opciones": [
+    "El dolor de la pericarditis es continuo y varía con los cambios posturales.",
+    "El dolor de la angina inestable se exacerba con la inspiración profunda.",
+    "El dolor de la pericarditis aguda mejora con nitroglicerina sublingual.",
+    "El dolor del infarto agudo de miocardio mejora con antiinflamatorios."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "El dolor pericárdico es **continuo** y **cambia con la postura** y la respiración. El isquémico es opresivo y no varía con la postura ni con la respiración.",
+    "**2.** El dolor de la angina no es pleurítico.",
+    "**3.** La nitroglicerina alivia la angina, no la pericarditis.",
+    "**4.** Los antiinflamatorios alivian la pericarditis, no el infarto."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 18. Se repite en otro examen recordado por alumnos"
+  },
+  {
+   "id": "ex-e19-18",
+   "tema": "Taquiarritmias",
+   "enunciado": "Varón de 45 años, asintomático, al que en un reconocimiento de empresa se le detectan **extrasístoles ventriculares monomorfas frecuentes**. El ecocardiograma y la prueba de esfuerzo son normales. **¿Cuál es la actitud más adecuada?**",
+   "opciones": [
+    "No tratar por ahora y hacer una coronariografía para descartar enfermedad coronaria.",
+    "Amiodarona oral.",
+    "Propafenona o flecainida.",
+    "No precisa tratamiento farmacológico por ahora."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "Las extrasístoles ventriculares en un paciente **asintomático sin cardiopatía estructural** (eco y ergometría normales) tienen **buen pronóstico** y **no se tratan**. Lo que marca el pronóstico es la presencia de cardiopatía. Solo se tratan si dan síntomas o si la carga es muy alta y deteriora la función ventricular.",
+    "**1.** Con una ergometría normal y sin síntomas, la coronariografía no está indicada.",
+    "**2 y 3.** Los antiarrítmicos no mejoran el pronóstico y tienen efectos adversos (incluido el proarritmogénico)."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 19"
+  },
+  {
+   "id": "ex-e19-19",
+   "tema": "Taquiarritmias",
+   "enunciado": "Sobre el **mecanismo de las taquicardias**, **¿qué afirmación es cierta?**",
+   "opciones": [
+    "La taquicardia intranodal se debe a un aumento del automatismo.",
+    "El flutter auricular común se debe a actividad focal desencadenada.",
+    "Las taquicardias mediadas por una vía accesoria se deben a una reentrada.",
+    "Ninguna es correcta."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "Las taquicardias por **vía accesoria** (ortodrómica, antidrómica) son **reentradas**: el circuito usa el nodo AV en un sentido y la vía accesoria en el otro.",
+    "**1.** La intranodal también es una **reentrada**, entre la vía lenta y la rápida del nodo.",
+    "**2.** El flutter común es una **macrorreentrada** en la aurícula derecha alrededor del istmo cavotricuspídeo.",
+    "**4.** La opción 3 es correcta."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 20"
+  },
+  {
+   "id": "ex-e19-20",
+   "tema": "Taquiarritmias",
+   "enunciado": "Paciente de 68 años con un **infarto hace 8 años** que acude con malestar, sudoración y palpitaciones. El ECG muestra un **ritmo regular a 160 lpm con QRS ancho** y morfología de bloqueo de rama izquierda. **¿Cuál es el primer diagnóstico?**",
+   "opciones": [
+    "Fibrilación auricular paroxística.",
+    "Taquicardia intranodal.",
+    "Taquicardia ventricular.",
+    "Flutter auricular."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "Una **taquicardia regular de QRS ancho** en un paciente con **cardiopatía isquémica** (infarto previo) es una **taquicardia ventricular** mientras no se demuestre lo contrario. La cicatriz del infarto es el sustrato de la reentrada. Pensar en una supraventricular con aberrancia puede llevar a dar fármacos peligrosos.",
+    "**1.** La FA es irregular.",
+    "**2.** La intranodal suele tener el QRS estrecho y aparece en pacientes más jóvenes sin cardiopatía.",
+    "**4.** El flutter con bloqueo de rama es posible, pero con este antecedente lo primero es pensar en TV."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 21"
+  },
+  {
+   "id": "ex-e19-21",
+   "tema": "Taquiarritmias",
+   "enunciado": "Niño de 9 años al que en una revisión se le ausculta un soplo, y el ECG muestra claramente un **PR corto y onda delta**. Está asintomático. **¿Cuál de las afirmaciones es FALSA?**",
+   "opciones": [
+    "Necesita tratamiento para la insuficiencia cardiaca.",
+    "Necesita un ecocardiograma para descartar una inserción baja de la tricúspide.",
+    "Podría presentar episodios de taquicardia supraventricular.",
+    "Como está asintomático, en principio no precisa tratamiento."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "Una **preexcitación** en un niño asintomático **no es una insuficiencia cardiaca** y no requiere tratarla. Por eso la opción 1 es falsa.",
+    "**2.** Como tiene un soplo, hay que hacer un ecocardiograma: la **anomalía de Ebstein** (inserción baja de la tricúspide) se asocia a vías accesorias.",
+    "**3.** La vía accesoria puede dar taquicardias por reentrada.",
+    "**4.** Sin síntomas no se trata de entrada, aunque se estratifica el riesgo (y se valora la ablación según los hallazgos)."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 22"
+  },
+  {
+   "id": "ex-e19-22",
+   "tema": "Taquiarritmias",
+   "enunciado": "Mujer de 67 años, **hipertensa y diabética**, que trae un ECG de hace una semana en **fibrilación auricular**. Hoy está en ritmo sinusal. **¿Hay que anticoagularla de forma crónica?**",
+   "opciones": [
+    "Es una FA paroxística: solo hay que anticoagular cuando esté en FA.",
+    "No, porque su CHA₂DS₂-VASc es de 2.",
+    "No; basta con una antiagregación.",
+    "Su CHA₂DS₂-VASc es de 4 y hay que anticoagular."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "Con la escala CHA₂DS₂-VASc puntúan la **HTA (1)**, la **diabetes (1)**, la **edad de 65–74 años (1)** y el **sexo femenino (1)**: **4 puntos**, indicación de **anticoagulación crónica**. El riesgo embólico **no depende del tipo de FA**: la paroxística emboliza igual. Con la escala actual CHA₂DS₂-VA (guías ESC 2024, sin el sexo) tendría 3 puntos, y la indicación es la misma.",
+    "**1.** La anticoagulación no se pone y se quita según el ritmo del momento: los episodios pueden ser asintomáticos.",
+    "**2.** La puntuación está mal contada: es 4.",
+    "**3.** La antiagregación no protege de forma eficaz frente al ictus en la FA."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 23"
+  },
+  {
+   "id": "ex-e19-23",
+   "tema": "Taquiarritmias",
+   "enunciado": "Paciente de 24 años con **asma bronquial** y episodios de **taquicardia de QRS estrecho (supraventricular)**, sin cardiopatía estructural. **¿Qué fármaco está indicado para prevenir las recurrencias?**",
+   "opciones": [
+    "Propranolol.",
+    "Adrenalina.",
+    "Adenosina.",
+    "Flecainida."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "Sin cardiopatía estructural, la **flecainida** (grupo Ic) es una opción para prevenir las recurrencias de una taquicardia supraventricular. En un **asmático** se evitan los betabloqueantes. La alternativa curativa es la ablación.",
+    "**1.** El propranolol, betabloqueante no selectivo, puede desencadenar **broncoespasmo** en un asmático.",
+    "**2.** La adrenalina no es un antiarrítmico y favorecería las taquicardias.",
+    "**3.** La adenosina se usa para **terminar** un episodio agudo (y con precaución en asmáticos), no para prevenirlos: su efecto dura segundos."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 24"
+  },
+  {
+   "id": "ex-e19-24",
+   "tema": "Hipertensión pulmonar",
+   "enunciado": "En relación con la **hipertensión pulmonar**, **¿qué respuesta es correcta?**",
+   "opciones": [
+    "La causa más frecuente es la hipertensión pulmonar primaria.",
+    "Un signo de mal pronóstico es un índice cardiaco menor de 4 L/min/m².",
+    "Ante la sospecha de hipertensión pulmonar debe hacerse un ecocardiograma.",
+    "Todas son falsas."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "El **ecocardiograma** es la prueba de cribado ante la sospecha: estima la presión pulmonar con la velocidad de la insuficiencia tricúspide y valora el VD. El diagnóstico se confirma después con un cateterismo derecho.",
+    "**1.** La primaria (idiopática) es **rara**. Las causas más frecuentes son las **cardiopatías izquierdas** y las enfermedades pulmonares.",
+    "**2.** El índice cardiaco normal está en torno a 2,5–4 L/min/m². El mal pronóstico se asocia a un índice **bajo** (por debajo de 2–2,5), no por debajo de 4.",
+    "**4.** La opción 3 es correcta."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 25"
+  },
+  {
+   "id": "ex-e19-25",
+   "tema": "Insuficiencia cardiaca",
+   "enunciado": "Sobre la **insuficiencia cardiaca con FEVI preservada**, **señale la respuesta incorrecta:**",
+   "opciones": [
+    "Es más frecuente en mujeres de edad avanzada que en varones.",
+    "Los síntomas y la exploración física permiten distinguirla de la IC con FEVI reducida.",
+    "Los péptidos natriuréticos están elevados.",
+    "La FEVI es igual o mayor del 50 %."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "La clínica y la exploración de la IC con FEVI preservada y reducida son **iguales** (disnea, edemas, crepitantes). Solo la **imagen** (ecocardiograma) las distingue por la FEVI. Por eso la opción 2 es incorrecta.",
+    "**1.** Predomina en **mujeres mayores**, hipertensas, obesas, diabéticas y con FA.",
+    "**3.** Los péptidos natriuréticos están elevados y apoyan el diagnóstico.",
+    "**4.** Se define por una **FEVI de 50 % o más** con síntomas, signos y alteraciones estructurales o funcionales."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 26"
+  },
+  {
+   "id": "ex-e19-26",
+   "tema": "Miocardiopatías y miocarditis",
+   "enunciado": "**¿Cuál de los siguientes hallazgos NO se observa en la miocardiopatía restrictiva?**",
+   "opciones": [
+    "Función sistólica normal o ligeramente reducida.",
+    "Signo de Kussmaul.",
+    "Colapso mesosistólico de las sigmoideas aórticas.",
+    "Presiones de llenado izquierdas y derechas elevadas."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "El **colapso mesosistólico de las sigmoideas aórticas** es un signo ecocardiográfico de la **miocardiopatía hipertrófica obstructiva** (por la obstrucción dinámica del tracto de salida), no de la restrictiva.",
+    "**1.** En la restrictiva el problema es diastólico: la función sistólica suele estar conservada.",
+    "**2.** El signo de Kussmaul aparece por la dificultad de llenado del VD.",
+    "**4.** Ambos ventrículos son rígidos y sus presiones de llenado están elevadas."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 27"
+  },
+  {
+   "id": "ex-e19-27",
+   "tema": "Insuficiencia cardiaca",
+   "enunciado": "Paciente con **miocardiopatía dilatada isquémica**, disfunción grave del VI y **fibrilación auricular crónica**. **¿Cuál de los siguientes fármacos NO está indicado?**",
+   "opciones": [
+    "Ivabradina.",
+    "IECA.",
+    "Betabloqueantes.",
+    "Sacubitrilo/valsartán."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "La **ivabradina** baja la frecuencia inhibiendo la corriente If del **nodo sinusal**. Solo sirve en **ritmo sinusal**, con una frecuencia de 70 lpm o más. En la **FA** no tiene efecto sobre la respuesta ventricular.",
+    "**2.** Los IECA son tratamiento de base de la IC con FEVI reducida (o el ARNI en su lugar).",
+    "**3.** Los betabloqueantes mejoran el pronóstico y además controlan la frecuencia en la FA.",
+    "**4.** El sacubitrilo/valsartán es una alternativa preferente al IECA."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 28"
+  },
+  {
+   "id": "ex-e19-28",
+   "tema": "Miocardiopatías y miocarditis",
+   "enunciado": "Paciente de 35 años sin antecedentes, con **disnea de esfuerzo**. El ECG muestra ritmo sinusal con **hipertrofia del VI**. Se ausculta un **cuarto ruido** y un **soplo sistólico en foco aórtico que se irradia al precordio**. **¿Cuál es el diagnóstico de sospecha?**",
+   "opciones": [
+    "Síndrome de Lutembacher.",
+    "Coartación de aorta.",
+    "Miocardiopatía hipertrófica obstructiva.",
+    "Válvula aórtica bicúspide con regurgitación grave."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "Un adulto joven con **hipertrofia del VI**, **cuarto ruido** (VI rígido) y un **soplo sistólico** que se irradia al **precordio y no a las carótidas** sugiere una **miocardiopatía hipertrófica obstructiva**. El soplo de la estenosis aórtica sí se irradia a las carótidas.",
+    "**1.** El Lutembacher es una CIA con estenosis mitral: no da hipertrofia del VI ni soplo sistólico aórtico.",
+    "**2.** La coartación daría HTA en los brazos con pulsos femorales débiles.",
+    "**4.** La regurgitación aórtica da un soplo **diastólico**."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 29"
+  },
+  {
+   "id": "ex-e19-29",
+   "tema": "Miocardiopatías y miocarditis",
+   "enunciado": "En relación con la **miocardiopatía hipertrófica**, **señale la respuesta FALSA:**",
+   "opciones": [
+    "Hay obstrucción en el tracto de salida del VI en menos de la mitad de los pacientes.",
+    "Un 25–30 % de los pacientes tiene una respuesta anormal de la presión arterial sistólica al ejercicio.",
+    "Es una enfermedad primaria del sarcómero con herencia autosómica dominante.",
+    "En la forma obstructiva, los nitratos disminuyen el gradiente dinámico y la intensidad del soplo."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "Los **nitratos** son vasodilatadores: bajan la **precarga y la poscarga**, el VI se vacía más y la obstrucción **aumenta**. Aumentan el gradiente y el soplo, y están **contraindicados** en la forma obstructiva. Por eso la opción 4 es falsa.",
+    "**1.** La obstrucción en reposo aparece en una minoría (alrededor de un tercio), aunque más pacientes la tienen con el esfuerzo.",
+    "**2.** La respuesta anómala de la presión arterial al ejercicio aparece en un 25 % y empeora el pronóstico.",
+    "**3.** Se debe a mutaciones de proteínas del sarcómero, con herencia autosómica dominante."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 30"
+  },
+  {
+   "id": "ex-e19-30",
+   "tema": "Insuficiencia cardiaca",
+   "enunciado": "Respecto al **shock cardiogénico**, **señale la respuesta correcta:**",
+   "opciones": [
+    "El balón de contrapulsación intraaórtico está contraindicado si hay una insuficiencia aórtica grave.",
+    "Uno de los parámetros que lo definen es un índice cardiaco mayor de 2,5 L/min/m².",
+    "La presión capilar pulmonar suele ser menor de 15 mmHg.",
+    "La causa más frecuente es la endocarditis con regurgitación valvular aguda."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "El **balón de contrapulsación** se infla en **diástole** dentro de la aorta. Con una **insuficiencia aórtica grave**, empujaría más sangre de vuelta al ventrículo y empeoraría la regurgitación: está **contraindicado**. También lo está en la disección aórtica.",
+    "**2.** El shock se define con un índice cardiaco **bajo** (2,2 o menos).",
+    "**3.** En el shock cardiogénico la presión capilar está **elevada** (más de 15–18 mmHg).",
+    "**4.** La causa más frecuente es el **infarto agudo de miocardio**."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 31"
+  },
+  {
+   "id": "ex-e19-31",
+   "tema": "Insuficiencia cardiaca",
+   "enunciado": "En el tratamiento de la **insuficiencia cardiaca con FEVI reducida**:",
+   "opciones": [
+    "Los antagonistas de la aldosterona no han demostrado mejorar el pronóstico y están contraindicados con disfunción grave del VI.",
+    "La rehabilitación cardiaca es una indicación IA solo en la IC de origen isquémico.",
+    "Los betabloqueantes se indican solo si persisten los síntomas con ARA II y sacubitrilo/valsartán.",
+    "Si persisten los síntomas con IECA, betabloqueante y espironolactona en dosis óptimas, está indicado sustituir el IECA por sacubitrilo/valsartán."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "Si el paciente sigue sintomático con **IECA, betabloqueante y antagonista mineralocorticoide**, está indicado **cambiar el IECA por sacubitrilo/valsartán** (con 36 horas de lavado), que reduce la mortalidad y los ingresos. Hoy, además, se usa el ARNI desde el principio y se añaden los **iSGLT2**.",
+    "**1.** Los antagonistas mineralocorticoides **sí reducen la mortalidad** y están indicados en la IC con FEVI reducida sintomática.",
+    "**2.** La rehabilitación está indicada en la IC sea cual sea su causa.",
+    "**3.** Los betabloqueantes son tratamiento de **base desde el inicio**, no un último escalón. Además, el ARA II y el ARNI no se combinan."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 32"
+  },
+  {
+   "id": "ex-e19-32",
+   "tema": "Síndrome coronario crónico",
+   "enunciado": "Sobre la **circulación coronaria**, **indique lo que es FALSO:**",
+   "opciones": [
+    "Las ramas septales y diagonales nacen de la descendente anterior.",
+    "La dominancia se define por la coronaria de la que nace la descendente posterior.",
+    "Las ramas del margen agudo son de la coronaria derecha.",
+    "En el 85–90 % de los casos la dominancia es izquierda."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "En la mayoría de las personas (alrededor del 80 %) la **dominancia es derecha**: la descendente posterior nace de la coronaria derecha. La dominancia izquierda (desde la circunfleja) es minoritaria. Por eso la opción 4 es falsa.",
+    "**1.** La descendente anterior da las **septales** (al tabique) y las **diagonales** (a la pared anterolateral).",
+    "**2.** Es la definición de dominancia.",
+    "**3.** Las ramas **marginales agudas** recorren el borde del VD y son de la coronaria derecha. Las marginales **obtusas** son de la circunfleja."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 33"
+  },
+  {
+   "id": "ex-e19-33",
+   "tema": "Cirugía cardiaca y CEC",
+   "enunciado": "Sobre las indicaciones de **sustitución valvular por una prótesis biológica**, **es FALSO que:**",
+   "opciones": [
+    "Están indicadas cuando hay una contraindicación absoluta para la anticoagulación.",
+    "Están indicadas en pacientes jóvenes, menores de 40 años.",
+    "Están indicadas en reoperaciones por trombosis de una prótesis mecánica pese a una anticoagulación correcta.",
+    "Están indicadas en mujeres jóvenes que desean gestar, cuando no es posible una cirugía conservadora ni el autoinjerto pulmonar (Ross)."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "Las bioprótesis **se degeneran** con el tiempo, y más rápido cuanto más joven es el paciente. En los **jóvenes** se prefiere una **prótesis mecánica** (más duradera) o, si es posible, una reparación o la operación de Ross. Por eso la opción 2 es falsa.",
+    "**1.** La bioprótesis no requiere anticoagulación indefinida: es la opción si está contraindicada.",
+    "**3.** Si una prótesis mecánica se ha trombosado pese a una buena anticoagulación, se cambia por una biológica.",
+    "**4.** En el embarazo los anticoagulantes son problemáticos, así que la bioprótesis es una opción razonable."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 34"
+  },
+  {
+   "id": "ex-e19-34",
+   "tema": "Aorta y aneurismas",
+   "enunciado": "Sobre la **patología aneurismática** de la aorta, **¿cuál es cierta?**",
+   "opciones": [
+    "El 75 % de los casos son asintomáticos.",
+    "Los más frecuentes son los abdominales (en torno al 78 %).",
+    "La intervención está indicada cuando crecen más de 0,5 cm al año en el seguimiento.",
+    "Todo lo anterior."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "El examen da por buenas las tres. **La mayoría (en torno al 75 %) se diagnostica de forma casual**, sin síntomas. Los **abdominales infrarrenales** son los más frecuentes. Un **crecimiento rápido** es indicación de reparación, además del diámetro. En las guías actuales, para el aneurisma abdominal ese umbral es de 1 cm al año (o más de 0,5 cm en 6 meses).",
+    "**1, 2 y 3.** Cada una es cierta por separado, pero la respuesta que las recoge todas es la 4."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 35"
+  },
+  {
+   "id": "ex-e19-35",
+   "tema": "Isquemia arterial periférica",
+   "enunciado": "Un paciente **sin pulsos distales** refiere **dolor en reposo** en la pierna. **¿En qué grado de la clasificación de Leriche-Fontaine se encuentra?**",
+   "opciones": [
+    "Grado I.",
+    "Grado II.",
+    "Grado III.",
+    "Grado IV."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "Clasificación de **Leriche-Fontaine**: **I**, asintomático; **II**, claudicación intermitente (IIa a más de 150 metros, IIb a menos); **III**, **dolor en reposo**; **IV**, lesiones tróficas (úlceras o gangrena). Los grados III y IV son la **isquemia crítica** y obligan a revascularizar.",
+    "**1.** El grado I no tiene síntomas.",
+    "**2.** El grado II es la claudicación con el ejercicio, que cede en reposo.",
+    "**4.** El grado IV exige úlceras o gangrena."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 36"
+  },
+  {
+   "id": "ex-e19-36",
+   "tema": "Cardiopatías congénitas",
+   "enunciado": "**¿Por qué se abandonó la corrección fisiológica (switch auricular) a favor de la anatómica (Jatene) en la transposición simple de las grandes arterias?**",
+   "opciones": [
+    "Por su mayor complejidad técnica.",
+    "Por la disfunción tardía del ventrículo sistémico.",
+    "Por su mayor mortalidad quirúrgica.",
+    "Por su mayor morbilidad postoperatoria."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "En el **switch auricular** (Mustard, Senning) la sangre se redirige a nivel auricular, pero el **VD sigue siendo el ventrículo sistémico**. A largo plazo ese VD **falla**, y aparecen también arritmias auriculares. El **switch arterial de Jatene** coloca el VI como ventrículo sistémico.",
+    "**1.** El Jatene es técnicamente **más** complejo (hay que reimplantar las coronarias).",
+    "**3 y 4.** El problema del switch auricular no era la mortalidad ni la morbilidad inmediatas, sino los resultados tardíos."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 37"
+  },
+  {
+   "id": "ex-e19-37",
+   "tema": "Estimulación cardiaca, DAI y TRC",
+   "enunciado": "**¿Qué tipo de marcapasos implantaría a un paciente con fibrilación auricular crónica y bradicardia sintomática?**",
+   "opciones": [
+    "VVI.",
+    "VDD.",
+    "DDD.",
+    "AAI."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "En la **FA permanente** no hay actividad auricular organizada que detectar ni estimular. Basta con estimular el **ventrículo**: **VVI** (habitualmente VVIR, con respuesta en frecuencia).",
+    "**2.** El VDD detecta la aurícula para sincronizar el ventrículo, y en la FA no hay ondas P que seguir.",
+    "**3.** El DDD estimula la aurícula, algo inútil en la FA.",
+    "**4.** El AAI solo estimula la aurícula: inútil en la FA y peligroso si hay bloqueo AV."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 38"
+  },
+  {
+   "id": "ex-e19-38",
+   "tema": "Tumores cardiacos",
+   "enunciado": "**¿Cuándo está indicado el tratamiento quirúrgico de un mixoma auricular izquierdo?**",
+   "opciones": [
+    "Cuando su tamaño supone un riesgo de obstrucción mitral.",
+    "Cuando se producen embolias de repetición.",
+    "Cuando es una tumoración aislada.",
+    "En cuanto se diagnostica."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "El mixoma debe **extirparse en cuanto se diagnostica**, aunque sea pequeño o no dé síntomas: el riesgo de **embolia** y de **obstrucción mitral** (incluso muerte súbita) es impredecible. La cirugía es curativa en la mayoría de los casos.",
+    "**1 y 2.** No hay que esperar a que obstruya ni a que embolice.",
+    "**3.** Se opera tanto si es aislado como si no."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 39"
+  },
+  {
+   "id": "ex-e19-39",
+   "tema": "Cardiopatías congénitas",
+   "enunciado": "**¿Qué condiciones debe cumplir un paciente con ventrículo único para completar los 3 estadios de la cirugía de Fontan?**",
+   "opciones": [
+    "Función conservada del ventrículo único.",
+    "Ausencia de anomalías valvulares significativas.",
+    "Resistencias vasculares pulmonares bajas.",
+    "Todas las anteriores."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "En la circulación de Fontan la sangre venosa llega a los pulmones **sin bomba**, así que necesita **resistencias pulmonares bajas**. Además, el ventrículo único debe tener **buena función** y sus válvulas **no deben tener lesiones significativas**, para que la presión venosa no tenga que subir demasiado.",
+    "**1, 2 y 3.** Las tres son necesarias. Ninguna basta por sí sola."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 40"
+  },
+  {
+   "id": "ex-e19-40",
+   "tema": "Patología vascular no arteriosclerótica y venosa",
+   "enunciado": "**¿Cuál es el tratamiento de elección del tromboembolismo pulmonar crónico sintomático con hipertensión pulmonar grave?**",
+   "opciones": [
+    "Vasodilatadores pulmonares.",
+    "Fibrinólisis.",
+    "Tromboendarterectomía pulmonar.",
+    "Anticoagulación oral."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "En la **hipertensión pulmonar tromboembólica crónica** con lesiones **proximales y accesibles**, el tratamiento de elección es la **tromboendarterectomía pulmonar**, con circulación extracorpórea, hipotermia y parada circulatoria. Puede ser curativa.",
+    "**1.** Los vasodilatadores pulmonares (como el riociguat) se reservan para los casos no operables o la hipertensión residual.",
+    "**2.** La fibrinólisis no disuelve los trombos crónicos organizados.",
+    "**4.** La anticoagulación es indefinida en todos los casos, pero no elimina el material ya organizado."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 41"
+  },
+  {
+   "id": "ex-e19-41",
+   "tema": "Síndrome coronario crónico",
+   "enunciado": "**¿Cuál de las siguientes pruebas tiene más poder diagnóstico para detectar la enfermedad coronaria?**",
+   "opciones": [
+    "Radiografía de tórax.",
+    "TC.",
+    "Ecocardiografía transtorácica y transesofágica.",
+    "Cateterismo cardiaco."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "La **coronariografía** (cateterismo) es la prueba de **referencia** para la anatomía coronaria: muestra la localización y la gravedad de las estenosis y permite tratarlas en el mismo acto.",
+    "**1.** La radiografía no muestra las coronarias.",
+    "**2.** La angio-TC coronaria es muy útil para descartar enfermedad, pero no es la de mayor rendimiento.",
+    "**3.** El ecocardiograma valora la función y la contractilidad, no la anatomía coronaria."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 42"
+  },
+  {
+   "id": "ex-e19-42",
+   "tema": "Endocarditis infecciosa",
+   "enunciado": "**¿Qué manifestaciones pueden aparecer en la endocarditis de un usuario de drogas por vía parenteral?**",
+   "opciones": [
+    "Síndrome febril.",
+    "Soplo sistólico de insuficiencia tricúspide.",
+    "Abscesos pulmonares.",
+    "Todas las anteriores."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "La endocarditis del **usuario de drogas por vía parenteral** suele asentar en la **tricúspide** y deberse a *S. aureus*. Da **fiebre**, un **soplo de insuficiencia tricúspide** (que puede faltar al principio) y **embolias sépticas pulmonares** con abscesos, infiltrados y dolor pleurítico.",
+    "**1, 2 y 3.** Las tres pueden aparecer. Ninguna es la única correcta."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 43"
+  },
+  {
+   "id": "ex-e19-43",
+   "tema": "Valvulopatía mitral",
+   "enunciado": "**¿Cuál es la indicación más adecuada de la valvuloplastia mitral percutánea con balón?**",
+   "opciones": [
+    "Estenosis mitral grave sintomática.",
+    "Lesión mitral combinada con insuficiencia grave.",
+    "Estenosis mitral grave con trombo en la aurícula izquierda.",
+    "Estenosis mitral reumática no grave y calcificada."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "La valvuloplastia se indica en la **estenosis mitral grave sintomática** con **anatomía favorable**: válvula flexible y poco calcificada (puntuación de Wilkins baja), sin trombo auricular y sin insuficiencia mitral moderada o grave.",
+    "**2.** Una insuficiencia grave la contraindica: el balón la empeoraría.",
+    "**3.** Un trombo auricular la contraindica, por el riesgo de embolia.",
+    "**4.** Ni está indicada en la estenosis no grave, ni una válvula calcificada es buena candidata."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 44"
+  },
+  {
+   "id": "ex-e19-44",
+   "tema": "Valvulopatía mitral",
+   "enunciado": "En el tratamiento médico de una **insuficiencia mitral** puede emplearse todo **salvo:**",
+   "opciones": [
+    "Anticoagulantes si hay fibrilación auricular.",
+    "Adrenalina para bajar la presión arterial.",
+    "Diuréticos.",
+    "Prevención de la endocarditis."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "La **adrenalina** es un vasoconstrictor e inotropo: **sube** la presión arterial. Aumentar la poscarga empeora la regurgitación. En la insuficiencia mitral interesa **bajar la poscarga** (vasodilatadores).",
+    "**1.** La FA es frecuente y obliga a anticoagular.",
+    "**3.** Los diuréticos alivian la congestión.",
+    "**4.** La prevención de la endocarditis forma parte del manejo de las valvulopatías en los pacientes de riesgo."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 45"
+  },
+  {
+   "id": "ex-e19-45",
+   "tema": "Valvulopatía mitral",
+   "enunciado": "El **ecocardiograma en la estenosis mitral** sirve para:",
+   "opciones": [
+    "Cuantificar con Doppler el gradiente transmitral.",
+    "Ver si hay calcio en la válvula mitral.",
+    "Observar la disminución de la pendiente de cierre mitral en el modo M.",
+    "Todo lo anterior."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "El ecocardiograma es la prueba clave en la estenosis mitral: el **Doppler** mide el **gradiente**, el **2D** muestra el **calcio** y la anatomía (y permite la planimetría del área) y el **modo M** muestra la **pendiente EF disminuida**.",
+    "**1, 2 y 3.** Las tres son ciertas. La respuesta completa es la 4."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 46"
+  },
+  {
+   "id": "ex-e19-46",
+   "tema": "SCASEST",
+   "enunciado": "Paciente de 47 años, fumador, con hipercolesterolemia y diabetes, que en las últimas 48 horas presenta **episodios de dolor torácico opresivo en reposo** de unos 15 minutos. Durante una crisis, el ECG muestra un **descenso transitorio del ST de 1,5 mm en V2–V5**. Las **troponinas no se elevan** y el ecocardiograma es normal. **¿Cuál es el diagnóstico más probable?**",
+   "opciones": [
+    "Angina estable.",
+    "Angina inestable de riesgo intermedio o alto.",
+    "Infarto agudo de miocardio.",
+    "Miocardiopatía restrictiva."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "Dolor **en reposo, reciente y repetido**, con **descenso dinámico del ST** y **sin elevación de troponinas**, es una **angina inestable**. Los cambios del ST y los factores de riesgo la sitúan en riesgo **intermedio o alto**, y requiere ingreso y coronariografía.",
+    "**1.** La angina estable aparece con el esfuerzo y tiene un patrón conocido.",
+    "**3.** Sin elevación de troponinas no hay infarto.",
+    "**4.** Nada sugiere una miocardiopatía restrictiva."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 47"
+  },
+  {
+   "id": "ex-e19-47",
+   "tema": "SCASEST",
+   "enunciado": "**La estrategia invasiva urgente (cateterismo en menos de 2 horas) en el síndrome coronario agudo sin elevación del ST está indicada en:**",
+   "opciones": [
+    "Angina refractaria.",
+    "Insuficiencia cardiaca.",
+    "Arritmias ventriculares malignas.",
+    "Todas las anteriores."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "Son criterios de **muy alto riesgo** del SCASEST, que indican un cateterismo **inmediato**: el **dolor refractario**, la **insuficiencia cardiaca aguda**, las **arritmias ventriculares malignas** o la parada, el **shock** o la inestabilidad hemodinámica y las complicaciones mecánicas.",
+    "**1, 2 y 3.** Las tres son indicaciones. Ninguna es la única."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 48"
+  },
+  {
+   "id": "ex-e19-48",
+   "tema": "SCASEST",
+   "enunciado": "**¿Cuál es el tratamiento antiagregante más correcto al alta de un paciente con síndrome coronario agudo y enfermedad multivaso tratada con stents?**",
+   "opciones": [
+    "Aspirina sola.",
+    "Clopidogrel solo.",
+    "Ticagrelor y aspirina.",
+    "Heparina de bajo peso molecular."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "Tras un **síndrome coronario agudo** se indica **doble antiagregación**: **aspirina** más un **inhibidor potente del P2Y12** (**ticagrelor** o prasugrel), habitualmente durante 12 meses, salvo riesgo hemorrágico alto. El clopidogrel queda para quien no puede tomar los potentes.",
+    "**1 y 2.** Un solo antiagregante tras un SCA con stents expone a trombosis del stent y a nuevos eventos.",
+    "**4.** La heparina se usa en la fase aguda, no al alta."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 49"
+  },
+  {
+   "id": "ex-e19-49",
+   "tema": "Valvulopatía aórtica",
+   "enunciado": "Paciente de **83 años** con **estenosis aórtica grave** y disnea en clase funcional III. **¿Cuál es la actitud más correcta?**",
+   "opciones": [
+    "Diuréticos y vasodilatadores, y valorar la respuesta.",
+    "Sustitución valvular quirúrgica con prótesis metálica.",
+    "Cirugía de Ross.",
+    "Implante percutáneo de una prótesis biológica (TAVI)."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "La estenosis aórtica grave **sintomática** tiene indicación de sustitución valvular. En un paciente **anciano** (las guías dan la TAVI como preferente a partir de unos 70–75 años o con riesgo quirúrgico alto), lo indicado es la **TAVI**, una bioprótesis implantada por vía percutánea.",
+    "**1.** El tratamiento médico no cambia el pronóstico, y los vasodilatadores son peligrosos en la estenosis aórtica grave.",
+    "**2.** A los 83 años se prefiere una bioprótesis, y por vía percutánea.",
+    "**3.** La operación de Ross se reserva para niños y adultos jóvenes."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 50"
+  },
+  {
+   "id": "ex-e19-50",
+   "tema": "Valvulopatía aórtica",
+   "enunciado": "**La insuficiencia aórtica provoca:**",
+   "opciones": [
+    "Disminución del volumen diastólico del VI.",
+    "Aumento de la presión telediastólica del VI.",
+    "Aumento de la presión diastólica en la aorta.",
+    "Disminución de la frecuencia cardiaca."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "La sangre que regurgita en diástole **sobrecarga de volumen** el VI. Con el tiempo, o de forma brusca en la insuficiencia aguda, **sube la presión telediastólica** del VI, que se transmite a la aurícula y al pulmón.",
+    "**1.** El volumen diastólico **aumenta**, no disminuye.",
+    "**3.** La presión diastólica aórtica **baja** (la sangre vuelve al ventrículo), y por eso la presión diferencial es amplia.",
+    "**4.** La frecuencia tiende a **aumentar**. La taquicardia acorta la diástole y reduce la regurgitación."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 51"
+  },
+  {
+   "id": "ex-e19-51",
+   "tema": "Valvulopatía aórtica",
+   "enunciado": "**La estenosis aórtica subvalvular:**",
+   "opciones": [
+    "Genera un gradiente de presión entre el tracto de entrada y el de salida del VI.",
+    "Provoca hipertrofia del VI.",
+    "Puede tener un gradiente variable según las condiciones hemodinámicas.",
+    "Todas las anteriores son correctas."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "La obstrucción **por debajo de la válvula** aórtica crea un **gradiente dentro del propio VI**, entre la cavidad y el tracto de salida. La sobrecarga de presión produce **hipertrofia**. Si la obstrucción es **dinámica** (como en la miocardiopatía hipertrófica), el gradiente **varía** con la precarga, la poscarga y la contractilidad.",
+    "**1, 2 y 3.** Las tres son ciertas. La respuesta completa es la 4."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 52"
+  },
+  {
+   "id": "ex-e19-52",
+   "tema": "Valvulopatía aórtica",
+   "enunciado": "**¿Cuál de estas causas puede provocar insuficiencia aórtica?**",
+   "opciones": [
+    "Disección aórtica.",
+    "Endocarditis bacteriana.",
+    "Fiebre reumática.",
+    "Todas las anteriores."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "Las tres causan insuficiencia aórtica: la **disección** (de forma **aguda**, al desinsertar los velos o dilatar el anillo), la **endocarditis** (aguda, al perforar o destruir los velos) y la **fiebre reumática** (de forma **crónica**, al retraer los velos).",
+    "**1, 2 y 3.** Todas son causas. Ninguna es la única."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 53"
+  },
+  {
+   "id": "ex-e19-53",
+   "tema": "Valvulopatía aórtica",
+   "enunciado": "Paciente de 43 años, **asintomático**, con **válvula aórtica bicúspide** y un **gradiente medio de 25 mmHg** en el ecocardiograma. **¿Cuál es la actitud más correcta?**",
+   "opciones": [
+    "Iniciar diuréticos y valorar la respuesta del gradiente para decidir.",
+    "Seguimiento clínico y ecocardiográfico periódico.",
+    "Comisurotomía aórtica quirúrgica o percutánea.",
+    "Implante quirúrgico de una prótesis metálica."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "Un gradiente medio de 25 mmHg es una estenosis **leve-moderada** (la grave empieza en 40 mmHg), y el paciente está **asintomático**. Lo indicado es el **seguimiento** clínico y ecocardiográfico periódico. En la bicúspide hay que vigilar también la **aorta ascendente**, que tiende a dilatarse.",
+    "**1.** Los diuréticos no modifican el gradiente ni la historia natural.",
+    "**3 y 4.** No hay indicación de intervenir con una estenosis no grave y sin síntomas."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 54"
+  },
+  {
+   "id": "ex-e19-54",
+   "tema": "Cardiopatías congénitas",
+   "enunciado": "**¿Cuál es el tratamiento de elección de un paciente de 54 años, hipertenso, con una coartación de aorta grave?**",
+   "opciones": [
+    "Cirugía con anastomosis terminoterminal.",
+    "Resección de la coartación e interposición de un tubo de Dacron.",
+    "Implante percutáneo de un stent.",
+    "IECA y seguimiento clínico."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "En la **coartación del adulto** (y en niños mayores o recoartaciones), el tratamiento de elección es **percutáneo**, con **angioplastia e implante de stent**. La cirugía es de elección en neonatos y niños pequeños.",
+    "**1 y 2.** En el adulto la cirugía tiene más riesgo (aorta menos elástica, colaterales, riesgo medular) y se reserva para cuando no es posible el stent.",
+    "**4.** El tratamiento médico controla la HTA, pero no corrige la obstrucción."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 55"
+  },
+  {
+   "id": "ex-e19-55",
+   "tema": "Cardiopatías congénitas",
+   "enunciado": "**¿Cuál de estas cardiopatías congénitas tiene la cianosis como síntoma predominante en el recién nacido?**",
+   "opciones": [
+    "Transposición de las grandes arterias.",
+    "Ventrículo único sin otra anomalía.",
+    "Estenosis aórtica grave.",
+    "Drenaje venoso pulmonar anómalo total."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "La **transposición de las grandes arterias** es la **cardiopatía cianosante más frecuente en el recién nacido**: circulaciones en paralelo, con **cianosis intensa desde las primeras horas** que no mejora con oxígeno.",
+    "**2.** Un ventrículo único sin obstrucción pulmonar tiene hiperaflujo pulmonar: predominan la insuficiencia cardiaca y una cianosis leve.",
+    "**3.** La estenosis aórtica grave del neonato da **bajo gasto e insuficiencia cardiaca**.",
+    "**4.** El DVPAT no obstructivo da sobre todo hiperaflujo e insuficiencia cardiaca con cianosis leve. La forma obstructiva sí da cianosis grave, pero es menos frecuente."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 56"
+  },
+  {
+   "id": "ex-e19-56",
+   "tema": "Cardiopatías congénitas",
+   "enunciado": "**¿Cuál de estas cardiopatías provoca hiperaflujo pulmonar por un cortocircuito izquierda-derecha?**",
+   "opciones": [
+    "Coartación de aorta.",
+    "Comunicación interventricular.",
+    "Tetralogía de Fallot.",
+    "Estenosis pulmonar."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "La **CIV** (como la CIA y el ductus) tiene un **cortocircuito izquierda-derecha**, con **hiperaflujo pulmonar** y riesgo de hipertensión pulmonar.",
+    "**1.** La coartación es obstructiva, sin cortocircuito.",
+    "**3.** El Fallot tiene **hipoaflujo** y cortocircuito derecha-izquierda.",
+    "**4.** La estenosis pulmonar es obstructiva, sin cortocircuito."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 57"
+  },
+  {
+   "id": "ex-e19-57",
+   "tema": "Síndrome coronario crónico",
+   "enunciado": "**Señale lo FALSO sobre la angina estable:**",
+   "opciones": [
+    "En algunos pacientes aparece sobre todo por las mañanas, poco después de levantarse (angina del primer esfuerzo).",
+    "El ECG en reposo puede no tener alteraciones específicas.",
+    "La placa de ateroma no suele tener fenómenos de trombosis activa.",
+    "Suele aparecer en reposo."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "La **angina estable** aparece con el **esfuerzo** o el estrés y cede con el reposo o la nitroglicerina. La angina **en reposo** es propia de la angina inestable o vasoespástica. Por eso la opción 4 es falsa.",
+    "**1.** La angina del primer esfuerzo es un fenómeno conocido, por el mayor tono simpático matutino.",
+    "**2.** El ECG en reposo suele ser normal entre los episodios.",
+    "**3.** En la angina estable la placa es estable. La trombosis sobre una placa rota es propia del síndrome coronario agudo."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 58"
+  },
+  {
+   "id": "ex-e19-58",
+   "tema": "Síndrome coronario crónico",
+   "enunciado": "**¿Cuándo NO sería recomendable hacer una coronariografía en la angina estable?**",
+   "opciones": [
+    "Angina de clase I con prueba de esfuerzo negativa.",
+    "Angina en un paciente con profesión de riesgo.",
+    "Angina con insuficiencia cardiaca.",
+    "Criterios de gravedad en las pruebas de detección de isquemia."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "Una **angina leve (clase I)** con una **prueba de esfuerzo negativa** tiene **bajo riesgo**: se trata con fármacos y seguimiento, sin coronariografía.",
+    "**2.** En las profesiones de riesgo (pilotos, conductores) conviene conocer la anatomía.",
+    "**3.** La angina con insuficiencia cardiaca o disfunción ventricular es de alto riesgo.",
+    "**4.** La isquemia extensa en las pruebas no invasivas indica coronariografía."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 59"
+  },
+  {
+   "id": "ex-e19-59",
+   "tema": "Miocardiopatías y miocarditis",
+   "enunciado": "**¿Con cuál de las siguientes maniobras aumenta el gradiente en la miocardiopatía hipertrófica obstructiva?**",
+   "opciones": [
+    "Administrar vasodilatadores periféricos.",
+    "Pasar de estar en cuclillas a estar de pie.",
+    "Maniobra de Valsalva.",
+    "Todas son correctas."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "La obstrucción **aumenta** cuando el VI se vacía más: al **bajar la precarga** (Valsalva, ponerse de pie, diuréticos), al **bajar la poscarga** (vasodilatadores) o al **aumentar la contractilidad** (inotropos, esfuerzo). Las tres maniobras aumentan el gradiente y el soplo.",
+    "**1, 2 y 3.** Las tres son ciertas. La respuesta completa es la 4."
+   ],
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 60"
+  },
+  {
+   "id": "ex-25-01",
+   "tema": "Taquiarritmias",
+   "enunciado": "Paciente con **cardiopatía estructural** y **síndrome de Wolff-Parkinson-White** que presenta una **taquicardia supraventricular**. **¿Qué fármaco le daría?**",
+   "opciones": [
+    "Digoxina.",
+    "Diltiazem.",
+    "Verapamilo.",
+    "Amiodarona."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "En el WPW se evitan los fármacos que **solo bloquean el nodo AV** (digoxina, verapamilo, diltiazem, adenosina): si la arritmia es o se convierte en una FA, favorecen la conducción por la vía accesoria y pueden provocar una FV. Con **cardiopatía estructural**, los Ic (flecainida) están contraindicados, así que la opción es la **amiodarona**. Si fuera una FA preexcitada inestable, cardioversión eléctrica; si es estable, procainamida. El tratamiento definitivo es la ablación de la vía.",
+    "**1, 2 y 3.** La digoxina, el diltiazem y el verapamilo son bloqueadores del nodo AV y son peligrosos en el WPW."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) de 2025, recordado por alumnos, pregunta 1"
+  },
+  {
+   "id": "ex-25-02",
+   "tema": "Endocarditis infecciosa",
+   "enunciado": "**¿Cuál NO es una complicación de la endocarditis infecciosa?**",
+   "opciones": [
+    "Disección aórtica.",
+    "Destrucción valvular.",
+    "Invasión local.",
+    "Embolias."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "La **disección aórtica** no es una complicación de la endocarditis: se produce por un debilitamiento de la capa media (HTA, Marfan, válvula bicúspide). La endocarditis sí puede formar **aneurismas micóticos** y abscesos de la raíz.",
+    "**2.** La destrucción o perforación de los velos causa insuficiencia valvular aguda.",
+    "**3.** La extensión perivalvular produce abscesos, fístulas y bloqueos AV.",
+    "**4.** Las embolias sistémicas son una complicación frecuente."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) de 2025, recordado por alumnos, pregunta 2"
+  },
+  {
+   "id": "ex-25-03",
+   "tema": "Cardiopatías congénitas",
+   "enunciado": "**¿Cuál de estas cardiopatías congénitas requiere una cirugía emergente?**",
+   "opciones": [
+    "Interrupción del arco aórtico.",
+    "Transposición de las grandes arterias.",
+    "Drenaje venoso pulmonar anómalo total obstructivo.",
+    "Atresia pulmonar."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "El **DVPAT obstructivo** es una **emergencia quirúrgica**: las venas pulmonares obstruidas producen un edema pulmonar con hipoxemia grave que **no se estabiliza con tratamiento médico**, ni siquiera con prostaglandinas.",
+    "**1, 2 y 4.** La interrupción del arco, la TGA y la atresia pulmonar son **ductus-dependientes**: se estabilizan con **prostaglandina E1** (y la TGA, a veces, con una atrioseptostomía) y se operan de forma urgente, pero programada."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) de 2025, recordado por alumnos, pregunta 3. Aparece tres veces en el documento"
+  },
+  {
+   "id": "ex-25-04",
+   "tema": "Cirugía cardiaca y CEC",
+   "enunciado": "Respecto al **homoinjerto valvular criopreservado**, **¿qué afirmación es correcta?**",
+   "opciones": [
+    "Disminuye el riesgo de infección.",
+    "Su durabilidad es similar a la de una prótesis mecánica.",
+    "Requiere anticoagulación oral permanente.",
+    "Tiene más riesgo de trombosis que una prótesis biológica."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "El **homoinjerto** (válvula humana de cadáver) es tejido biológico con **buena resistencia a la infección**. Por eso es una opción útil en la **endocarditis aórtica con destrucción de la raíz** o abscesos.",
+    "**2.** Su durabilidad es limitada, como la de las bioprótesis. Las mecánicas duran mucho más.",
+    "**3.** No requiere anticoagulación permanente.",
+    "**4.** Es poco trombogénico."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) de 2025, recordado por alumnos, pregunta 4. Aparece dos veces en el documento"
+  },
+  {
+   "id": "ex-25-05",
+   "tema": "Valvulopatía aórtica",
+   "enunciado": "**¿Cuál es la complicación más característica de la TAVI, más frecuente que tras la cirugía convencional?**",
+   "opciones": [
+    "Bloqueo AV completo con necesidad de marcapasos.",
+    "Rotura del VI.",
+    "Hemorragia mayor.",
+    "Insuficiencia aórtica significativa central."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "La prótesis percutánea comprime el tracto de salida, cerca del sistema de conducción (el haz de His pasa bajo el septo membranoso). Por eso la **necesidad de marcapasos por bloqueo AV** es la complicación más característica, mucho más frecuente que tras la cirugía. Otras son el ictus, las complicaciones vasculares en el acceso y la **fuga paravalvular**.",
+    "**2.** La rotura del VI o del anillo es rara, aunque muy grave.",
+    "**3.** El sangrado mayor es más frecuente tras la cirugía.",
+    "**4.** Lo típico de la TAVI es la fuga **paravalvular**, no la insuficiencia central."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) de 2025, recordado por alumnos, pregunta 5. Enunciado y opciones reconstruidos a partir de lo que se recordaba"
+  },
+  {
+   "id": "ex-25-06",
+   "tema": "Trasplante y asistencias ventriculares",
+   "enunciado": "En un candidato a **trasplante cardiaco**, **¿cuál de estos hallazgos hemodinámicos es una contraindicación?**",
+   "opciones": [
+    "Hipertensión pulmonar que se normaliza con vasodilatadores (reversible).",
+    "Hipertensión pulmonar grave y fija, que no responde a vasodilatadores.",
+    "Presión capilar pulmonar elevada por la IC.",
+    "Índice cardiaco bajo."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "La **hipertensión pulmonar grave y fija** contraindica el trasplante cardiaco aislado: el **VD del donante**, sano y no adaptado, fracasaría al enfrentarse de golpe a unas resistencias pulmonares altas. Si es **reversible** con vasodilatadores (o con una asistencia ventricular), el trasplante sí es posible.",
+    "**1.** La hipertensión pulmonar reversible no contraindica el trasplante.",
+    "**3 y 4.** La presión capilar alta y el gasto bajo son propios de la IC avanzada: forman parte de la indicación, no de las contraindicaciones."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) de 2025, recordado por alumnos, pregunta 6. Enunciado y opciones reconstruidos a partir de lo que se recordaba"
+  },
+  {
+   "id": "ex-25-07",
+   "tema": "Cardiopatías congénitas",
+   "enunciado": "**¿En qué cardiopatía congénita se ve el corazón en la radiografía con forma de «huevo»** (huevo colgado de un hilo), con el pedículo vascular estrecho?",
+   "opciones": [
+    "Tetralogía de Fallot.",
+    "Transposición de las grandes arterias.",
+    "Coartación de aorta.",
+    "Drenaje venoso pulmonar anómalo total supracardiaco."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "En la **TGA** las grandes arterias están dispuestas una delante de la otra, con lo que el **pedículo vascular es estrecho**, y la silueta recuerda a un **huevo colgado de un hilo**, con plétora pulmonar.",
+    "**1.** El Fallot da un corazón en **zueco**.",
+    "**3.** La coartación da el **signo del 3** y muescas costales.",
+    "**4.** El DVPAT supracardiaco da un corazón en **muñeco de nieve** («en 8»)."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) de 2025, recordado por alumnos, pregunta 8. Enunciado y opciones reconstruidos a partir de lo que se recordaba"
+  },
+  {
+   "id": "ex-25-08",
+   "tema": "Valvulopatía aórtica",
+   "enunciado": "Se ausculta un **soplo diastólico de insuficiencia aórtica** que es **más intenso en el borde esternal derecho** que en el izquierdo. **¿Qué sugiere?**",
+   "opciones": [
+    "Que la causa es una enfermedad de la raíz aórtica (dilatación o disección).",
+    "Que la causa es una lesión valvular primaria (reumática o bicúspide).",
+    "Que es una estenosis mitral.",
+    "Que es una insuficiencia pulmonar."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "El soplo de la insuficiencia aórtica **valvular** suele oírse mejor en el **borde esternal izquierdo**. Si es más intenso en el **borde derecho**, orienta a una **enfermedad de la raíz aórtica**: aorta ascendente dilatada (aneurisma, Marfan) o disección.",
+    "**2.** La lesión valvular primaria se oye típicamente en el borde **izquierdo**.",
+    "**3.** La estenosis mitral da un retumbo diastólico en el ápex.",
+    "**4.** La insuficiencia pulmonar se oye en el foco pulmonar (borde esternal izquierdo alto)."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) de 2025, recordado por alumnos, pregunta 9. Enunciado y opciones reconstruidos a partir de lo que se recordaba"
+  },
+  {
+   "id": "ex-25-09",
+   "tema": "Cardiopatías congénitas",
+   "enunciado": "**¿Cuál es la prueba diagnóstica inicial de elección ante la sospecha de una comunicación interauricular?**",
+   "opciones": [
+    "TC.",
+    "Gammagrafía.",
+    "Ecocardiograma transtorácico.",
+    "Ecocardiograma transesofágico."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "El **ecocardiograma transtorácico** es la prueba inicial: muestra el defecto con el Doppler color, la **sobrecarga de cavidades derechas** y permite estimar la presión pulmonar. El **transesofágico** se reserva para definir mejor la anatomía (sobre todo las CIA tipo **seno venoso**) y planificar el cierre percutáneo.",
+    "**1 y 2.** La TC y la gammagrafía no son pruebas de primera línea para la CIA.",
+    "**4.** El transesofágico es complementario, no inicial."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) de 2025, recordado por alumnos, pregunta 11. Enunciado y opciones reconstruidos a partir de lo que se recordaba"
+  },
+  {
+   "id": "ex-25-10",
+   "tema": "Patología vascular no arteriosclerótica y venosa",
+   "enunciado": "**¿Qué patología no aterosclerótica afecta a las ramas del cayado aórtico?**",
+   "opciones": [
+    "Tromboangeítis obliterante.",
+    "Displasia fibromuscular.",
+    "Arteritis de Takayasu.",
+    "Síndrome del desfiladero torácico."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "La **arteritis de Takayasu** es una vasculitis de grandes vasos que afecta sobre todo al **cayado aórtico y sus ramas** («enfermedad sin pulsos»), típica de **mujeres jóvenes asiáticas**, con ausencia de pulsos en los brazos.",
+    "**1.** La enfermedad de Buerger afecta a arterias de pequeño y mediano calibre de las **extremidades distales**.",
+    "**2.** La displasia fibromuscular afecta sobre todo a las **arterias renales** y carótidas.",
+    "**4.** El síndrome del desfiladero es una compresión extrínseca del paquete neurovascular, no una enfermedad de la pared arterial."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) de 2025, recordado por alumnos, pregunta 14"
+  },
+  {
+   "id": "ex-25-11",
+   "tema": "Cardiopatías congénitas",
+   "enunciado": "**¿Cuál de estas cardiopatías NO suele producir hipertensión pulmonar (Eisenmenger) en el primer año de vida?**",
+   "opciones": [
+    "CIV grande.",
+    "Canal auriculoventricular completo.",
+    "Ductus arterioso persistente grande.",
+    "Comunicación interauricular."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "La **CIA** es un cortocircuito de **baja presión**: el hiperaflujo es de volumen y la hipertensión pulmonar, si aparece, lo hace **en la edad adulta**. Suele ser **asintomática durante años**.",
+    "**1, 2 y 3.** La CIV grande, el canal AV completo y el ductus grande son cortocircuitos de **alta presión**: transmiten la presión sistémica al lecho pulmonar y pueden producir una enfermedad vascular pulmonar precoz. Por eso se cierran pronto."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) de 2025, recordado por alumnos, pregunta 17. Enunciado y opciones reconstruidos a partir de lo que se recordaba"
+  },
+  {
+   "id": "ex-25-12",
+   "tema": "Trasplante y asistencias ventriculares",
+   "enunciado": "**¿Cuál es la causa de muerte más frecuente de los donantes de corazón en España?**",
+   "opciones": [
+    "Accidente de tráfico.",
+    "Accidente laboral.",
+    "Accidente cerebrovascular (hemorragia cerebral) con muerte encefálica.",
+    "Intoxicación."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "Hoy la mayoría de los donantes en muerte encefálica fallecen por un **accidente cerebrovascular** (sobre todo hemorragia cerebral), lo que ha **envejecido** el perfil del donante. Los traumatismos por accidentes de tráfico, que eran la causa principal hace décadas, han disminuido mucho.",
+    "**1.** Los accidentes de tráfico han dejado de ser la causa principal.",
+    "**2.** Los accidentes laborales son una causa minoritaria.",
+    "**4.** Las intoxicaciones son poco frecuentes."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) de 2025, recordado por alumnos, pregunta 19. Enunciado y opciones reconstruidos a partir de lo que se recordaba"
+  },
+  {
+   "id": "ex-25-13",
+   "tema": "Tumores cardiacos",
+   "enunciado": "**¿Cuál es el tumor cardiaco benigno más frecuente en los niños?**",
+   "opciones": [
+    "Mixoma.",
+    "Rabdomioma.",
+    "Fibroma.",
+    "Lipoma."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "En niños el tumor cardiaco más frecuente es el **rabdomioma**, a menudo múltiple y asociado a la **esclerosis tuberosa**. Tiende a **regresar** de forma espontánea, y solo se trata si da síntomas (obstrucción o arritmias). En adultos el más frecuente es el **mixoma**.",
+    "**1.** El mixoma es el más frecuente en **adultos**.",
+    "**3.** El fibroma es el segundo en frecuencia en niños.",
+    "**4.** El lipoma es raro y suele ser un hallazgo casual."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) de 2025, recordado por alumnos, pregunta 20. Enunciado y opciones reconstruidos a partir de lo que se recordaba"
+  },
+  {
+   "id": "ex-25-14",
+   "tema": "Insuficiencia cardiaca",
+   "enunciado": "En un paciente con disnea, **¿qué característica tiene el NT-proBNP como prueba diagnóstica de insuficiencia cardiaca?**",
+   "opciones": [
+    "Alta especificidad: un valor alto confirma la IC.",
+    "Alta sensibilidad y alto valor predictivo negativo: un valor normal hace muy improbable la IC.",
+    "Bajo valor predictivo negativo.",
+    "Solo sirve en la IC con FEVI reducida."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "El NT-proBNP tiene **alta sensibilidad** y un **alto valor predictivo negativo**: si es **normal** (menos de **125 pg/mL** en situación crónica, o menos de **300 pg/mL** en el contexto agudo), la IC es muy improbable. Un valor alto **no la confirma** por sí solo: también sube con la edad, la insuficiencia renal, la FA o el TEP.",
+    "**1.** Su especificidad es moderada.",
+    "**3.** Su valor predictivo negativo es precisamente su punto fuerte.",
+    "**4.** Sirve en cualquier tipo de IC, también con FEVI preservada."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) de 2025, recordado por alumnos, pregunta 23 y 35. Enunciado y opciones reconstruidos a partir de lo que se recordaba"
+  },
+  {
+   "id": "ex-25-15",
+   "tema": "Insuficiencia cardiaca",
+   "enunciado": "En un paciente con IC aguda, el catéter de Swan-Ganz muestra una **presión capilar pulmonar de 24 mmHg** y un **índice cardiaco de 1,8 L/min/m²**. Está frío y congestivo. **¿Qué grado de Forrester presenta?**",
+   "opciones": [
+    "Grado I.",
+    "Grado II.",
+    "Grado III.",
+    "Grado IV."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "**Forrester IV**: **congestión** (presión capilar mayor de 18 mmHg) e **hipoperfusión** (índice cardiaco menor de 2,2). Es el perfil del **shock cardiogénico** («frío y húmedo»), que se trata con inotropos o vasopresores y soporte mecánico si hace falta.",
+    "**1.** El grado I tiene la presión capilar y el gasto normales.",
+    "**2.** El grado II tiene congestión con el gasto normal (edema agudo de pulmón).",
+    "**3.** El grado III tiene hipoperfusión sin congestión (hipovolemia)."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) de 2025, recordado por alumnos, pregunta 24. Enunciado y opciones reconstruidos a partir de lo que se recordaba"
+  },
+  {
+   "id": "ex-25-16",
+   "tema": "Endocarditis infecciosa",
+   "enunciado": "**Usuario de drogas por vía parenteral** con fiebre, un **soplo en el borde esternal** y lesiones **maculopapulares en manos y piernas**, diagnosticado de endocarditis. **¿Cuál es el microorganismo más probable?**",
+   "opciones": [
+    "*Streptococcus viridans*.",
+    "*Staphylococcus aureus*.",
+    "*Enterococcus faecalis*.",
+    "*Staphylococcus epidermidis*."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "En el **usuario de drogas por vía parenteral**, la endocarditis se debe sobre todo a *S. aureus* y suele afectar a la **tricúspide**. Las lesiones cutáneas (como las manchas de Janeway) son fenómenos vasculares de la endocarditis aguda.",
+    "**1.** *S. viridans* es típico de las válvulas nativas izquierdas tras manipulaciones dentales, con un curso subagudo.",
+    "**3.** El enterococo se asocia a manipulaciones genitourinarias en personas mayores.",
+    "**4.** *S. epidermidis* es típico de las prótesis en el periodo precoz."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) de 2025, recordado por alumnos, pregunta 25. Enunciado y opciones reconstruidos a partir de lo que se recordaba"
+  },
+  {
+   "id": "ex-25-17",
+   "tema": "Síndrome coronario crónico",
+   "enunciado": "Paciente con un **evento cardiovascular previo** (infarto). **¿Cuál es el objetivo de colesterol LDL y el tratamiento de elección?**",
+   "opciones": [
+    "LDL menor de 70 mg/dL con un fibrato.",
+    "LDL menor de 55 mg/dL con una estatina de alta potencia.",
+    "LDL menor de 100 mg/dL con dieta exclusivamente.",
+    "LDL menor de 116 mg/dL con una estatina de baja potencia."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "En prevención **secundaria** (riesgo muy alto), el objetivo es un **LDL menor de 55 mg/dL** y una reducción de al menos el **50 %**. El tratamiento de elección es una **estatina de alta potencia** (atorvastatina o rosuvastatina), añadiendo ezetimiba e inhibidores de la PCSK9 si no se alcanza.",
+    "**1.** El objetivo de 70 mg/dL es el de riesgo alto, y los fibratos tratan sobre todo los triglicéridos.",
+    "**3.** La dieta sola no basta y el objetivo es más exigente.",
+    "**4.** Ese objetivo es de bajo riesgo."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) de 2025, recordado por alumnos, pregunta 26. Enunciado y opciones reconstruidos a partir de lo que se recordaba"
+  },
+  {
+   "id": "ex-25-18",
+   "tema": "Valvulopatía mitral",
+   "enunciado": "Sobre el **prolapso de la válvula mitral**, **señale la respuesta correcta:**",
+   "opciones": [
+    "La degeneración mixomatosa también puede afectar a las válvulas tricúspide y aórtica.",
+    "Es más frecuente en hombres.",
+    "Tiene un curso benigno y raramente origina insuficiencia mitral.",
+    "Su soplo disminuye de intensidad con la maniobra de Valsalva."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "La **degeneración mixomatosa** es una alteración del tejido valvular que puede afectar a **otras válvulas** (tricúspide y aórtica), y se asocia a conectivopatías como el Marfan.",
+    "**2.** Es más frecuente en **mujeres**.",
+    "**3.** Es la causa más frecuente de **insuficiencia mitral primaria** que llega a cirugía, y puede romper cuerdas.",
+    "**4.** Con el Valsalva el VI se vacía más, el prolapso se **adelanta** y el soplo se hace **más largo**."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) de 2025, recordado por alumnos, pregunta 29"
+  },
+  {
+   "id": "ex-25-19",
+   "tema": "Valvulopatía mitral",
+   "enunciado": "En una estenosis mitral reumática grave sintomática, **¿qué hallazgo favorece la valvuloplastia percutánea con balón frente a la cirugía?**",
+   "opciones": [
+    "Puntuación de Wilkins de 12, con calcificación importante.",
+    "Trombo en la orejuela izquierda.",
+    "Puntuación de Wilkins de 8 o menos, sin insuficiencia mitral significativa ni trombo auricular.",
+    "Afectación grave asociada de la válvula aórtica que también requiere cirugía."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "La **valvuloplastia** funciona mejor con una **anatomía favorable**: una **puntuación de Wilkins de 8 o menos** (válvula móvil, poco engrosada, poco calcio y poco aparato subvalvular afectado), **sin insuficiencia mitral moderada o grave** y **sin trombo** en la aurícula izquierda.",
+    "**1.** Una válvula muy calcificada (Wilkins alto) tiene malos resultados con el balón.",
+    "**2.** El trombo auricular contraindica la valvuloplastia por riesgo embólico.",
+    "**4.** Si otra válvula requiere cirugía, se corrigen las dos en el mismo acto quirúrgico."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) de 2025, recordado por alumnos, pregunta 36. Enunciado y opciones reconstruidos a partir de lo que se recordaba"
+  },
+  {
+   "id": "ex-25-20",
+   "tema": "Aorta y aneurismas",
+   "enunciado": "**¿Cuál es la forma más frecuente de síndrome aórtico agudo y su localización más habitual?**",
+   "opciones": [
+    "Hematoma intramural de la aorta descendente.",
+    "Úlcera aterosclerótica penetrante de la aorta abdominal.",
+    "Disección aórtica, que afecta con más frecuencia a la aorta ascendente.",
+    "Rotura de un aneurisma abdominal."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "La **disección aórtica** es la forma más frecuente de síndrome aórtico agudo (la gran mayoría de los casos), y su localización más habitual es la **aorta ascendente** (tipo A de Stanford, en torno al 60 %).",
+    "**1.** El hematoma intramural es menos frecuente, y aparece sobre todo en la descendente.",
+    "**2.** La úlcera penetrante es la menos frecuente, y aparece sobre todo en la aorta descendente torácica.",
+    "**4.** La rotura de un aneurisma abdominal no se clasifica como síndrome aórtico agudo."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) de 2025, recordado por alumnos, pregunta 40. Enunciado y opciones reconstruidos a partir de lo que se recordaba"
+  },
+  {
+   "id": "ex-25-21",
+   "tema": "Síncope, canalopatías y muerte súbita",
+   "enunciado": "Sobre el **síndrome de QT largo**, **¿qué afirmación es correcta?**",
+   "opciones": [
+    "Siempre es congénito.",
+    "Suele asociarse a cardiopatía estructural.",
+    "Es un hallazgo casual del ECG sin trascendencia.",
+    "Puede producir muerte súbita."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "El QT largo predispone a **torsade de pointes**, que puede degenerar en **fibrilación ventricular** y causar **muerte súbita**.",
+    "**1.** Hay formas **congénitas** (canalopatías) y **adquiridas** (fármacos, hipopotasemia, hipomagnesemia).",
+    "**2.** Las formas congénitas aparecen típicamente en corazones **estructuralmente normales**.",
+    "**3.** Siempre tiene trascendencia: obliga a buscar la causa y a evitar los fármacos que alargan el QT."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) de 2025, recordado por alumnos, pregunta 43"
+  },
+  {
+   "id": "ex-25-22",
+   "tema": "Patología vascular no arteriosclerótica y venosa",
+   "enunciado": "**¿Qué síndrome compromete el flujo de la arteria vertebral por una oclusión proximal de la subclavia?**",
+   "opciones": [
+    "Síndrome de robo de la subclavia.",
+    "Síndrome del desfiladero torácico.",
+    "Síndrome de Leriche.",
+    "Síndrome del cascanueces."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "En el **robo de la subclavia**, una oclusión de la subclavia **proximal al origen de la vertebral** hace que, al mover el brazo, la sangre **baje por la vertebral** en sentido inverso para irrigarlo. Produce una insuficiencia vertebrobasilar (vértigo, ataxia, alteraciones visuales) y un pulso más débil en ese brazo.",
+    "**2.** El desfiladero torácico es una compresión del paquete neurovascular del brazo, no un robo vertebral.",
+    "**3.** El Leriche es una oclusión aortoilíaca.",
+    "**4.** El cascanueces es una compresión de la vena renal izquierda."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) de 2025, recordado por alumnos, pregunta 44. Enunciado y opciones reconstruidos a partir de lo que se recordaba"
+  },
+  {
+   "id": "ex-25-23",
+   "tema": "SCACEST e infarto",
+   "enunciado": "Paciente con un **SCACEST** de 2 horas de evolución atendido en un hospital sin hemodinámica. El traslado para hacer una angioplastia primaria supondría un retraso de **más de 120 minutos**. No tiene contraindicaciones. **¿Cuál es la actitud correcta?**",
+   "opciones": [
+    "Trasladarlo igualmente para la angioplastia primaria.",
+    "Administrar fibrinólisis y trasladarlo después a un centro con hemodinámica.",
+    "Esperar a las troponinas para confirmar el infarto.",
+    "Tratamiento conservador con antiagregación."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "Si la angioplastia primaria **no puede hacerse en menos de 120 minutos**, se administra **fibrinólisis** (en los primeros 10 minutos tras el diagnóstico) y se **traslada** al paciente a un centro con hemodinámica: angioplastia de rescate si fracasa, o coronariografía en 2–24 horas si tiene éxito (estrategia farmacoinvasiva).",
+    "**1.** Con un retraso tan largo, la fibrinólisis inmediata salva más miocardio.",
+    "**3.** El ECG ya es diagnóstico de SCACEST: no hay que esperar a las troponinas.",
+    "**4.** No reperfundir un SCACEST de menos de 12 horas es un error."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) de 2025, recordado por alumnos, pregunta 45. Enunciado y opciones reconstruidos a partir de lo que se recordaba"
+  },
+  {
+   "id": "ex-r3-01",
+   "tema": "Insuficiencia cardiaca",
+   "enunciado": "Mujer de 82 años, hipertensa, obesa y con FA permanente, con disnea, edemas, crepitantes basales y NT-proBNP elevado. El ecocardiograma muestra **FEVI conservada**, hipertrofia concéntrica del VI, aurícula izquierda dilatada y **E/e′ elevado**. **¿Cuál de estos fármacos reduce las recurrencias y la mortalidad cardiovascular?**",
+   "opciones": [
+    "Digoxina.",
+    "Furosemida crónica a dosis altas.",
+    "Inhibidores del SGLT2.",
+    "Ivabradina."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "Es una **IC con FEVI preservada**. Los **iSGLT2** (dapagliflozina, empagliflozina) son el primer tratamiento que ha demostrado reducir la **muerte cardiovascular y las hospitalizaciones** en este tipo de IC, y tienen recomendación de clase I.",
+    "**1.** La digoxina puede ayudar a controlar la frecuencia de la FA, pero no mejora el pronóstico.",
+    "**2.** Los diuréticos alivian la congestión, pero no reducen la mortalidad, y a dosis altas mantenidas empeoran la función renal.",
+    "**4.** La ivabradina solo actúa en ritmo sinusal, y la paciente está en FA."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 1"
+  },
+  {
+   "id": "ex-r3-02",
+   "tema": "Miocardiopatías y miocarditis",
+   "enunciado": "Varón de 27 años con **miocardiopatía hipertrófica obstructiva**, tratado con bisoprolol 10 mg. El ecocardiograma muestra un **septo de 32 mm** y un gradiente dinámico grave. Consulta por un **síncope inexplicado**. **¿Cómo se procede?**",
+   "opciones": [
+    "Implantar un DAI.",
+    "Ablación septal con alcohol.",
+    "Antagonistas del calcio a dosis altas.",
+    "Observación clínica."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "Tiene dos factores mayores de riesgo de muerte súbita: un **grosor de pared de 30 mm o más** y un **síncope inexplicado** reciente. Está indicado un **DAI** en prevención primaria. La obstrucción se trata aparte, pero no protege de la muerte súbita arrítmica.",
+    "**2.** La reducción septal mejora los síntomas por la obstrucción, pero no sustituye al DAI.",
+    "**3.** Los antagonistas del calcio no reducen el riesgo de muerte súbita, y el verapamilo con gradiente grave puede ser peligroso.",
+    "**4.** Con estos factores de riesgo, observar sería un error."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 2"
+  },
+  {
+   "id": "ex-r3-03",
+   "tema": "Insuficiencia cardiaca",
+   "enunciado": "**¿Cuál de estos datos NO sugiere una disminución del gasto cardiaco?**",
+   "opciones": [
+    "Hipotensión arterial.",
+    "Disminución del lactato.",
+    "Disminución del nivel de conciencia.",
+    "Insuficiencia renal."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "El **bajo gasto** produce hipoperfusión: el metabolismo anaerobio **eleva el lactato**. Un lactato que **baja** indica que la perfusión mejora.",
+    "**1.** La hipotensión es un signo de bajo gasto.",
+    "**3.** La hipoperfusión cerebral disminuye el nivel de conciencia.",
+    "**4.** La hipoperfusión renal produce oliguria e insuficiencia renal."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 3"
+  },
+  {
+   "id": "ex-r3-04",
+   "tema": "Miocardiopatías y miocarditis",
+   "enunciado": "**¿Qué podemos encontrar en la miocardiopatía restrictiva?**",
+   "opciones": [
+    "Presiones de llenado izquierdas reducidas.",
+    "Presiones de llenado derechas reducidas.",
+    "Colapso mesosistólico de las sigmoideas aórticas.",
+    "Ninguna de las anteriores."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "En la miocardiopatía restrictiva los ventrículos son rígidos y las **presiones de llenado están elevadas en ambos lados**. Ninguna de las tres opciones aparece en ella.",
+    "**1 y 2.** Las presiones de llenado están **elevadas**, no reducidas.",
+    "**3.** El colapso mesosistólico de las sigmoideas aórticas es propio de la miocardiopatía hipertrófica obstructiva."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 4"
+  },
+  {
+   "id": "ex-r3-05",
+   "tema": "Insuficiencia cardiaca",
+   "enunciado": "Paciente con **IC con FEVI reducida** que sigue sintomático pese a un **betabloqueante y un IECA** a dosis óptimas. **¿Qué se debe añadir?**",
+   "opciones": [
+    "Un antagonista del calcio no dihidropiridínico (verapamilo o diltiazem).",
+    "Un iSGLT2 y un antagonista del receptor mineralocorticoide.",
+    "Un antagonista mineralocorticoide junto con un antagonista del calcio.",
+    "Un antagonista del calcio en sustitución del betabloqueante."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "Los **cuatro pilares** del tratamiento de la IC con FEVI reducida son: **betabloqueante**, **IECA o ARNI** (mejor ARNI), **antagonista mineralocorticoide** (espironolactona, eplerenona) e **iSGLT2**. A este paciente le faltan los dos últimos.",
+    "**1, 3 y 4.** El verapamilo y el diltiazem son **inotropos negativos** y están contraindicados en la IC con FEVI reducida. Ningún antagonista del calcio mejora su pronóstico."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 8. Algunas opciones se han reconstruido porque el enunciado recordado estaba incompleto"
+  },
+  {
+   "id": "ex-r3-06",
+   "tema": "Miocardiopatías y miocarditis",
+   "enunciado": "Mujer de 65 años sin factores de riesgo que acude con **dolor torácico opresivo y datos de insuficiencia cardiaca dos horas después de recibir una mala noticia**. El ECG muestra elevación del ST en precordiales y la coronariografía no tiene lesiones significativas. Sospechando un **síndrome de Takotsubo**, **¿qué afirmación es correcta?**",
+   "opciones": [
+    "El ecocardiograma mostrará una discinesia posterobasal con hipercontractilidad del resto de segmentos.",
+    "Hay que tratarla con revascularización urgente.",
+    "Si tiene disfunción grave, hay que tratarla con inotropos catecolaminérgicos.",
+    "Todas son falsas."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "En el **Takotsubo**, típico de **mujeres posmenopáusicas** tras un estrés intenso, la alteración clásica es una **acinesia apical** con **hipercontractilidad basal** (el ventrículo en forma de ánfora). Las coronarias son normales y la función suele recuperarse en semanas. Las tres opciones son falsas.",
+    "**1.** El patrón típico es apical, no posterobasal.",
+    "**2.** No hay lesiones coronarias que revascularizar.",
+    "**3.** Se cree que la causa es una descarga de **catecolaminas**: los inotropos catecolaminérgicos se **evitan** (pueden empeorar el cuadro y la obstrucción del tracto de salida)."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 9 (la imagen original se describe en el enunciado)"
+  },
+  {
+   "id": "ex-r3-07",
+   "tema": "Aorta y aneurismas",
+   "enunciado": "Mujer de 50 años, hipertensa, con **dolor súbito muy intenso interescapular y epigástrico** irradiado en cinturón. La angio-TC (corte sagital) muestra una **membrana intimal que separa dos luces** a lo largo de la aorta torácica descendente. **¿Cuál es el diagnóstico?**",
+   "opciones": [
+    "Disección aórtica.",
+    "Rotura aórtica.",
+    "Hematoma intramural.",
+    "Úlcera aterosclerótica penetrante."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "El dolor brusco, intenso y **migratorio** en un hipertenso, con un **flap intimal** que separa una **luz verdadera y una falsa**, es una **disección aórtica**. Si afecta solo a la descendente es una **tipo B** de Stanford.",
+    "**2.** La rotura daría sangrado extraaórtico (hemotórax, hematoma periaórtico) y shock.",
+    "**3.** El hematoma intramural engrosa la pared sin flap ni falsa luz con flujo.",
+    "**4.** La úlcera penetrante es un cráter en una placa aterosclerótica, sin flap extenso."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 10 (la imagen original se describe en el enunciado)"
+  },
+  {
+   "id": "ex-r3-08",
+   "tema": "Valvulopatía aórtica",
+   "enunciado": "Paciente de 52 años con **disnea de esfuerzo**. El estudio muestra una **estenosis aórtica calcificada** con un **área valvular de 0,7 cm²**. **¿Cuál es la actitud indicada?**",
+   "opciones": [
+    "Tratamiento conservador.",
+    "Esperar a que aparezcan angina o síncope para indicar la cirugía.",
+    "Sustitución valvular aórtica.",
+    "Valvuloplastia con balón como tratamiento definitivo."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "Un área de **0,7 cm²** (menos de 1 cm²) es una estenosis aórtica **grave**, y la disnea de esfuerzo la hace **sintomática**: está indicada la **sustitución valvular**. A los 52 años, normalmente por cirugía.",
+    "**1.** El tratamiento médico no cambia el pronóstico: la supervivencia cae mucho una vez aparecen los síntomas.",
+    "**2.** La disnea ya es un síntoma suficiente. No hay que esperar a otros.",
+    "**4.** En el adulto la valvuloplastia aórtica solo sirve como puente o paliación: la reestenosis es precoz."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 11. Algunas opciones se han reconstruido porque el enunciado recordado estaba incompleto"
+  },
+  {
+   "id": "ex-r3-09",
+   "tema": "Síndrome coronario crónico",
+   "enunciado": "Sobre la **revascularización coronaria**, **¿cuál es FALSA?**",
+   "opciones": [
+    "La enfermedad de tres vasos con disfunción del VI no se revasculariza.",
+    "La edad avanzada y la disfunción del VI aumentan el riesgo operatorio.",
+    "La angina desaparece o mejora en el 90 % de los casos.",
+    "La permeabilidad es mayor en los injertos de mamaria interna que en los de vena safena."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "La **enfermedad de tres vasos con disfunción del VI** es precisamente donde la **cirugía de revascularización** mejora la supervivencia. Por eso la opción 1 es falsa.",
+    "**2.** La edad y la disfunción ventricular aumentan el riesgo de la cirugía, aunque también su beneficio.",
+    "**3.** La revascularización alivia la angina en la gran mayoría de los pacientes.",
+    "**4.** La arteria **mamaria interna** tiene una permeabilidad a 10 años muy superior a la de la vena safena."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 13"
+  },
+  {
+   "id": "ex-r3-10",
+   "tema": "Aorta y aneurismas",
+   "enunciado": "Paciente con **dolor abdominal brusco, irradiado a la región lumbar, y shock**. **¿Cuál es el diagnóstico más probable?**",
+   "opciones": [
+    "Síndrome de Leriche.",
+    "Obstrucción de la arteria mesentérica superior.",
+    "Rotura de un aneurisma de aorta abdominal.",
+    "Apendicitis aguda."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "La tríada **dolor abdominal o lumbar brusco + shock + masa pulsátil** es la **rotura de un aneurisma de aorta abdominal**. Es una emergencia quirúrgica (cirugía abierta o endovascular).",
+    "**1.** El Leriche es una oclusión aortoilíaca crónica con claudicación e impotencia.",
+    "**2.** La isquemia mesentérica da un dolor desproporcionado a la exploración, sin irradiación lumbar típica ni shock inicial.",
+    "**4.** La apendicitis no da un cuadro brusco con shock."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 14. Se repite en el examen de 2025"
+  },
+  {
+   "id": "ex-r3-11",
+   "tema": "Taquiarritmias",
+   "enunciado": "Paciente de 60 años con **crisis de fibrilación auricular**. Sobre la **ablación de las venas pulmonares**, **¿qué afirmación es correcta?**",
+   "opciones": [
+    "Ha demostrado reducir la mortalidad a largo plazo en todos los pacientes.",
+    "Evita las recurrencias en el 90 % de los casos.",
+    "Es una indicación clara en pacientes sintomáticos en los que han fracasado los antiarrítmicos.",
+    "Todas son correctas."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "La **ablación (aislamiento de las venas pulmonares)** está indicada en la **FA sintomática** cuando **fracasan o no se toleran los antiarrítmicos**, y en algunos pacientes como primera opción.",
+    "**1.** No ha demostrado reducir la mortalidad de forma general. Solo hay datos favorables en subgrupos (por ejemplo, IC con FEVI reducida).",
+    "**2.** El éxito es menor, sobre todo en la FA persistente, y a veces hace falta repetirla.",
+    "**4.** Las opciones 1 y 2 son falsas."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 15"
+  },
+  {
+   "id": "ex-r3-12",
+   "tema": "Taquiarritmias",
+   "enunciado": "Varón de 80 años, diabético e hipertenso, con una **FA a 73 lpm**. **¿Cuál es la estrategia más correcta?**",
+   "opciones": [
+    "Cardioversión eléctrica.",
+    "Ablación de las venas pulmonares.",
+    "Anticoagulación oral.",
+    "Todas son correctas."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "Con **edad de 75 años o más (2 puntos)**, **HTA (1)** y **diabetes (1)**, su CHA₂DS₂-VA es de **4**: la prioridad es la **anticoagulación oral** (preferiblemente un ACOD). La frecuencia ya está controlada.",
+    "**1 y 2.** En un anciano con FA bien tolerada y frecuencia controlada no es prioritario restaurar el ritmo.",
+    "**4.** Las opciones 1 y 2 no son la estrategia más correcta."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 16"
+  },
+  {
+   "id": "ex-r3-13",
+   "tema": "Taquiarritmias",
+   "enunciado": "Respecto a las **extrasístoles**, **¿qué afirmación es correcta?**",
+   "opciones": [
+    "Las ventriculares tienen el QRS estrecho.",
+    "Las ventriculares tienen siempre mal pronóstico.",
+    "El pronóstico depende de que haya o no cardiopatía estructural.",
+    "Todas son correctas."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "Lo que marca el pronóstico de las extrasístoles es la **presencia de cardiopatía estructural**. Sin ella, son benignas aunque sean frecuentes.",
+    "**1.** Las ventriculares tienen el **QRS ancho**.",
+    "**2.** En un corazón sano tienen buen pronóstico.",
+    "**4.** Las opciones 1 y 2 son falsas."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 17"
+  },
+  {
+   "id": "ex-r3-14",
+   "tema": "Taquiarritmias",
+   "enunciado": "Sobre la escala **CHA₂DS₂-VA** de las guías ESC de 2024, **¿qué afirmación es correcta?**",
+   "opciones": [
+    "Estima el riesgo de muerte súbita.",
+    "Estima el riesgo de complicaciones de la ablación con radiofrecuencia.",
+    "Estima el riesgo de ictus o embolia en la FA, y ya no puntúa el sexo femenino.",
+    "Solo se aplica a la FA permanente."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "La escala **CHA₂DS₂-VA** estima el **riesgo de ictus y embolia sistémica** en la FA y decide la anticoagulación: con **2 o más** puntos se recomienda anticoagular y con 1 se considera. Puntúa: **C**, insuficiencia cardiaca (1); **H**, hipertensión (1); **A₂**, edad de 75 años o más (2); **D**, diabetes (1); **S₂**, ictus, AIT o embolia previos (2); **V**, enfermedad vascular (1); **A**, edad de 65–74 años (1). En 2024 se **retiró el sexo femenino** de la antigua CHA₂DS₂-VASc.",
+    "**1.** No estima la muerte súbita.",
+    "**2.** No estima el riesgo de la ablación.",
+    "**4.** Se aplica sea cual sea el tipo de FA: el riesgo embólico no depende de si es paroxística o permanente."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 18 y examen de 2025, pregunta 41. Opciones reconstruidas"
+  },
+  {
+   "id": "ex-r3-15",
+   "tema": "Taquiarritmias",
+   "enunciado": "Varón de 17 años que nota **palpitaciones durante un partido de fútbol**. En urgencias tiene una PA de 135/75 mmHg y el ECG muestra una **taquicardia irregular de QRS ancho y variable** a unos 240 lpm (**FA preexcitada**). **Señale la respuesta correcta:**",
+   "opciones": [
+    "Por su edad tiene bajo riesgo de muerte súbita.",
+    "Hay que tratarlo de inmediato con digoxina.",
+    "Se trata de un flutter auricular.",
+    "Como está estable, puede tratarse con antiarrítmicos que frenen la vía accesoria (grupo Ic o procainamida)."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "En la **FA preexcitada** con el paciente **estable**, se usan fármacos que **frenan la vía accesoria** (procainamida, flecainida o similares). Si está inestable, cardioversión eléctrica. Después hay que hacer un estudio electrofisiológico.",
+    "**1.** Una FA que conduce muy rápido por la vía accesoria es un marcador de **alto riesgo** de fibrilación ventricular.",
+    "**2.** La **digoxina** (y el verapamilo, el diltiazem o la adenosina) bloquea el nodo AV y favorece la conducción por la vía accesoria: puede provocar una FV. Está **contraindicada**.",
+    "**3.** Es irregular con QRS cambiantes: FA preexcitada, no flutter."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 19. El ECG original no se conserva; se describe la FA preexcitada que implican las respuestas"
+  },
+  {
+   "id": "ex-r3-16",
+   "tema": "Taquiarritmias",
+   "enunciado": "En el caso anterior (FA preexcitada en un joven), una vez resuelto el episodio agudo, **¿cómo se actúa?**",
+   "opciones": [
+    "Implantar un DAI.",
+    "Implantar un marcapasos y hacer una ablación del nodo AV.",
+    "Hacer un estudio electrofisiológico y una ablación de la vía accesoria.",
+    "Derivarlo a consulta y mantener la digoxina a largo plazo."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "La **ablación de la vía accesoria** con radiofrecuencia es **curativa** y está indicada tras una FA preexcitada, por su riesgo de muerte súbita. Se hace en un estudio electrofisiológico.",
+    "**1.** El DAI no elimina el sustrato, y la ablación sí lo hace.",
+    "**2.** Ablar el nodo AV no sirve: el peligro es la vía accesoria, que quedaría intacta.",
+    "**4.** La digoxina está contraindicada en el WPW."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 20"
+  },
+  {
+   "id": "ex-r3-17",
+   "tema": "Hipertensión pulmonar",
+   "enunciado": "**¿Cuál de los siguientes NO es un dato de mal pronóstico en la hipertensión arterial pulmonar?**",
+   "opciones": [
+    "Fenómeno de Raynaud.",
+    "Saturación venosa mixta (en arteria pulmonar) del 60 %.",
+    "Índice cardiaco menor de 2 L/min/m².",
+    "NT-proBNP bajo tras el tratamiento."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "Un **NT-proBNP que baja** tras el tratamiento indica **buena respuesta** y mejor pronóstico.",
+    "**1.** El Raynaud en la HAP se asocia a peor pronóstico.",
+    "**2.** Una saturación venosa mixta baja (menos del 63–65 %) indica bajo gasto y mal pronóstico.",
+    "**3.** Un índice cardiaco bajo es un marcador hemodinámico de mal pronóstico."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 21"
+  },
+  {
+   "id": "ex-r3-18",
+   "tema": "Taquiarritmias",
+   "enunciado": "Sobre el **mecanismo y la localización** de las taquiarritmias auriculares, **señale la correcta:**",
+   "opciones": [
+    "El flutter común se debe a una reentrada en la aurícula derecha.",
+    "El WPW se debe a un automatismo.",
+    "La FA se debe a una reentrada en la aurícula izquierda.",
+    "1 y 3 son correctas."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "El **flutter común** es una **macrorreentrada en la aurícula derecha** alrededor del istmo cavotricuspídeo. La **FA** suele iniciarse por focos en las **venas pulmonares** y se mantiene por **múltiples reentradas** en la **aurícula izquierda**. Por eso el examen da por buenas la 1 y la 3.",
+    "**1 y 3.** Cada una es correcta, pero la respuesta completa es la 4.",
+    "**2.** Las taquicardias del WPW son **reentradas** que usan la vía accesoria."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 22 y examen de 2025, pregunta 48"
+  },
+  {
+   "id": "ex-r3-19",
+   "tema": "Patología vascular no arteriosclerótica y venosa",
+   "enunciado": "Mujer de 62 años con **disnea súbita y dolor torácico pleurítico**. El ecocardiograma muestra un **VD dilatado** con **aplanamiento del septo interventricular** (VI en forma de «D»). **¿Cuál es el diagnóstico más probable?**",
+   "opciones": [
+    "Infarto inferior.",
+    "Taponamiento cardiaco.",
+    "Tromboembolismo pulmonar agudo.",
+    "Miocardiopatía dilatada."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "La disnea brusca con dolor pleurítico y **sobrecarga aguda del VD** (VD dilatado, septo aplanado que deja al VI en forma de «D») sugiere un **TEP agudo**. Se confirma con angio-TC pulmonar.",
+    "**1.** El infarto inferior puede afectar al VD, pero no da dolor pleurítico ni este patrón de sobrecarga de presión.",
+    "**2.** El taponamiento requiere un derrame pericárdico con colapso de cavidades derechas.",
+    "**4.** La miocardiopatía dilatada es crónica y afecta sobre todo al VI."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 25. Se ha retirado el dato del dímero D, que el alumno recordaba con dudas"
+  },
+  {
+   "id": "ex-r3-20",
+   "tema": "Endocarditis infecciosa",
+   "enunciado": "Paciente de 60 años con **fiebre persistente** y sospecha de **endocarditis infecciosa**, con un **ecocardiograma transtorácico negativo**. **¿Qué hay que hacer a continuación?**",
+   "opciones": [
+    "Repetir el transtorácico a las 24 horas.",
+    "Una resonancia magnética.",
+    "Un ecocardiograma transesofágico.",
+    "Iniciar antibióticos y no repetir pruebas de imagen."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "Si la **sospecha clínica es alta** y el transtorácico es negativo, se hace un **ecocardiograma transesofágico**, que es mucho más **sensible** para las vegetaciones, los abscesos y las prótesis. Si también es negativo y la sospecha persiste, se repite en 5–7 días o se usan otras técnicas (PET-TC).",
+    "**1.** Repetir el transtorácico a las 24 horas aporta poco.",
+    "**2.** La resonancia no es la prueba de elección para las vegetaciones valvulares.",
+    "**4.** Un transtorácico negativo no descarta la endocarditis."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 26"
+  },
+  {
+   "id": "ex-r3-21",
+   "tema": "Ecocardiografía",
+   "enunciado": "**¿Cuál es el parámetro más usado en el ecocardiograma para valorar la función sistólica del VI?**",
+   "opciones": [
+    "Diámetro telediastólico del VI.",
+    "Fracción de eyección del VI.",
+    "Cociente E/A del flujo mitral.",
+    "Tiempo de desaceleración del flujo mitral."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "La **FEVI** es el parámetro de referencia de la función sistólica: clasifica la insuficiencia cardiaca (reducida, ligeramente reducida o preservada) y guía tratamientos como el DAI o la TRC. Se calcula con el método de Simpson biplano.",
+    "**1.** El diámetro informa de la dilatación, no de la contractilidad.",
+    "**3 y 4.** El E/A y el tiempo de desaceleración valoran la **función diastólica**."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 27"
+  },
+  {
+   "id": "ex-r3-22",
+   "tema": "Valvulopatía tricúspide",
+   "enunciado": "Varón de 75 años con **insuficiencia cardiaca derecha**. El ecocardiograma muestra una **insuficiencia tricúspide grave** con **VD y anillo tricuspídeo dilatados** y **velos sin lesiones**. **¿Cuál es la causa más probable?**",
+   "opciones": [
+    "Endocarditis infecciosa.",
+    "Enfermedad reumática.",
+    "Insuficiencia tricúspide secundaria (funcional).",
+    "Prolapso valvular tricuspídeo."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "Con los **velos normales** y el **anillo y el VD dilatados**, es una **insuficiencia tricúspide secundaria (funcional)**, la forma más frecuente. Los velos no coaptan porque el anillo está dilatado y el VD los tracciona.",
+    "**1, 2 y 4.** La endocarditis, la fiebre reumática y el prolapso son causas **primarias**: lesionan los propios velos."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 29"
+  },
+  {
+   "id": "ex-r3-23",
+   "tema": "Valvulopatía tricúspide",
+   "enunciado": "Mujer de 60 años con **hipertensión pulmonar** y una **insuficiencia tricúspide secundaria** a ella. **¿Qué se apreciará en el ecocardiograma?**",
+   "opciones": [
+    "Disminución del chorro de insuficiencia tricúspide.",
+    "Aumento del gradiente entre la aurícula y el ventrículo derechos en diástole.",
+    "Dilatación de la aurícula y del ventrículo derechos.",
+    "Disminución del tamaño del VI como hallazgo principal."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "La hipertensión pulmonar sobrecarga el VD, que se **hipertrofia y se dilata**. La regurgitación sobrecarga a su vez la **aurícula derecha**, que también se **dilata**.",
+    "**1.** El chorro está aumentado, y su velocidad permite estimar la presión pulmonar.",
+    "**2.** Un gradiente diastólico entre aurícula y ventrículo derechos es propio de la **estenosis** tricúspide.",
+    "**4.** El VI puede verse comprimido por el septo, pero no es el hallazgo principal."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 30"
+  },
+  {
+   "id": "ex-r3-24",
+   "tema": "Valvulopatía aórtica",
+   "enunciado": "Mujer de 23 años con **estenosis aórtica grave sintomática** que **desea tener hijos**. **¿Cuál es el tratamiento más adecuado?**",
+   "opciones": [
+    "Prótesis metálica.",
+    "TAVI.",
+    "Prótesis biológica.",
+    "Operación de Ross."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "En la **operación de Ross** se pasa la **válvula pulmonar propia** a posición aórtica (**autoinjerto**) y se coloca un homoinjerto en la pulmonar. En una mujer joven que quiere gestar evita la **anticoagulación** (teratógena y hemorrágica en el embarazo) y tiene buena durabilidad y hemodinámica.",
+    "**1.** La prótesis mecánica obliga a anticoagular de por vida: en el embarazo hay riesgo de embriopatía por los antagonistas de la vitamina K y de trombosis protésica.",
+    "**2.** La TAVI no está indicada en pacientes tan jóvenes.",
+    "**3.** La bioprótesis evita la anticoagulación, pero degenera pronto en jóvenes y obligará a reoperar."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 31"
+  },
+  {
+   "id": "ex-r3-25",
+   "tema": "Valvulopatía aórtica",
+   "enunciado": "**¿Con qué hallazgo cursa típicamente la estenosis aórtica grave?**",
+   "opciones": [
+    "Hipertrofia del VI.",
+    "Dilatación del VI.",
+    "Hipertensión pulmonar.",
+    "Dilatación de la aurícula izquierda."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "La estenosis aórtica es una **sobrecarga de presión**: el VI responde con una **hipertrofia concéntrica** que mantiene el gasto a costa de rigidez, angina e isquemia subendocárdica.",
+    "**2.** La dilatación del VI aparece solo en fases avanzadas, cuando el ventrículo fracasa.",
+    "**3 y 4.** La hipertensión pulmonar y la dilatación auricular pueden aparecer tardíamente, pero no son lo característico."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 32"
+  },
+  {
+   "id": "ex-r3-26",
+   "tema": "Valvulopatía aórtica",
+   "enunciado": "**¿Qué patología NO produce una insuficiencia aórtica aguda?**",
+   "opciones": [
+    "Endocarditis infecciosa.",
+    "Fiebre reumática.",
+    "Disección aórtica.",
+    "Rotura de un aneurisma de la aorta ascendente."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "La **fiebre reumática** produce una insuficiencia aórtica **crónica**, por retracción progresiva de los velos a lo largo de años.",
+    "**1.** La endocarditis perfora o destruye los velos de forma aguda.",
+    "**3.** La disección tipo A puede desinsertar los velos o dilatar el anillo bruscamente.",
+    "**4.** La patología aguda de la aorta ascendente también puede dejar la válvula incompetente de forma aguda."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 33 y examen de 2025, pregunta 10"
+  },
+  {
+   "id": "ex-r3-27",
+   "tema": "Valvulopatía aórtica",
+   "enunciado": "**¿En cuál de estos pacientes NO está indicada una TAVI?**",
+   "opciones": [
+    "Paciente de 75 años con estenosis aórtica grave y enfermedad coronaria.",
+    "Paciente de 65 años con estenosis aórtica grave y riesgo quirúrgico elevado.",
+    "Paciente de 39 años con válvula aórtica bicúspide.",
+    "Paciente de 93 años con doble lesión aórtica."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "En un paciente **joven (39 años)** con **válvula bicúspide**, lo indicado es la **cirugía**: la TAVI no tiene datos de durabilidad suficientes en jóvenes, y la anatomía bicúspide (a menudo con dilatación aórtica) es menos favorable.",
+    "**1.** A los 75 años la TAVI es una opción preferente, y la enfermedad coronaria puede tratarse con intervencionismo.",
+    "**2.** Un riesgo quirúrgico alto es indicación de TAVI aunque el paciente sea más joven.",
+    "**4.** En un paciente muy anciano con estenosis predominante, la TAVI es la opción razonable."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 34"
+  },
+  {
+   "id": "ex-r3-28",
+   "tema": "Cardiopatías congénitas",
+   "enunciado": "**¿Qué afirmación sobre la transposición de las grandes arterias es cierta?**",
+   "opciones": [
+    "Debuta con cianosis en las primeras horas de vida.",
+    "Debuta con insuficiencia cardiaca en las primeras horas de vida.",
+    "Tiene un cortocircuito izquierda-derecha.",
+    "Se trata cerrando el ductus con indometacina."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "En la TGA las circulaciones van **en paralelo**: el recién nacido presenta **cianosis intensa en las primeras horas**, que no mejora con oxígeno.",
+    "**2.** La insuficiencia cardiaca aparece más tarde (días o semanas), sobre todo si hay una CIV grande.",
+    "**3.** La supervivencia depende de la **mezcla** de sangre entre ambas circulaciones (foramen oval, ductus, CIV), no de un cortocircuito izquierda-derecha.",
+    "**4.** Al contrario: se administra **prostaglandina E1** para **mantener abierto** el ductus, y a veces se hace una atrioseptostomía de Rashkind."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 35"
+  },
+  {
+   "id": "ex-r3-29",
+   "tema": "Cardiopatías congénitas",
+   "enunciado": "Paciente con una **diferencia de pulsos**: **femorales débiles** y braquiales amplios. **¿Cuál es el diagnóstico?**",
+   "opciones": [
+    "CIV.",
+    "Coartación de aorta.",
+    "CIA.",
+    "Tetralogía de Fallot."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "La **coartación de aorta** produce **HTA en los brazos** con **pulsos femorales débiles y retrasados**. Hay que medir la presión en los brazos y en las piernas.",
+    "**1, 3 y 4.** La CIV, la CIA y el Fallot no producen diferencia de pulsos entre brazos y piernas."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 36"
+  },
+  {
+   "id": "ex-r3-30",
+   "tema": "Cardiopatías congénitas",
+   "enunciado": "**¿Cuál de estas cardiopatías NO se beneficia de mantener el ductus arterioso abierto?**",
+   "opciones": [
+    "CIV.",
+    "Transposición completa de las grandes arterias.",
+    "Corazón izquierdo hipoplásico.",
+    "Coartación aórtica grave del neonato."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "La **CIV** ya tiene hiperaflujo pulmonar por un cortocircuito izquierda-derecha. Un ductus abierto **añadiría más** hiperaflujo e insuficiencia cardiaca.",
+    "**2.** En la TGA el ductus permite la **mezcla** entre las dos circulaciones.",
+    "**3.** En el corazón izquierdo hipoplásico el **flujo sistémico** depende del ductus.",
+    "**4.** En la coartación grave del neonato la mitad inferior del cuerpo depende del ductus."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 37"
+  },
+  {
+   "id": "ex-r3-31",
+   "tema": "Cardiopatías congénitas",
+   "enunciado": "**¿Cuál de las siguientes presenta hiperaflujo pulmonar?**",
+   "opciones": [
+    "Coartación de aorta.",
+    "Tetralogía de Fallot.",
+    "Atresia pulmonar.",
+    "CIA."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "La **CIA** tiene un **cortocircuito izquierda-derecha** a nivel auricular: sobrecarga de volumen del VD e **hiperaflujo pulmonar**.",
+    "**1.** La coartación es obstructiva, sin cortocircuito.",
+    "**2 y 3.** El Fallot y la atresia pulmonar tienen **hipoaflujo** pulmonar."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 38"
+  },
+  {
+   "id": "ex-r3-32",
+   "tema": "Cardiopatías congénitas",
+   "enunciado": "**¿Qué es correcto en las cardiopatías con hiperaflujo pulmonar?**",
+   "opciones": [
+    "Tienen un cortocircuito derecha-izquierda.",
+    "El Qp/Qs es mayor de 1.",
+    "La cianosis es predominante.",
+    "Es excepcional que desarrollen hipertensión pulmonar."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "En el hiperaflujo pulmonar el **flujo pulmonar (Qp)** supera al **sistémico (Qs)**: **Qp/Qs mayor de 1**. Por encima de 1,5 suele indicarse el cierre del defecto.",
+    "**1.** El cortocircuito es **izquierda-derecha**.",
+    "**3.** No son cianóticas, salvo cuando se invierte el cortocircuito (Eisenmenger).",
+    "**4.** Al contrario: el hiperaflujo mantenido lleva a la **hipertensión pulmonar**."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 39"
+  },
+  {
+   "id": "ex-r3-33",
+   "tema": "SCASEST",
+   "enunciado": "**¿Cuál de los siguientes NO está indicado en todos los pacientes con síndrome coronario agudo?**",
+   "opciones": [
+    "iSGLT2.",
+    "AAS.",
+    "Ticagrelor u otro segundo antiagregante.",
+    "Estatinas de alta potencia."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "Los **iSGLT2** se indican si hay **diabetes, insuficiencia cardiaca o enfermedad renal**, no de forma sistemática en todo síndrome coronario agudo.",
+    "**2 y 3.** La **doble antiagregación** (AAS + inhibidor del P2Y12) es universal tras un SCA, salvo contraindicación.",
+    "**4.** Las **estatinas de alta potencia** se indican en todos, con un objetivo de LDL menor de 55 mg/dL."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 40"
+  },
+  {
+   "id": "ex-r3-34",
+   "tema": "Bradiarritmias",
+   "enunciado": "Mujer de 60 años con **mareos y pérdidas de conciencia**. En el ECG las **ondas P van a su ritmo regular** y los **QRS a otro ritmo, más lento y también regular**, sin relación entre ambos (disociación AV). **¿Cuál es el diagnóstico?**",
+   "opciones": [
+    "Wolff-Parkinson-White.",
+    "Bloqueo AV de primer grado.",
+    "Bloqueo AV de tercer grado.",
+    "Bloqueo AV de segundo grado Mobitz II."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "Cuando aurículas y ventrículos laten **cada uno a su ritmo**, sin que ninguna P conduzca, es un **bloqueo AV completo (de tercer grado)**. Con síncopes (crisis de Stokes-Adams) tiene indicación de **marcapasos**.",
+    "**1.** El WPW tiene PR corto y onda delta, con conducción 1:1.",
+    "**2.** En el primer grado todas las P conducen, con PR largo.",
+    "**4.** En el Mobitz II hay **algunas** P bloqueadas con un PR constante en las que conducen. No hay disociación completa."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 41. Se repite en el examen de 2025 (la imagen original se describe en el enunciado)"
+  },
+  {
+   "id": "ex-r3-35",
+   "tema": "SCACEST e infarto",
+   "enunciado": "Paciente de 74 años, hipertenso y dislipémico, con **dolor centrotorácico en reposo irradiado a la mandíbula y al brazo izquierdo**. El ECG muestra **elevación del ST en II, III y aVF**. **¿Cuál es el diagnóstico?**",
+   "opciones": [
+    "SCACEST anterior.",
+    "SCACEST derecho.",
+    "SCACEST inferior.",
+    "SCASEST inferior."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "La **elevación del ST en II, III y aVF** indica un **SCACEST de cara inferior**, habitualmente por la coronaria derecha. Conviene registrar V3R–V4R para descartar una extensión al VD.",
+    "**1.** La cara anterior se ve en V1–V4.",
+    "**2.** El infarto de VD se diagnostica con elevación del ST en las precordiales derechas (V4R).",
+    "**4.** Con elevación del ST no es un SCASEST."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 42 (la imagen original se describe en el enunciado)"
+  },
+  {
+   "id": "ex-r3-36",
+   "tema": "SCACEST e infarto",
+   "enunciado": "Paciente con factores de riesgo que ingresa en **shock cardiogénico**. El ECG muestra un **descenso del ST difuso en muchas derivaciones** con **elevación del ST en aVR**. **¿Cuál es la arteria responsable más probable?**",
+   "opciones": [
+    "Tronco coronario izquierdo.",
+    "Segunda diagonal.",
+    "Obtusa marginal.",
+    "Arteria conal."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "El patrón de **descenso del ST difuso con elevación en aVR** indica una **isquemia subendocárdica extensa**, típica de la afectación del **tronco coronario izquierdo** (o de una enfermedad de tres vasos). Con shock, obliga a una coronariografía inmediata.",
+    "**2 y 3.** Una rama diagonal u obtusa marginal produciría una afectación localizada, no difusa con shock.",
+    "**4.** La arteria conal irriga el infundíbulo del VD y no causa este cuadro."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 45 (la imagen original se describe en el enunciado)"
+  },
+  {
+   "id": "ex-r3-37",
+   "tema": "Trasplante y asistencias ventriculares",
+   "enunciado": "**¿Cuál de los siguientes NO es una contraindicación (factor de mayor riesgo) para el trasplante cardiaco?**",
+   "opciones": [
+    "Tabaco, alcohol o drogas.",
+    "Entorno psicosocial desfavorable.",
+    "Enfermedad vascular cerebral o periférica grave no tratable.",
+    "Índice de masa corporal de 24 kg/m²."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "Un **IMC de 24** es **normal**. La obesidad importante sí es un factor de riesgo, pero este peso no lo es.",
+    "**1.** El consumo activo de tóxicos contraindica el trasplante (hay que dejar de fumar al menos 6 meses).",
+    "**2.** Un entorno que impida la adherencia al tratamiento es una contraindicación.",
+    "**3.** La enfermedad vascular grave aumenta mucho la morbimortalidad."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 45 (segunda pregunta con ese número en el documento)"
+  },
+  {
+   "id": "ex-r3-38",
+   "tema": "Trasplante y asistencias ventriculares",
+   "enunciado": "Paciente **trasplantado** de corazón con **convulsiones, cefalea y temblor** de manos. Hace poco empezó a tomar **zumo de pomelo**. **¿Qué fármaco causa la toxicidad?**",
+   "opciones": [
+    "Tacrolimus.",
+    "Ticagrelor.",
+    "Ustekinumab.",
+    "Infliximab."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "El **zumo de pomelo** inhibe el **citocromo P450 3A4** y **eleva los niveles de tacrolimus** (y de ciclosporina). Su toxicidad produce **neurotoxicidad** (temblor, cefalea, convulsiones) y nefrotoxicidad.",
+    "**2.** El ticagrelor no forma parte de la inmunosupresión del trasplante.",
+    "**3 y 4.** El ustekinumab y el infliximab son biológicos que no se usan en el trasplante cardiaco y no dan este cuadro."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 46"
+  },
+  {
+   "id": "ex-r3-39",
+   "tema": "Insuficiencia cardiaca",
+   "enunciado": "Varón de 77 años con un infarto antiguo que llama al 061 por **disnea súbita**. PA de 160/100 mmHg, FC de 110 lpm, saturación del 81 % y temperatura de 36,5 °C. Tiene **crepitantes bilaterales**, el hemograma es normal y el **BNP está elevado**. La radiografía muestra **infiltrados bilaterales en alas de mariposa**. **¿Cuál es el diagnóstico más probable?**",
+   "opciones": [
+    "Edema agudo de pulmón.",
+    "Neumonía bilateral.",
+    "TEP masivo.",
+    "Pericarditis constrictiva."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "Disnea **brusca**, **HTA**, crepitantes, **BNP elevado** e infiltrados perihiliares bilaterales en un cardiópata: **edema agudo de pulmón** (congestión sin hipoperfusión).",
+    "**2.** Sin fiebre, con hemograma normal y BNP alto, la neumonía es poco probable.",
+    "**3.** El TEP masivo cursa con hipotensión y radiografía casi normal, no con edema pulmonar.",
+    "**4.** La constricción es crónica y da congestión **sistémica**, no edema pulmonar agudo."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 47. Se repite dos veces en el documento (la imagen original se describe en el enunciado)"
+  },
+  {
+   "id": "ex-r3-40",
+   "tema": "Insuficiencia cardiaca",
+   "enunciado": "Sobre el tratamiento de los siguientes escenarios de **IC aguda**, **¿cuál es correcto?**",
+   "opciones": [
+    "Shock cardiogénico: diuréticos y nitratos.",
+    "Edema agudo de pulmón: diuréticos y nitratos.",
+    "Shock cardiogénico: diuréticos y antiinflamatorios.",
+    "Edema agudo de pulmón: diuréticos y antiinflamatorios."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "En el **edema agudo de pulmón** (presión capilar alta con gasto conservado) se usan **diuréticos de asa** y **vasodilatadores (nitroglicerina)** para bajar la presión capilar, junto con ventilación no invasiva si hace falta.",
+    "**1.** En el **shock** la PA está baja: los nitratos están contraindicados. Se usan noradrenalina, inotropos y soporte mecánico.",
+    "**3 y 4.** Los antiinflamatorios no tienen papel y empeoran la retención de agua y sal."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 48. Se repite dos veces en el documento"
+  },
+  {
+   "id": "ex-r3-41",
+   "tema": "Insuficiencia cardiaca",
+   "enunciado": "**¿Cuál NO es un pilar básico del tratamiento de la IC con FEVI reducida?**",
+   "opciones": [
+    "Verapamilo.",
+    "Bisoprolol.",
+    "Eplerenona.",
+    "Espironolactona."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "El **verapamilo** es un antagonista del calcio **inotropo negativo**: está **contraindicado** en la IC con FEVI reducida.",
+    "**2.** El bisoprolol es uno de los betabloqueantes con beneficio pronóstico demostrado.",
+    "**3 y 4.** La eplerenona y la espironolactona son antagonistas mineralocorticoides, uno de los cuatro pilares."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 55"
+  },
+  {
+   "id": "ex-r3-42",
+   "tema": "SCACEST e infarto",
+   "enunciado": "Sobre la **definición universal del infarto de miocardio**, **¿cuál de las siguientes afirmaciones NO es correcta?**",
+   "opciones": [
+    "El tipo 1 se debe a la rotura o erosión de una placa de ateroma con trombosis.",
+    "El tipo 2 se debe a un desequilibrio entre el aporte y la demanda de oxígeno.",
+    "El tipo 3 es el relacionado con la cirugía de bypass coronario.",
+    "El tipo 4 es el relacionado con el intervencionismo coronario percutáneo."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "El **tipo 3** es la **muerte súbita cardiaca** con clínica o ECG sugestivos de isquemia, cuando el paciente fallece **antes de poder medir las troponinas**. El infarto relacionado con el **bypass** es el **tipo 5**.",
+    "**1.** El tipo 1 es el infarto espontáneo por aterotrombosis.",
+    "**2.** El tipo 2 es secundario a un desequilibrio entre aporte y demanda (anemia, taquiarritmia, hipotensión, vasoespasmo).",
+    "**4.** El tipo 4 está relacionado con el intervencionismo (4a) o la trombosis del stent (4b)."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 56"
+  },
+  {
+   "id": "ex-r3-43",
+   "tema": "Endocarditis infecciosa",
+   "enunciado": "**¿Cuáles de las siguientes son complicaciones de la endocarditis infecciosa?**",
+   "opciones": [
+    "Embolias sistémicas.",
+    "Bloqueo AV completo.",
+    "Destrucción valvular con insuficiencia.",
+    "Todas son correctas."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "La endocarditis puede producir **embolias** (cerebrales, esplénicas, renales o pulmonares si es derecha), **destrucción valvular** con insuficiencia cardiaca y **extensión perivalvular** (abscesos) con **bloqueos AV**. Un bloqueo AV nuevo en una endocarditis aórtica sugiere un absceso.",
+    "**1, 2 y 3.** Las tres son complicaciones. Ninguna es la única."
+   ],
+   "fuente": "Examen de Enfermedades Cardiovasculares (UCO) recopilado de memoria por alumnos, sin año indicado, pregunta 60"
+  }
+ ]
+}

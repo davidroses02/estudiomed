@@ -11,6 +11,7 @@ data/bloques/
 ├── cardio-4/
 │   ├── apuntes.json      ← parte 1 (opcional)
 │   ├── examenes.json     ← parte 2 (opcional)
+│   ├── mir.json          ← preguntas MIR reales (opcional)
 │   └── actualidad.json   ← parte 3 (opcional)
 └── _plantilla/           ← ejemplo de formato; no aparece en la web
 ```
@@ -26,7 +27,7 @@ data/bloques/
       "curso": "4.º",
       "color": "pink",
       "descripcion": "Valvulopatías, insuficiencia cardiaca, cardiopatía isquémica…",
-      "partes": ["apuntes", "examenes", "actualidad"]
+      "partes": ["apuntes", "examenes", "mir", "actualidad"]
     }
   ]
 }

@@ -13,7 +13,7 @@ export const USUARIOS = {
   isa: { clave: "isa", nombre: "Isa" },
 };
 
-// --- Las 3 partes que puede tener un bloque ---------------------------
+// --- Las partes que puede tener un bloque ---------------------------
 // El nombre de la clave (apuntes, examenes, actualidad) es también el
 // nombre del fichero JSON dentro de la carpeta del bloque.
 const ANIO = new Date().getFullYear();
@@ -37,8 +37,16 @@ export const PARTES = {
     descripcion: "Basadas en guías y evidencia recientes, con su fuente citada.",
     color: "green",
   },
+  mir: {
+    // Preguntas reales del examen MIR (últimas 4 convocatorias), con la
+    // respuesta oficial del Ministerio de Sanidad.
+    nombre: `Preguntas MIR (${ANIO - 3}–${ANIO})`,
+    corto: "MIR",
+    descripcion: "Preguntas reales del MIR con la respuesta oficial y su explicación.",
+    color: "lilac",
+  },
 };
-export const ORDEN_PARTES = ["apuntes", "examenes", "actualidad"];
+export const ORDEN_PARTES = ["apuntes", "examenes", "mir", "actualidad"];
 
 // Colores que puede tener un bloque (deben existir en styles.css como
 // --bar-<color> y --hl-<color>).

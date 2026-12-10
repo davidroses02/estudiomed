@@ -1,0 +1,942 @@
+{
+ "parte": "mir",
+ "actualizado": "2026-12-10",
+ "preguntas": [
+  {
+   "id": "mir23-004",
+   "tema": "SCASEST",
+   "enunciado": "Mujer de 51 años con diabetes tipo 1, HTA y **enfermedad renal crónica en hemodiálisis** desde hace 14 años. Durante una sesión tiene **dolor centrotorácico y disnea** súbitos, con constantes normales. Con nitroglicerina intravenosa el dolor cede en 15 minutos. El ECG **con dolor** muestra taquicardia sinusal con **descenso del ST de V4 a V6**, que se **normaliza sin dolor**. No se elevan las enzimas. **¿Cuál es el diagnóstico y la actitud?**",
+   "opciones": [
+    "SCASEST de alto riesgo: ingreso con monitorización del ECG y coronariografía temprana.",
+    "SCASEST de riesgo moderado: ingreso con monitorización y coronariografía diferida (más de 48 horas).",
+    "SCASEST de bajo riesgo: ingreso en planta, prueba de isquemia antes del alta y coronariografía según el resultado.",
+    "Cambios no diagnósticos de síndrome coronario agudo, atribuidos a la hemodiálisis: no precisa ingreso."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "Es una **angina inestable** con **cambios dinámicos del ST** (descenso durante el dolor que se normaliza al ceder). Los **cambios dinámicos del ST** son un criterio de **alto riesgo** del SCASEST, que indica una **coronariografía temprana** (en menos de 24 horas según las guías actuales). Además, la diabetes y la enfermedad renal aumentan su riesgo.",
+    "**2 y 3.** Con cambios dinámicos del ST no es de riesgo moderado ni bajo.",
+    "**4.** Unos cambios del ST que aparecen con el dolor y desaparecen al ceder son isquémicos: no se pueden atribuir a la diálisis."
+   ],
+   "fuente": "MIR 2023 (convocatoria 2022), pregunta 4 de la versión 0. Respuesta oficial del Ministerio de Sanidad; enunciado adaptado y ECG descrito en texto",
+   "url": "https://www.cardioteca.com/ecg-del-mir/9696-ecg-mir-convocatoria-2022-examen-2023-pregunta-4-sindrome-coronario-agudo-sin-elevacion-del-st.html"
+  },
+  {
+   "id": "mir23-005",
+   "tema": "Miocardiopatías y miocarditis",
+   "enunciado": "Varón de 57 años sin factores de riesgo con **disnea de esfuerzo estable** desde hace meses. El ECG muestra ritmo sinusal, eje izquierdo y una **R en aVL mayor de 11 mm** (hipertrofia del VI). Se ausculta un **soplo sistólico paraesternal izquierdo** que **aumenta en intensidad y duración con la maniobra de Valsalva**. **¿Cuál es el diagnóstico más probable?**",
+   "opciones": [
+    "Insuficiencia tricúspide.",
+    "Estenosis aórtica.",
+    "Miocardiopatía hipertrófica.",
+    "Insuficiencia mitral."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "El soplo que **aumenta con el Valsalva** (al bajar la precarga) es típico de la **miocardiopatía hipertrófica obstructiva** (y del prolapso mitral). Con **hipertrofia del VI** en el ECG en un paciente sin HTA, el diagnóstico más probable es la miocardiopatía hipertrófica.",
+    "**1.** El soplo de la insuficiencia tricúspide aumenta con la **inspiración** (Rivero-Carvallo), no con el Valsalva.",
+    "**2.** El soplo de la estenosis aórtica **disminuye** con el Valsalva.",
+    "**4.** El soplo de la insuficiencia mitral (salvo el prolapso) **disminuye** con el Valsalva."
+   ],
+   "fuente": "MIR 2023 (convocatoria 2022), pregunta 5 de la versión 0. Respuesta oficial del Ministerio de Sanidad; enunciado adaptado y ECG descrito en texto",
+   "url": "https://www.cardioteca.com/ecg-del-mir/9697-ecg-mir-convocatoria-2022-examen-2023-pregunta-5-miocardiopatia-hipertrofica-y-maniobra-de-valsalva.html"
+  },
+  {
+   "id": "mir24-013",
+   "tema": "Electrocardiografía",
+   "enunciado": "Un ECG de 12 derivaciones muestra un **ritmo irregular sin ondas P**, **bloqueo de rama derecha** (rSR′ en V1) con **eje izquierdo** por hemibloqueo anterior, y **elevación del ST en II, III y aVF** con leve descenso en V1–V2. Todos los QRS siguen a la actividad auricular de forma irregular. **Señale la descripción INCORRECTA:**",
+   "opciones": [
+    "Ritmo auricular desorganizado con respuesta ventricular irregular, compatible con fibrilación auricular.",
+    "Bloqueo bifascicular: bloqueo de rama derecha con hemibloqueo anterior izquierdo.",
+    "Episodios de bloqueo AV de alto grado o completo.",
+    "Elevación significativa del ST en las derivaciones inferiores, sugestiva de isquemia aguda."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "En la FA, un bloqueo AV completo produciría un ritmo de escape **regular** y lento. Aquí la respuesta ventricular es **irregular**: no hay bloqueo AV de alto grado. Por eso la opción 3 es la incorrecta.",
+    "**1.** El ritmo irregular sin ondas P es una FA.",
+    "**2.** Bloqueo de rama derecha más eje izquierdo por hemibloqueo anterior es un **bloqueo bifascicular**.",
+    "**4.** La elevación del ST inferior con imagen especular indica un **infarto inferior agudo**."
+   ],
+   "fuente": "MIR 2024 (convocatoria 2023), pregunta 13 de la versión 0. Respuesta oficial del Ministerio de Sanidad; enunciado adaptado y ECG descrito en texto",
+   "url": "https://www.cardioteca.com/ecg-del-mir/9698-ecg-mir-convocatoria-2023-examen-2024-pregunta-13-fibrilacion-auricular-e-infarto-inferior.html"
+  },
+  {
+   "id": "mir25-012",
+   "tema": "Bradiarritmias",
+   "enunciado": "Varón de 80 años, fumador, con **mareos** en los últimos días y un **síncope** con pérdida completa de conciencia de 15–20 segundos. PA de 110/40 mmHg. El ECG muestra **ondas P sinusales regulares, más ondas P que QRS y PR muy variables** (unos muy cortos y otros muy largos), sin relación entre P y QRS. **¿Cuál es el diagnóstico?**",
+   "opciones": [
+    "IAMCEST anterior.",
+    "Bloqueo AV de primer grado.",
+    "Bloqueo AV de segundo grado tipo II.",
+    "Bloqueo AV de tercer grado."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "Cuando el **PR varía sin patrón** y hay más P que QRS, las aurículas y los ventrículos laten **independientes**: es una **disociación AV** por **bloqueo AV completo**. En un anciano con síncope (Stokes-Adams) es indicación de **marcapasos**.",
+    "**1.** No se describe elevación del ST.",
+    "**2.** En el primer grado todas las P conducen con el mismo PR largo.",
+    "**3.** En el Mobitz II las P que conducen lo hacen con un **PR constante**."
+   ],
+   "fuente": "MIR 2025 (convocatoria 2024), pregunta 12 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado y la imagen descrita en texto",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20250204/examen-mir-al-completo-todas-las-respuestas-definitivas-corregidas/238647_0.html"
+  },
+  {
+   "id": "mir25-013",
+   "tema": "Taquiarritmias",
+   "enunciado": "Varón de 75 años, hipertenso y dislipémico, con un AIT hace 12 años, que presenta **palpitaciones bruscas desde hace 1 hora**. PA de 180/109 mmHg, **FC de 126 lpm**, tonos **rítmicos**. El ECG muestra una taquicardia regular de QRS estrecho con **ondas en dientes de sierra** en la cara inferior. **¿Cuál es el diagnóstico más probable?**",
+   "opciones": [
+    "Fibrilación auricular.",
+    "Flutter auricular.",
+    "Infarto agudo de miocardio.",
+    "Taquicardia ventricular."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "Una taquicardia **regular** de QRS estrecho con **ondas F en dientes de sierra** es un **flutter auricular**. Con conducción 2:1 la frecuencia ventricular suele rondar los 150 lpm, y con otros grados de bloqueo puede ser menor.",
+    "**1.** La FA es irregular, sin ondas auriculares organizadas.",
+    "**3.** No hay dolor torácico ni alteraciones del ST.",
+    "**4.** El QRS es estrecho."
+   ],
+   "fuente": "MIR 2025 (convocatoria 2024), pregunta 13 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado y la imagen descrita en texto",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20250204/examen-mir-al-completo-todas-las-respuestas-definitivas-corregidas/238647_0.html"
+  },
+  {
+   "id": "mir25-014",
+   "tema": "Enfermedades del pericardio",
+   "enunciado": "Mujer de 69 años con obesidad, apnea del sueño, insuficiencia respiratoria hipercápnica, polimialgia reumática e **hipotiroidismo**, con **cardiomegalia** en la radiografía. FC de 68 lpm, PA de 145/70 mmHg, que baja a 139/68 mmHg en inspiración profunda. La TC muestra un **derrame pericárdico importante** sin colapso de cavidades. **¿Cuál es el diagnóstico más probable?**",
+   "opciones": [
+    "Neumotórax.",
+    "Taponamiento cardiaco con colapso de cavidades.",
+    "Disección aórtica.",
+    "Derrame pericárdico crónico."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "Es un **derrame pericárdico crónico** (el hipotiroidismo es una causa clásica) **sin compromiso hemodinámico**: no hay taquicardia ni hipotensión, y la PA solo cae 6 mmHg en inspiración (no hay pulso paradójico). Al acumularse **lentamente**, el pericardio se distiende y tolera grandes volúmenes.",
+    "**1.** El neumotórax no produce cardiomegalia en la radiografía.",
+    "**2.** No hay datos de taponamiento: ni taquicardia, ni hipotensión, ni pulso paradójico, ni colapso de cavidades.",
+    "**3.** No se describe un flap intimal ni dolor torácico."
+   ],
+   "fuente": "MIR 2025 (convocatoria 2024), pregunta 14 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado y la imagen descrita en texto",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20250204/examen-mir-al-completo-todas-las-respuestas-definitivas-corregidas/238647_0.html"
+  },
+  {
+   "id": "mir25-081",
+   "tema": "Endocarditis infecciosa",
+   "enunciado": "Varón de 75 años con FA e HTA que presenta **hemiparesia derecha, disartria y fiebre de 38,5 °C**. La TC muestra un infarto parietal izquierdo, y a las 48 horas crece *Streptococcus viridans* en los hemocultivos. **¿Cuál es el diagnóstico y el enfoque más adecuados?**",
+   "opciones": [
+    "Ictus cardioembólico por la FA: anticoagulación y antiagregación.",
+    "Meningitis con complicación isquémica: punción lumbar y antibiótico.",
+    "Endocarditis infecciosa con embolia séptica: confirmar con ecocardiograma y antibiótico dirigido.",
+    "Neoplasia cerebral con fiebre paraneoplásica: resonancia y estudio oncológico."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "**Fiebre + embolia cerebral + hemocultivos positivos** para *S. viridans* sugieren una **endocarditis infecciosa** con embolia séptica. Hay que confirmarla con **ecocardiograma** (transtorácico y transesofágico) y dar un **antibiótico dirigido**. Ojo: en la endocarditis con ictus no se inicia anticoagulación por el riesgo de transformación hemorrágica.",
+    "**1.** La FA podría explicar el ictus, pero no la fiebre ni la bacteriemia por *S. viridans*.",
+    "**2.** Nada sugiere una meningitis (sin rigidez de nuca ni clínica meníngea).",
+    "**4.** El cuadro agudo con bacteriemia no orienta a una neoplasia."
+   ],
+   "fuente": "MIR 2025 (convocatoria 2024), pregunta 81 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20250204/examen-mir-al-completo-todas-las-respuestas-definitivas-corregidas/238647_0.html"
+  },
+  {
+   "id": "mir25-087",
+   "tema": "Shock y parada cardiaca",
+   "enunciado": "Mujer de 57 años en la UCI con **hipotensión persistente** y fallo multiorgánico. FC de 105 lpm, **resistencias vasculares sistémicas de 400 dyn·s/cm⁵** (bajas), **gasto cardiaco de 8 L/min** (alto) y **PVC de 5 mmHg**. **¿Qué tipo de shock presenta?**",
+   "opciones": [
+    "Distributivo.",
+    "Cardiogénico.",
+    "Hipovolémico.",
+    "Obstructivo."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "El **shock distributivo** (típicamente séptico) se caracteriza por **vasodilatación**: **resistencias sistémicas bajas** con un **gasto cardiaco alto** (fase hiperdinámica) y presiones de llenado normales o bajas.",
+    "**2.** El cardiogénico tiene un gasto **bajo** con resistencias altas y presiones de llenado elevadas.",
+    "**3.** El hipovolémico tiene un gasto **bajo**, resistencias altas y presiones de llenado bajas.",
+    "**4.** El obstructivo (taponamiento, TEP) tiene un gasto **bajo** con resistencias altas."
+   ],
+   "fuente": "MIR 2025 (convocatoria 2024), pregunta 87 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20250204/examen-mir-al-completo-todas-las-respuestas-definitivas-corregidas/238647_0.html"
+  },
+  {
+   "id": "mir25-097",
+   "tema": "Cardiopatías congénitas",
+   "enunciado": "Mujer de 28 años con una **comunicación interauricular evolucionada**. **¿Qué hallazgo NO esperaría encontrar?**",
+   "opciones": [
+    "Soplo mesosistólico pulmonar.",
+    "Silueta cardiaca aumentada en la radiografía.",
+    "Bloqueo de rama derecha en el ECG.",
+    "Hipertrofia del VI."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "La CIA produce una **sobrecarga de volumen del corazón derecho** (aurícula y ventrículo derechos, arteria pulmonar). El VI recibe **menos** flujo y **no se hipertrofia**.",
+    "**1.** El hiperaflujo por la válvula pulmonar produce un soplo sistólico de eyección.",
+    "**2.** La dilatación de las cavidades derechas y de la arteria pulmonar aumenta la silueta.",
+    "**3.** El bloqueo de rama derecha (por la sobrecarga de volumen del VD) es típico."
+   ],
+   "fuente": "MIR 2025 (convocatoria 2024), pregunta 97 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20250204/examen-mir-al-completo-todas-las-respuestas-definitivas-corregidas/238647_0.html"
+  },
+  {
+   "id": "mir25-098",
+   "tema": "Tumores cardiacos",
+   "enunciado": "Joven de 16 años con **astenia de un mes** que tiene un **síncope durante un partido**. Llega inconsciente e inestable, con signos de **ictus**, de **isquemia mesentérica** y de **isquemia en el brazo izquierdo y ambas piernas**. **¿Cuál es el diagnóstico de sospecha?**",
+   "opciones": [
+    "Bloqueo AV de tercer grado.",
+    "Insuficiencia mitral aguda.",
+    "Mixoma de la aurícula izquierda.",
+    "Rotura de un aneurisma de la arteria cerebral media."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "**Embolias sistémicas múltiples** (cerebro, intestino, extremidades) en un joven con **síntomas constitucionales** y **síncope** (por obstrucción mitral con el esfuerzo) sugieren un **mixoma de la aurícula izquierda**: es friable y emboliza fragmentos.",
+    "**1.** El bloqueo AV explicaría el síncope, pero no las embolias múltiples.",
+    "**2.** La insuficiencia mitral aguda da edema de pulmón, no embolias.",
+    "**4.** Una hemorragia cerebral no explica la isquemia mesentérica ni la de las extremidades."
+   ],
+   "fuente": "MIR 2025 (convocatoria 2024), pregunta 98 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20250204/examen-mir-al-completo-todas-las-respuestas-definitivas-corregidas/238647_0.html"
+  },
+  {
+   "id": "mir25-099",
+   "tema": "Electrocardiografía",
+   "enunciado": "Varón de 65 años, hipertenso, con exploración normal. El ECG muestra ritmo sinusal a 68 lpm con **bloqueo de rama izquierda y QRS de 150 ms**. **¿Qué implica este hallazgo?**",
+   "opciones": [
+    "Asincronía ventricular.",
+    "Miocardiopatía dilatada.",
+    "Disociación AV.",
+    "Isquemia miocárdica aguda."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "En el bloqueo de rama izquierda el VI se activa **tarde y de forma desordenada**, desde el VD a través del septo: hay **asincronía ventricular**. Por eso, si se asocia a IC con FEVI reducida, responde a la **resincronización**.",
+    "**2.** El bloqueo de rama izquierda puede asociarse a una miocardiopatía, pero no la implica: hay que estudiarla con ecocardiograma.",
+    "**3.** Está en ritmo sinusal con conducción AV: no hay disociación.",
+    "**4.** Sin clínica no implica isquemia aguda (aunque un bloqueo nuevo con dolor sí se trata como equivalente de SCACEST)."
+   ],
+   "fuente": "MIR 2025 (convocatoria 2024), pregunta 99 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20250204/examen-mir-al-completo-todas-las-respuestas-definitivas-corregidas/238647_0.html"
+  },
+  {
+   "id": "mir25-100",
+   "tema": "Electrocardiografía",
+   "enunciado": "Sobre las adaptaciones del **«corazón de deportista»**, **señale la INCORRECTA:**",
+   "opciones": [
+    "Bradicardia sinusal por aumento del tono vagal.",
+    "Bloqueo AV de primer grado, Mobitz I e incluso de tercer grado durante el sueño.",
+    "Bloqueo completo de rama izquierda por hipertrofia del VI.",
+    "Bloqueo de rama derecha por dilatación fisiológica del VD en deportes de resistencia."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "El **bloqueo completo de rama izquierda** **no** es una adaptación del deportista: obliga a descartar una cardiopatía (miocardiopatía, isquemia). Por eso la opción 3 es incorrecta.",
+    "**1.** La bradicardia sinusal por tono vagal es la adaptación más frecuente.",
+    "**2.** Los bloqueos AV de primer grado y Mobitz I son frecuentes, y durante el sueño pueden verse incluso grados mayores que desaparecen con el ejercicio.",
+    "**4.** El bloqueo incompleto o completo de rama derecha puede ser una adaptación del VD en deportes de resistencia."
+   ],
+   "fuente": "MIR 2025 (convocatoria 2024), pregunta 100 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20250204/examen-mir-al-completo-todas-las-respuestas-definitivas-corregidas/238647_0.html"
+  },
+  {
+   "id": "mir25-101",
+   "tema": "Valvulopatía aórtica",
+   "enunciado": "**¿Cuál es la complicación más frecuente de la TAVI en comparación con la cirugía de sustitución valvular aórtica?**",
+   "opciones": [
+    "Atelectasia.",
+    "Bloqueo AV completo.",
+    "Derrame pericárdico.",
+    "Hemorragia grave."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "La prótesis percutánea comprime la zona del haz de His bajo el septo membranoso: el **bloqueo AV completo** con necesidad de **marcapasos** es más frecuente tras la TAVI que tras la cirugía (sobre todo con algunas prótesis autoexpandibles).",
+    "**1.** La atelectasia es propia de la cirugía con esternotomía y ventilación mecánica.",
+    "**3.** El derrame pericárdico es más frecuente tras la cirugía.",
+    "**4.** La hemorragia grave es más frecuente tras la cirugía."
+   ],
+   "fuente": "MIR 2025 (convocatoria 2024), pregunta 101 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20250204/examen-mir-al-completo-todas-las-respuestas-definitivas-corregidas/238647_0.html"
+  },
+  {
+   "id": "mir25-102",
+   "tema": "Endocarditis infecciosa",
+   "enunciado": "**¿Cuál de las siguientes es una indicación de cirugía en la endocarditis infecciosa?**",
+   "opciones": [
+    "Insuficiencia renal aguda.",
+    "Émbolos esplénicos o renales en el momento del diagnóstico.",
+    "Vegetaciones mayores de 8 mm en la tricúspide en una endocarditis derecha.",
+    "Hemocultivos persistentemente positivos tras 7–10 días de antibiótico adecuado."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "La **infección no controlada** es una de las tres grandes indicaciones de cirugía (junto con la insuficiencia cardiaca y la prevención de embolias). Los **hemocultivos que siguen positivos** pese a 7–10 días de antibiótico adecuado indican infección no controlada.",
+    "**1.** La insuficiencia renal no es por sí sola una indicación.",
+    "**2.** Los émbolos periféricos ya producidos no indican cirugía por sí solos. El riesgo embólico se valora sobre todo por el tamaño de vegetaciones izquierdas.",
+    "**3.** En la endocarditis derecha la cirugía se reserva para vegetaciones **muy grandes** (más de 20 mm) con embolias pulmonares recurrentes, o para la infección no controlada."
+   ],
+   "fuente": "MIR 2025 (convocatoria 2024), pregunta 102 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20250204/examen-mir-al-completo-todas-las-respuestas-definitivas-corregidas/238647_0.html"
+  },
+  {
+   "id": "mir25-103",
+   "tema": "Aorta y aneurismas",
+   "enunciado": "Varón de 68 años, hipertenso y fumador, con **dolor torácico y disnea de 3 horas**. PA de 118/45 mmHg, FC de 105 lpm, tonos apagados y crepitantes basales. **Dímero D de 16.000 ng/mL**. El ECG muestra taquicardia sinusal e hipertrofia del VI. El ecocardiograma muestra una **insuficiencia aórtica moderada no conocida** y un **derrame pericárdico moderado-grave**. **¿Qué patología hay que descartar?**",
+   "opciones": [
+    "Disección aórtica proximal.",
+    "Infarto con rotura del músculo papilar.",
+    "TEP masivo.",
+    "Pericarditis efusivo-constrictiva."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "**Dolor torácico + insuficiencia aórtica nueva + derrame pericárdico** (hemopericardio) + **dímero D muy elevado** en un hipertenso es una **disección aórtica tipo A** hasta que se demuestre lo contrario. Hay que confirmarla de inmediato con angio-TC para operar con urgencia.",
+    "**2.** La rotura papilar da una insuficiencia **mitral** aguda con edema de pulmón.",
+    "**3.** El TEP no explica la insuficiencia aórtica nueva ni el derrame.",
+    "**4.** La pericarditis efusivo-constrictiva no es un cuadro agudo con insuficiencia aórtica."
+   ],
+   "fuente": "MIR 2025 (convocatoria 2024), pregunta 103 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20250204/examen-mir-al-completo-todas-las-respuestas-definitivas-corregidas/238647_0.html"
+  },
+  {
+   "id": "mir25-104",
+   "tema": "Estimulación cardiaca, DAI y TRC",
+   "enunciado": "Varón de 71 años con un **marcapasos bicameral** por bloqueo AV completo y **estimulación ventricular del 99 %**. El ecocardiograma muestra dilatación y disfunción de ambos ventrículos, **FEVI del 30 %** e **insuficiencia mitral funcional grave**. No tiene lesiones coronarias. Sigue en **clase III** pese al tratamiento óptimo. **¿Cuál es la primera opción?**",
+   "opciones": [
+    "Reparación valvular mitral.",
+    "Sustitución valvular mitral.",
+    "Terapia de resincronización cardiaca.",
+    "Reparación mitral percutánea (MitraClip)."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "La **estimulación crónica desde el VD** produce una **asincronía** que puede causar una **miocardiopatía inducida por marcapasos**. Lo indicado es **cambiar a resincronización** (o a estimulación del sistema de conducción): mejora la función ventricular y suele reducir la insuficiencia mitral funcional.",
+    "**1 y 2.** La insuficiencia mitral es **secundaria** a la disfunción y la asincronía: primero se corrige la causa.",
+    "**4.** El MitraClip se plantea si la insuficiencia mitral grave persiste tras optimizar el tratamiento, incluida la resincronización."
+   ],
+   "fuente": "MIR 2025 (convocatoria 2024), pregunta 104 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20250204/examen-mir-al-completo-todas-las-respuestas-definitivas-corregidas/238647_0.html"
+  },
+  {
+   "id": "mir25-105",
+   "tema": "Cardiopatías congénitas",
+   "enunciado": "Neonato de 10 días con **rechazo de las tomas e hipotonía** de 24 horas, diagnosticado de **coartación aórtica crítica**, que evoluciona a **shock cardiogénico**. **¿Cuál es el primer tratamiento?**",
+   "opciones": [
+    "Perfusión continua de prostaglandina E1.",
+    "Ibuprofeno.",
+    "Cirugía urgente inmediata.",
+    "Cateterismo con atrioseptostomía de Rashkind."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "En la coartación crítica, la perfusión de la mitad inferior del cuerpo depende del **ductus**. La primera medida es la **prostaglandina E1** en perfusión continua para **reabrirlo**, junto con soporte, y después la reparación quirúrgica.",
+    "**2.** El ibuprofeno **cierra** el ductus y empeoraría el shock.",
+    "**3.** La cirugía se hace tras estabilizar al neonato con prostaglandinas.",
+    "**4.** La atrioseptostomía es para mejorar la mezcla en la TGA, no para la coartación."
+   ],
+   "fuente": "MIR 2025 (convocatoria 2024), pregunta 105 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20250204/examen-mir-al-completo-todas-las-respuestas-definitivas-corregidas/238647_0.html"
+  },
+  {
+   "id": "mir25-107",
+   "tema": "Isquemia arterial periférica",
+   "enunciado": "Tras una **embolectomía** por una isquemia arterial aguda aortoilíaca, el paciente presenta **hipotensión, mioglobinuria e insuficiencia renal aguda**. **¿Cuál es el diagnóstico más probable?**",
+   "opciones": [
+    "Trombosis arterial recurrente.",
+    "Síndrome de reperfusión.",
+    "Necrosis muscular aislada.",
+    "Neuropatía isquémica."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "Al reperfundir un músculo isquémico se liberan a la circulación **potasio, mioglobina, ácido** y mediadores inflamatorios: es el **síndrome de reperfusión** (o mionefropático), con rabdomiólisis, **insuficiencia renal**, hiperpotasemia, acidosis e hipotensión. Puede asociarse a un síndrome compartimental.",
+    "**1.** Una retrombosis daría de nuevo isquemia, no mioglobinuria.",
+    "**3.** La necrosis muscular forma parte del cuadro, pero el diagnóstico global es el síndrome de reperfusión.",
+    "**4.** La neuropatía isquémica no explica la clínica sistémica."
+   ],
+   "fuente": "MIR 2025 (convocatoria 2024), pregunta 107 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20250204/examen-mir-al-completo-todas-las-respuestas-definitivas-corregidas/238647_0.html"
+  },
+  {
+   "id": "mir25-108",
+   "tema": "Valvulopatía aórtica",
+   "enunciado": "Varón de 55 años, hipertenso y dislipémico, con **disnea de esfuerzo**. Tiene una **válvula aórtica bicúspide** con área de 0,9 cm², gradiente medio de 45 mmHg y velocidad máxima de 5,5 m/s, una **raíz aórtica de 6 cm**, FEVI del 45 % y BNP tres veces el normal. **¿Cuál es el tratamiento recomendado?**",
+   "opciones": [
+    "Seguimiento en atención primaria mientras esté asintomático.",
+    "TAVI.",
+    "Valvuloplastia aórtica.",
+    "Cirugía de sustitución valvular aórtica y de la raíz."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "Tiene una **estenosis aórtica grave sintomática** con disfunción del VI **y** una **raíz aórtica de 6 cm** (indicación quirúrgica por sí sola, a partir de 5–5,5 cm en la bicúspide). Lo indicado es la **cirugía**: sustituir la válvula **y** la raíz o la aorta ascendente en el mismo acto.",
+    "**1.** Ya tiene síntomas, y la raíz dilatada tiene riesgo de disección.",
+    "**2.** La TAVI no trata la aorta dilatada, y en un paciente de 55 años con válvula bicúspide se prefiere la cirugía.",
+    "**3.** La valvuloplastia no es un tratamiento definitivo en adultos."
+   ],
+   "fuente": "MIR 2025 (convocatoria 2024), pregunta 108 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20250204/examen-mir-al-completo-todas-las-respuestas-definitivas-corregidas/238647_0.html"
+  },
+  {
+   "id": "mir25-164",
+   "tema": "Miocardiopatías y miocarditis",
+   "enunciado": "Varón de 56 años nacido en **Paraguay** con disnea progresiva y palpitaciones. El ECG muestra **extrasístoles ventriculares y bloqueo completo de rama derecha**, y un ELISA IgG frente a *Trypanosoma cruzi* es positivo. **Señale la afirmación INCORRECTA:**",
+   "opciones": [
+    "Hay que confirmar con una segunda técnica serológica (inmunofluorescencia).",
+    "La PCR tiene un valor diagnóstico limitado en esta fase crónica.",
+    "Debe iniciar benznidazol para modificar la evolución de su cardiopatía.",
+    "Si se confirma el diagnóstico, hay que estudiar a sus familiares cercanos."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "En la **miocardiopatía chagásica ya establecida**, el **benznidazol no modifica la progresión** de la enfermedad cardiaca (ensayo BENEFIT). El tratamiento antiparasitario se indica en la fase aguda, en niños y en adultos jóvenes sin cardiopatía avanzada. Por eso la opción 3 es incorrecta.",
+    "**1.** El diagnóstico de la fase crónica exige **dos técnicas serológicas** distintas positivas.",
+    "**2.** En la fase crónica la parasitemia es baja y la PCR tiene poca sensibilidad.",
+    "**4.** Hay que estudiar a los familiares, sobre todo a los hijos de madres infectadas (transmisión vertical)."
+   ],
+   "fuente": "MIR 2025 (convocatoria 2024), pregunta 164 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20250204/examen-mir-al-completo-todas-las-respuestas-definitivas-corregidas/238647_0.html"
+  },
+  {
+   "id": "mir25-167",
+   "tema": "Síndrome coronario crónico",
+   "enunciado": "Mujer de 54 años con **infartos a los 51 y 53 años**, HTA controlada y tratamiento hipolipemiante de alta intensidad, con **LDL de 50 mg/dL**, HDL de 60, triglicéridos de 128, HbA1c de 5,2 %, no fumadora e IMC de 23. **¿Qué determinación es la más útil para valorar su riesgo y la causa de sus eventos recurrentes?**",
+   "opciones": [
+    "Apolipoproteína B.",
+    "Apolipoproteína A.",
+    "Lipoproteína(a).",
+    "Proteína C reactiva."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "Ante una **enfermedad coronaria precoz y recurrente** con los factores de riesgo clásicos controlados, hay que medir la **lipoproteína(a)**: es un factor de riesgo **genético**, independiente del LDL, que **no baja con estatinas**. Las guías recomiendan medirla al menos una vez en la vida.",
+    "**1.** La ApoB refleja las partículas aterogénicas, pero con un LDL de 50 y triglicéridos normales no explicaría el cuadro.",
+    "**2.** La apolipoproteína A-I es la proteína del HDL, no un marcador de riesgo residual útil aquí.",
+    "**4.** La PCR es inespecífica."
+   ],
+   "fuente": "MIR 2025 (convocatoria 2024), pregunta 167 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20250204/examen-mir-al-completo-todas-las-respuestas-definitivas-corregidas/238647_0.html"
+  },
+  {
+   "id": "mir25-191",
+   "tema": "Aorta y aneurismas",
+   "enunciado": "Varón de 72 años, hipertenso, dislipémico y diabético, con una **lumbalgia crónica que se ha agudizado**, no irradiada y que **no mejora en reposo**. El Lasègue es negativo, no hay déficits neurológicos, y los **pulsos pedios están ausentes y los tibiales débiles**. **¿Qué prueba da el diagnóstico más rápido y con mayor sensibilidad y especificidad?**",
+   "opciones": [
+    "Ecografía abdominal.",
+    "TC toracoabdominal.",
+    "Resonancia magnética.",
+    "Radiografía de columna lumbosacra."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "En un paciente vascular mayor con **dolor lumbar que no cede en reposo** y **pulsos distales disminuidos**, hay que pensar en un **aneurisma de aorta abdominal sintomático** (en expansión o con rotura contenida). La **angio-TC** confirma el diagnóstico, mide el aneurisma, valora la rotura y planifica la reparación.",
+    "**1.** La ecografía sirve para el cribado del aneurisma, pero valora peor la rotura y la anatomía para la cirugía.",
+    "**3.** La resonancia es más lenta y menos accesible en urgencias.",
+    "**4.** La radiografía lumbar no estudia la aorta."
+   ],
+   "fuente": "MIR 2025 (convocatoria 2024), pregunta 191 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20250204/examen-mir-al-completo-todas-las-respuestas-definitivas-corregidas/238647_0.html"
+  },
+  {
+   "id": "mir25-208",
+   "tema": "SCASEST",
+   "enunciado": "Varón de 80 años, hipertenso y diabético, con un **AIT hace 2 años**, ingresado por un **IAMSEST**. La coronariografía muestra **enfermedad multivaso no revascularizable**. Función renal normal y sin anemia. **¿Cuál es el tratamiento antiagregante de primera opción?**",
+   "opciones": [
+    "AAS 100 mg indefinido.",
+    "AAS 100 mg indefinido y clopidogrel 75 mg durante 1 año.",
+    "AAS 100 mg indefinido y ticagrelor 90 mg cada 12 horas durante 1 año.",
+    "AAS 100 mg indefinido y prasugrel 5 mg durante 1 año."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "Tras un síndrome coronario agudo, incluso si se maneja sin revascularizar, se indica **doble antiagregación durante 12 meses**. En un paciente de **80 años** con **ictus o AIT previo** (alto riesgo hemorrágico), la opción oficial es **AAS + clopidogrel**.",
+    "**1.** La aspirina sola es insuficiente tras un SCA.",
+    "**3.** El ticagrelor es más potente, pero sangra más, lo que pesa en un paciente muy anciano con AIT previo.",
+    "**4.** El prasugrel está **contraindicado** si hay ictus o AIT previos."
+   ],
+   "fuente": "MIR 2025 (convocatoria 2024), pregunta 208 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado (pregunta de reserva)",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20250204/examen-mir-al-completo-todas-las-respuestas-definitivas-corregidas/238647_0.html"
+  },
+  {
+   "id": "mir26-003",
+   "tema": "Aorta y aneurismas",
+   "enunciado": "Mujer de 83 años operada de un **aneurisma de aorta abdominal de 50 mm**. A las 24 horas presenta distensión y dolor abdominal, **rectorragia** y leucocitosis. Se hace una angio-TC. **¿Cuál es el diagnóstico más probable?**",
+   "opciones": [
+    "Isquemia mesentérica aguda.",
+    "Isquemia mesentérica crónica.",
+    "Isquemia mesentérica no oclusiva.",
+    "Colitis isquémica."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "La **colitis isquémica** es una complicación clásica de la cirugía del aneurisma de aorta abdominal: al excluir la aorta se pierde el flujo de la **arteria mesentérica inferior**, que irriga el colon izquierdo y el sigma. Da dolor, distensión y **rectorragia** en los primeros días.",
+    "**1.** La isquemia mesentérica aguda (embolia o trombosis de la mesentérica superior) afecta al intestino delgado, con un dolor desproporcionado y sin rectorragia precoz típica.",
+    "**2.** La isquemia mesentérica crónica es la «angina intestinal» tras las comidas, con pérdida de peso.",
+    "**3.** La isquemia no oclusiva aparece en estados de bajo gasto con vasoconstricción esplácnica, no típicamente tras excluir la aorta."
+   ],
+   "fuente": "MIR 2026 (convocatoria 2025), pregunta 3 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado y la imagen descrita en texto",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html"
+  },
+  {
+   "id": "mir26-010",
+   "tema": "Insuficiencia cardiaca",
+   "enunciado": "Paciente de 70 años con un **infarto anterior previo, FEVI del 25 %** y un marcapasos, que llega con **PA de 75/45 mmHg**, saturación del 86 %, **extremidades frías** y edemas con fóvea. La radiografía muestra un **edema agudo de pulmón**. **¿Cuál es el tratamiento más adecuado en la fase aguda?**",
+   "opciones": [
+    "Ventilación no invasiva (BiPAP), furosemida intravenosa y dobutamina o noradrenalina intravenosas.",
+    "Oxígeno con reservorio, furosemida, nitroglicerina intravenosa y betabloqueante.",
+    "BiPAP, furosemida, dobutamina o noradrenalina, IECA, espironolactona, estatina y betabloqueante.",
+    "BiPAP, furosemida, sacubitrilo/valsartán, empagliflozina, betabloqueante, espironolactona y estatina."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "Es una **IC aguda con hipoperfusión y congestión** («fría y húmeda»), al borde del shock cardiogénico. En la fase aguda se trata la situación: **ventilación no invasiva**, **diurético intravenoso** y **soporte inotrópico o vasopresor** (dobutamina, noradrenalina). Los fármacos de base de la IC se dejan para cuando el paciente esté estable.",
+    "**2.** Con una PA de 75/45 la **nitroglicerina** y el **betabloqueante** están contraindicados.",
+    "**3 y 4.** El IECA, el ARNI, el betabloqueante o el iSGLT2 bajan la PA o deprimen la contractilidad: no se inician en un paciente hipotenso e hipoperfundido."
+   ],
+   "fuente": "MIR 2026 (convocatoria 2025), pregunta 10 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado y la imagen descrita en texto",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html"
+  },
+  {
+   "id": "mir26-011",
+   "tema": "Taquiarritmias",
+   "enunciado": "Paciente con **palpitaciones desde hace 3 horas**. El ECG muestra una actividad auricular regular en **dientes de sierra**, negativa en II, III y aVF, con conducción AV variable. **¿Cuál es el diagnóstico y la actitud?**",
+   "opciones": [
+    "Fibrilación auricular; cardioversión eléctrica.",
+    "Flutter auricular común; cardioversión si está mal tolerado, y ablación del istmo cavotricuspídeo como primera opción para evitar recurrencias.",
+    "Taquicardia por reentrada intranodal; adenosina intravenosa.",
+    "Fibrilación auricular preexcitada; betabloqueante intravenoso."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "Las **ondas F en dientes de sierra**, negativas en la cara inferior, son las del **flutter común** (macrorreentrada antihoraria en la aurícula derecha alrededor del **istmo cavotricuspídeo**). Si se tolera mal, cardioversión. Para evitar recurrencias, la **ablación del istmo** es muy eficaz y de primera elección.",
+    "**1.** En la FA no hay actividad auricular organizada, sino ondas f irregulares.",
+    "**3.** La intranodal es una taquicardia regular sin ondas auriculares en dientes de sierra.",
+    "**4.** La FA preexcitada es irregular con QRS anchos, y los betabloqueantes están contraindicados en ella."
+   ],
+   "fuente": "MIR 2026 (convocatoria 2025), pregunta 11 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado y la imagen descrita en texto",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html"
+  },
+  {
+   "id": "mir26-025",
+   "tema": "Shock y parada cardiaca",
+   "enunciado": "Paciente de 56 años encontrado **inconsciente** en urgencias. No respira con normalidad y no tiene pulso. El monitor muestra una **fibrilación ventricular**. **¿Cuál es la siguiente acción?**",
+   "opciones": [
+    "Adrenalina.",
+    "Amiodarona.",
+    "Desfibrilación.",
+    "Cardioversión eléctrica sincronizada."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "En una parada con **ritmo desfibrilable** (FV o TV sin pulso), la prioridad es la **desfibrilación** lo antes posible, seguida de 2 minutos de compresiones. Cada minuto de retraso reduce mucho la supervivencia.",
+    "**1.** La adrenalina se da tras el **tercer choque** en los ritmos desfibrilables (y de inmediato en los no desfibrilables).",
+    "**2.** La amiodarona se da tras el tercer choque si la FV persiste.",
+    "**4.** La descarga **sincronizada** es para taquicardias con pulso. En la FV no hay QRS con los que sincronizar."
+   ],
+   "fuente": "MIR 2026 (convocatoria 2025), pregunta 25 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado y la imagen descrita en texto",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html"
+  },
+  {
+   "id": "mir26-065",
+   "tema": "Síndrome coronario crónico",
+   "enunciado": "Varón con **síndrome coronario crónico**, sin otras comorbilidades. **¿Qué fármaco de mantenimiento debe tomar para prevenir complicaciones y mejorar la supervivencia?**",
+   "opciones": [
+    "Nifedipino.",
+    "Acenocumarol.",
+    "Ácido acetilsalicílico.",
+    "Enalapril."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "En el síndrome coronario crónico, la **antiagregación con AAS** (75–100 mg al día) reduce los infartos y la mortalidad, y está indicada en todos los pacientes salvo contraindicación. Se acompaña de una **estatina** de alta intensidad.",
+    "**1.** El nifedipino es antianginoso (alivia síntomas), pero no mejora la supervivencia.",
+    "**2.** La anticoagulación no está indicada sin otra causa (como FA).",
+    "**4.** El IECA se indica si hay HTA, diabetes, disfunción ventricular o enfermedad renal, no de forma sistemática."
+   ],
+   "fuente": "MIR 2026 (convocatoria 2025), pregunta 65 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html"
+  },
+  {
+   "id": "mir26-067",
+   "tema": "Electrocardiografía",
+   "enunciado": "Sobre el **ECG normal**, **¿qué afirmación es correcta?**",
+   "opciones": [
+    "El QRS representa la repolarización ventricular.",
+    "La onda T indica la despolarización completa de los ventrículos.",
+    "La onda P corresponde a la despolarización auricular, que precede a la contracción auricular.",
+    "Un electrodo cercano a la base del corazón registra una deflexión positiva durante la despolarización ventricular."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "La **onda P** es la **despolarización auricular**. La actividad eléctrica precede a la mecánica: la contracción auricular viene justo después.",
+    "**1.** El QRS es la **despolarización** ventricular.",
+    "**2.** La onda T es la **repolarización** ventricular.",
+    "**4.** La despolarización ventricular avanza globalmente de la base hacia la punta (y del endocardio al epicardio): un electrodo situado hacia la base la ve **alejarse**, con una deflexión predominantemente negativa (como aVR)."
+   ],
+   "fuente": "MIR 2026 (convocatoria 2025), pregunta 67 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html"
+  },
+  {
+   "id": "mir26-082",
+   "tema": "Isquemia arterial periférica",
+   "enunciado": "Sobre la **embolia y la trombosis arteriales** en las extremidades inferiores, **¿qué afirmación es correcta?**",
+   "opciones": [
+    "La trombosis arterial es frecuente en pacientes con arritmia cardiaca.",
+    "Los pacientes con embolia arterial suelen tener claudicación previa.",
+    "La embolia se trata habitualmente solo con anticoagulación.",
+    "En la angiografía de la trombosis arterial se ve más circulación colateral."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "La **trombosis in situ** se produce sobre una arteria con enfermedad **crónica**, que ha tenido tiempo de desarrollar **circulación colateral**: por eso el cuadro suele ser menos brusco y la angiografía muestra más colaterales.",
+    "**1.** Es la **embolia** la que se asocia a arritmias embolígenas como la FA.",
+    "**2.** Es la **trombosis** la que suele tener claudicación previa. La embolia aparece en arterias previamente sanas.",
+    "**3.** La embolia se trata con heparina y **embolectomía** urgente (catéter de Fogarty)."
+   ],
+   "fuente": "MIR 2026 (convocatoria 2025), pregunta 82 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html"
+  },
+  {
+   "id": "mir26-083",
+   "tema": "Valvulopatía aórtica",
+   "enunciado": "En un paciente con **estenosis valvular aórtica**, **¿cuál es el tratamiento más adecuado?**",
+   "opciones": [
+    "Recambio valvular en pacientes asintomáticos sin disfunción ventricular.",
+    "Recambio valvular en pacientes sintomáticos.",
+    "Reparación valvular en pacientes sintomáticos.",
+    "Valvuloplastia en la estenosis aórtica grave con bajo riesgo de reemplazo valvular."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "La estenosis aórtica **grave sintomática** es la indicación clásica de **recambio valvular** (quirúrgico o TAVI): sin él, la supervivencia cae mucho tras la aparición de los síntomas.",
+    "**1.** En asintomáticos sin disfunción ventricular, en general se hace seguimiento, salvo criterios de mal pronóstico.",
+    "**3.** La estenosis aórtica calcificada no es reparable: se sustituye.",
+    "**4.** La valvuloplastia aórtica en adultos es paliativa o puente, y no una alternativa en pacientes de bajo riesgo."
+   ],
+   "fuente": "MIR 2026 (convocatoria 2025), pregunta 83 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html"
+  },
+  {
+   "id": "mir26-110",
+   "tema": "Síndrome coronario crónico",
+   "enunciado": "Para calcular el riesgo cardiovascular con la escala **SCORE2** (España, región de riesgo bajo), **¿qué variables se necesitan?**",
+   "opciones": [
+    "Edad, sexo, tabaquismo, PA sistólica, colesterol total y colesterol LDL.",
+    "Edad, sexo, tabaquismo, PA sistólica, colesterol total y lipoproteína(a).",
+    "Edad, sexo, tabaquismo, PA sistólica, colesterol total y colesterol HDL.",
+    "Edad, sexo, tabaquismo, PA sistólica, lipoproteína(a) y triglicéridos."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "**SCORE2** estima el riesgo de eventos cardiovasculares a 10 años con la **edad, el sexo, el tabaquismo, la PA sistólica y el colesterol no HDL**, que se calcula con el **colesterol total y el HDL**.",
+    "**1.** El LDL no forma parte de la escala.",
+    "**2.** La Lp(a) modifica el riesgo y se recomienda medirla una vez en la vida, pero no entra en el cálculo.",
+    "**4.** Ni la Lp(a) ni los triglicéridos forman parte de SCORE2."
+   ],
+   "fuente": "MIR 2026 (convocatoria 2025), pregunta 110 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html"
+  },
+  {
+   "id": "mir26-115",
+   "tema": "SCACEST e infarto",
+   "enunciado": "Paciente con dolor torácico y un ECG con **elevación del ST de 2 mm de V1 a V4**. **¿Qué afirmación es correcta?**",
+   "opciones": [
+    "Hay que esperar a la troponina para decidir el cateterismo urgente.",
+    "Hay que dar una dosis de carga de aspirina lo antes posible.",
+    "Está indicado un cateterismo en menos de 2 horas, preferentemente por vía femoral.",
+    "Hay que sospechar una oclusión trombótica de la circunfleja."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "Es un **SCACEST anterior**. Además de activar la reperfusión, se da cuanto antes una **dosis de carga de aspirina** (150–300 mg), que reduce la mortalidad.",
+    "**1.** Con un ECG diagnóstico **no se espera a la troponina**: se reperfunde de inmediato.",
+    "**3.** La angioplastia primaria se hace preferentemente por vía **radial**, que tiene menos complicaciones hemorrágicas.",
+    "**4.** La elevación de V1 a V4 indica una oclusión de la **descendente anterior**."
+   ],
+   "fuente": "MIR 2026 (convocatoria 2025), pregunta 115 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html"
+  },
+  {
+   "id": "mir26-116",
+   "tema": "Estimulación cardiaca, DAI y TRC",
+   "enunciado": "**¿En cuál de los siguientes pacientes NO está indicado implantar un DAI?**",
+   "opciones": [
+    "Síndrome de Brugada con síncopes sin pródromos.",
+    "Miocardiopatía hipertrófica con un riesgo de muerte súbita a 5 años (HCM Risk-SCD) del 7 %.",
+    "Miocardiopatía isquémica con un infarto anterior hace 3 meses, FEVI del 30 % y disnea de moderados esfuerzos.",
+    "Infarto revascularizado con stent y FEVI del 35 % antes del alta."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "Tras un infarto, la FEVI puede **recuperarse** en las semanas siguientes. El DAI en prevención primaria se valora **a partir de 40 días** del infarto (y de 3 meses tras revascularizar), con tratamiento óptimo y si la FEVI sigue en 35 % o menos. Antes del alta no está indicado.",
+    "**1.** Un Brugada con **síncopes arrítmicos** (sin pródromos) tiene indicación de DAI.",
+    "**2.** En la miocardiopatía hipertrófica, un riesgo del 6 % o más a 5 años indica DAI.",
+    "**3.** Pasado el periodo de espera, con FEVI del 30 % y síntomas, está indicado en prevención primaria."
+   ],
+   "fuente": "MIR 2026 (convocatoria 2025), pregunta 116 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html"
+  },
+  {
+   "id": "mir26-117",
+   "tema": "Taquiarritmias",
+   "enunciado": "Sobre los **anticoagulantes orales de acción directa (ACOD)**, **¿qué afirmación es FALSA?**",
+   "opciones": [
+    "Hay ensayos que respaldan su uso en pacientes en hemodiálisis.",
+    "Tienen menos riesgo de hemorragia intracraneal que los antagonistas de la vitamina K.",
+    "Pueden usarse en todo tipo de valvulopatías y prótesis cardiacas.",
+    "Son igual o más eficaces que los antagonistas de la vitamina K para prevenir el ictus isquémico."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "Los ACOD están **contraindicados** en los portadores de **prótesis mecánicas** y en la **estenosis mitral moderada o grave** (reumática). En esos casos se usa un antagonista de la vitamina K. Por eso la opción 3 es falsa.",
+    "**1.** Hay ensayos (aunque pequeños) con apixabán en hemodiálisis.",
+    "**2.** Su principal ventaja es reducir a la mitad la hemorragia intracraneal.",
+    "**4.** Son al menos tan eficaces como los antagonistas de la vitamina K."
+   ],
+   "fuente": "MIR 2026 (convocatoria 2025), pregunta 117 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html"
+  },
+  {
+   "id": "mir26-118",
+   "tema": "Valvulopatía aórtica",
+   "enunciado": "Sobre la **estenosis aórtica grave**, **¿qué afirmación es FALSA?**",
+   "opciones": [
+    "Un desdoblamiento normal del segundo ruido hace bastante improbable una estenosis aórtica grave.",
+    "En pacientes jóvenes, la causa más frecuente es la válvula unicúspide.",
+    "Si es sintomática y el paciente tiene más de 70 años, la TAVI es la opción preferente.",
+    "En la estenosis de bajo flujo y bajo gradiente, la TC con cuantificación del calcio valvular es útil."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "En pacientes jóvenes y de mediana edad, la causa más frecuente de estenosis aórtica es la **válvula bicúspide**, no la unicúspide (que es rara y debuta en la infancia). Por eso la opción 2 es falsa.",
+    "**1.** En la estenosis grave el componente aórtico del segundo ruido se debilita o se retrasa. Un desdoblamiento fisiológico normal la hace improbable.",
+    "**3.** Las guías ESC de 2025 dan preferencia a la TAVI a partir de unos 70 años, con anatomía adecuada.",
+    "**4.** La puntuación de calcio en la TC ayuda a confirmar la gravedad cuando los gradientes no son concluyentes."
+   ],
+   "fuente": "MIR 2026 (convocatoria 2025), pregunta 118 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html"
+  },
+  {
+   "id": "mir26-119",
+   "tema": "Síncope, canalopatías y muerte súbita",
+   "enunciado": "**¿Qué paciente con síncope NO ingresaría en cardiología?**",
+   "opciones": [
+    "Varón de 45 años con tres episodios precedidos de cortejo vegetativo (calor, náuseas, sudoración) y recuperación lenta.",
+    "Varón de 75 años con FEVI del 40 %.",
+    "Varón de 75 años con un bloqueo completo de rama izquierda.",
+    "Mujer de 37 años con un síncope en reposo precedido de palpitaciones."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "Un síncope con **pródromos vegetativos** y recuperación lenta en un paciente sin cardiopatía es típicamente **vasovagal (reflejo)**: es de bajo riesgo y no requiere ingreso.",
+    "**2.** La disfunción ventricular es un dato de alto riesgo de síncope arrítmico.",
+    "**3.** Un bloqueo de rama sugiere un trastorno de la conducción (posible bloqueo AV paroxístico).",
+    "**4.** Un síncope en reposo tras palpitaciones sugiere una causa arrítmica."
+   ],
+   "fuente": "MIR 2026 (convocatoria 2025), pregunta 119 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html"
+  },
+  {
+   "id": "mir26-120",
+   "tema": "Valvulopatía aórtica",
+   "enunciado": "Sobre el **diagnóstico de la estenosis aórtica**, **¿qué afirmación es FALSA?**",
+   "opciones": [
+    "Debe hacerse una ergometría con intercambio de gases a todos los pacientes con síntomas.",
+    "El ecocardiograma transesofágico es útil si hay dudas sobre la gravedad.",
+    "La TC cardiaca es indispensable antes de una TAVI.",
+    "El eco de estrés con dobutamina está indicado en la estenosis de bajo flujo y bajo gradiente con FEVI deprimida."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "La **prueba de esfuerzo** sirve para desenmascarar síntomas en pacientes **asintomáticos**. En la estenosis aórtica grave **sintomática** está **contraindicada**, por el riesgo de síncope o muerte súbita. Por eso la opción 1 es falsa.",
+    "**2.** El ETE permite valorar la anatomía y la planimetría si el transtorácico no es concluyente.",
+    "**3.** La TC planifica la TAVI: tamaño del anillo, accesos vasculares y coronarias.",
+    "**4.** El eco de estrés con dobutamina distingue la estenosis verdaderamente grave de la pseudograve y valora la reserva contráctil."
+   ],
+   "fuente": "MIR 2026 (convocatoria 2025), pregunta 120 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html"
+  },
+  {
+   "id": "mir26-121",
+   "tema": "SCACEST e infarto",
+   "enunciado": "Paciente con un **infarto inferior** que presenta **PA de 80/40 mmHg, FC de 40 lpm e ingurgitación yugular**, con campos pulmonares limpios. **¿Cuál es el diagnóstico más probable?**",
+   "opciones": [
+    "IAMCEST inferior no complicado.",
+    "IAMCEST inferior con rotura del músculo papilar posteromedial.",
+    "IAMCEST inferior con extensión al ventrículo derecho.",
+    "IAMCEST inferior con rotura septal."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "La tríada **hipotensión + ingurgitación yugular + pulmones limpios** en un infarto inferior sugiere un **infarto de VD** (coronaria derecha proximal). La bradicardia por afectación del nodo es frecuente. Se confirma con elevación del ST en V4R. Se trata con **volumen** y se **evitan los nitratos y los diuréticos**.",
+    "**1.** La hipotensión con ingurgitación indica una complicación.",
+    "**2.** La rotura papilar da un **edema agudo de pulmón** con soplo de insuficiencia mitral.",
+    "**4.** La rotura septal da un soplo holosistólico nuevo con salto oximétrico, típicamente con congestión."
+   ],
+   "fuente": "MIR 2026 (convocatoria 2025), pregunta 121 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html"
+  },
+  {
+   "id": "mir26-122",
+   "tema": "Miocardiopatías y miocarditis",
+   "enunciado": "Sobre la **contractilidad global y segmentaria del VI**, **¿qué afirmación es correcta?**",
+   "opciones": [
+    "Un aneurisma apical en una miocardiopatía dilatada implica un infarto de la descendente anterior y obliga a activar el código infarto.",
+    "El síndrome de Takotsubo se sospecha con el ECG y el ecocardiograma (discinesia apical con segmentos basales conservados o hipercontráctiles).",
+    "Los trombos intraventriculares aparecen más en los segmentos que mejor se contraen.",
+    "En la miocardiopatía arritmogénica la contractilidad segmentaria no se afecta."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "El **Takotsubo** se sospecha por el **patrón ecocardiográfico** característico: **acinesia o discinesia apical** con **segmentos basales conservados o hipercontráctiles**, que no corresponde a un único territorio coronario. En la práctica se confirma descartando lesiones coronarias que lo expliquen.",
+    "**1.** Un aneurisma crónico no es un infarto agudo: no justifica activar el código infarto.",
+    "**3.** Los trombos se forman en los segmentos **acinéticos o aneurismáticos**, donde la sangre se estanca.",
+    "**4.** La miocardiopatía arritmogénica produce alteraciones segmentarias (sobre todo del VD), que forman parte de sus criterios diagnósticos."
+   ],
+   "fuente": "MIR 2026 (convocatoria 2025), pregunta 122 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html"
+  },
+  {
+   "id": "mir26-123",
+   "tema": "Enfermedades del pericardio",
+   "enunciado": "**¿Qué signo NO sugiere un taponamiento cardiaco?**",
+   "opciones": [
+    "Hipotensión refractaria a la fluidoterapia.",
+    "Variación de las velocidades de llenado mitral y tricuspídeo menor del 25 % con la inspiración.",
+    "Colapso diastólico de la aurícula y del ventrículo derechos.",
+    "Parada cardiaca con actividad eléctrica sin pulso."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "En el taponamiento, la interdependencia ventricular produce una **variación respiratoria exagerada** de los flujos de llenado (más del 25 % en el mitral y del 40 % en el tricuspídeo): es el equivalente ecocardiográfico del pulso paradójico. Una variación **menor del 25 %** es normal y no lo sugiere.",
+    "**1.** La hipotensión que no responde a los fluidos es propia del taponamiento grave.",
+    "**3.** El colapso diastólico de cavidades derechas es el signo ecocardiográfico clave.",
+    "**4.** El taponamiento es una causa clásica de actividad eléctrica sin pulso."
+   ],
+   "fuente": "MIR 2026 (convocatoria 2025), pregunta 123 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html"
+  },
+  {
+   "id": "mir26-124",
+   "tema": "Miocardiopatías y miocarditis",
+   "enunciado": "Sobre la **miocardiopatía hipertrófica**, **¿qué afirmación es correcta?**",
+   "opciones": [
+    "No es necesario excluir otras causas de sobrecarga del VI para diagnosticarla.",
+    "La obstrucción del tracto de salida es típica, pero puede aparecer en otras hipertrofias con desencadenantes como la deshidratación o los estados hiperdinámicos.",
+    "El realce tardío con gadolinio es típicamente subendocárdico y en anillo.",
+    "La insuficiencia mitral característica es central, por dilatación del anillo."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "La **obstrucción dinámica** del tracto de salida es típica de la miocardiopatía hipertrófica, pero puede aparecer también en **otras hipertrofias** (por ejemplo, hipertensiva) o en ventrículos pequeños e hipercontráctiles con **deshidratación**, anemia o inotropos.",
+    "**1.** El diagnóstico exige una hipertrofia **no explicada** por la carga: hay que excluir HTA, estenosis aórtica, etc.",
+    "**3.** El realce típico es **parcheado e intramiocárdico**, en los puntos de unión del VD con el septo. El subendocárdico sigue territorios coronarios (infarto) y el difuso es propio de la amiloidosis.",
+    "**4.** La insuficiencia mitral típica se debe al **SAM** (movimiento anterior sistólico del velo mitral) y su chorro es **excéntrico, dirigido hacia atrás**."
+   ],
+   "fuente": "MIR 2026 (convocatoria 2025), pregunta 124 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html"
+  },
+  {
+   "id": "mir26-140",
+   "tema": "Síndrome coronario crónico",
+   "enunciado": "Varón de 55 años con un **síndrome coronario agudo hace un año**. En la revisión tiene una **PA de 135/85 mmHg** y un **LDL de 100 mg/dL**. **¿Qué hay que hacer?**",
+   "opciones": [
+    "Optimizar solo el tratamiento antihipertensivo.",
+    "Optimizar solo el tratamiento hipolipemiante.",
+    "Nada: ambos están dentro de los objetivos.",
+    "Optimizar ambos tratamientos."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "En prevención secundaria los objetivos son un **LDL menor de 55 mg/dL** y una **PA por debajo de 130/80 mmHg** (si se tolera). Este paciente no cumple ninguno de los dos: hay que **intensificar ambos** tratamientos.",
+    "**1 y 2.** Optimizar solo uno deja el otro factor fuera de objetivo.",
+    "**3.** Un LDL de 100 y una PA de 135/85 están por encima de los objetivos de prevención secundaria."
+   ],
+   "fuente": "MIR 2026 (convocatoria 2025), pregunta 140 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html"
+  },
+  {
+   "id": "mir26-141",
+   "tema": "Hipertensión arterial",
+   "enunciado": "Mujer de 67 años, hipertensa, en tratamiento con **enalapril e hidroclorotiazida**, que presenta una **hiponatremia** con volumen extracelular normal. **¿Cuál es el diagnóstico más probable?**",
+   "opciones": [
+    "Hiponatremia inducida por tiazidas.",
+    "Insuficiencia suprarrenal.",
+    "Potomanía.",
+    "Pseudohiponatremia por hiperglucemia."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "Las **tiazidas** son una causa muy frecuente de **hiponatremia**, sobre todo en **mujeres mayores** y de bajo peso: actúan en el túbulo distal, impiden diluir la orina y estimulan la ADH. Ante una hiponatremia en un paciente con tiazidas, lo primero es sospechar el fármaco.",
+    "**2.** La insuficiencia suprarrenal es posible, pero mucho menos probable en este contexto.",
+    "**3.** La potomanía exige una ingesta de agua muy alta con poca ingesta de solutos.",
+    "**4.** La hiperglucemia da una hiponatremia **hipertónica** (translocacional), no una pseudohiponatremia, y no se describe."
+   ],
+   "fuente": "MIR 2026 (convocatoria 2025), pregunta 141 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html"
+  },
+  {
+   "id": "mir26-156",
+   "tema": "Hipertensión pulmonar",
+   "enunciado": "**¿Cuál es la definición actual de hipertensión pulmonar?**",
+   "opciones": [
+    "Presión arterial pulmonar media en reposo mayor de 20 mmHg medida por cateterismo derecho.",
+    "Presión arterial pulmonar media mayor de 25 mmHg.",
+    "Presión arterial pulmonar sistólica mayor de 25 mmHg estimada por ecocardiografía.",
+    "Presión arterial pulmonar sistólica mayor de 20 mmHg medida por cateterismo."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "Desde las guías ESC/ERS de **2022**, la hipertensión pulmonar se define por una **presión arterial pulmonar media mayor de 20 mmHg** en reposo, medida por **cateterismo derecho**.",
+    "**2.** Un umbral de 25 mmHg era la definición clásica, anterior a 2022.",
+    "**3.** El ecocardiograma estima la probabilidad, pero no hace el diagnóstico, y la definición usa la presión **media**.",
+    "**4.** La definición usa la presión media, no la sistólica."
+   ],
+   "fuente": "MIR 2026 (convocatoria 2025), pregunta 156 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html"
+  },
+  {
+   "id": "mir26-159",
+   "tema": "Hipertensión pulmonar",
+   "enunciado": "Paciente con **bronquitis crónica tabáquica** que desarrolla una **hipertensión pulmonar** crónica. **¿Cuál es su mecanismo principal?**",
+   "opciones": [
+    "Microtromboembolismo pulmonar crónico.",
+    "Remodelado vascular por disfunción endotelial primaria.",
+    "Vasoconstricción hipóxica crónica.",
+    "Disfunción del VI con aumento retrógrado de presión."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "En la EPOC (grupo 3), la **hipoxia alveolar** provoca una **vasoconstricción pulmonar hipóxica** que, mantenida, remodela los vasos y eleva la presión. Por eso la **oxigenoterapia** crónica es la base del tratamiento cuando hay hipoxemia.",
+    "**1.** El microtromboembolismo es el mecanismo del grupo 4 (tromboembólica crónica).",
+    "**2.** La disfunción endotelial primaria es propia de la hipertensión arterial pulmonar idiopática (grupo 1).",
+    "**4.** El aumento retrógrado de presión por disfunción del VI es el grupo 2."
+   ],
+   "fuente": "MIR 2026 (convocatoria 2025), pregunta 159 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html"
+  },
+  {
+   "id": "mir26-202",
+   "tema": "Patología vascular no arteriosclerótica y venosa",
+   "enunciado": "Sobre la **trombosis venosa profunda**, **¿qué afirmación es correcta?**",
+   "opciones": [
+    "El diagnóstico se hace habitualmente con una ecografía Doppler tras una sospecha clínica.",
+    "Se anticoagula 12 meses si hay factores de riesgo o en la trombosis de repetición.",
+    "Por norma se anticoagula 3 semanas.",
+    "La tasa de recidiva es del 60 %."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "Ante una sospecha clínica (con probabilidad pretest, por ejemplo con la escala de Wells, y dímero D), la prueba diagnóstica de elección es la **ecografía Doppler** venosa con compresión.",
+    "**2.** Si el factor de riesgo es transitorio basta con 3 meses. Si la trombosis se repite o el factor persiste, la anticoagulación suele ser **indefinida**, no de 12 meses fijos.",
+    "**3.** La duración mínima es de **3 meses**, no de 3 semanas.",
+    "**4.** La recidiva es mucho menor, en torno al 10 % al año tras suspender en las trombosis no provocadas."
+   ],
+   "fuente": "MIR 2026 (convocatoria 2025), pregunta 202 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado",
+   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html"
+  }
+ ]
+}

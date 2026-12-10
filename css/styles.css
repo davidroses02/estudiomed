@@ -154,6 +154,8 @@ a { color: inherit; }
 .mark i { font-weight: 400; color: var(--pen); }
 .user { display: flex; align-items: center; gap: 14px; color: var(--soft); font-size: 15px; }
 .avatar { width: 34px; height: 34px; border-radius: 50%; background: var(--hl-lilac); color: var(--pen); display: grid; place-items: center; font-weight: 700; }
+.avatar--img { overflow: hidden; background: #cde9f4; box-shadow: 0 0 0 2px var(--paper), 0 0 0 3px var(--line); }
+.avatar--img img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .wrap { max-width: 1180px; margin: 0 auto; padding: 36px 28px 60px; }
 
 /* botones: siempre <button> o <a class="btn"> */
@@ -298,6 +300,15 @@ a { color: inherit; }
 .qtags { display: flex; gap: 8px; flex-wrap: wrap; }
 .qtext { font-family: var(--serif); font-size: 21px; line-height: 1.62; margin-top: 18px; white-space: pre-line; }
 .qtext strong { font-weight: 700; }
+
+/* Imágenes de las preguntas (ECG). El papel del ECG es claro también en
+   modo oscuro, como en la realidad. En el móvil se desplaza en horizontal. */
+.fig { margin: 16px 0 4px; }
+.fig__scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 12px;
+  border: 1px solid var(--line); background: #fff6f6; }
+.fig__scroll img { display: block; width: 100%; min-width: 760px; height: auto; }
+.fig figcaption { font-size: 13.5px; color: var(--soft); margin-top: 6px; }
+.fig figcaption a { color: inherit; }
 .opts { display: grid; gap: 10px; margin-top: 26px; }
 /* cada opción es un <button> para que funcione con teclado */
 .opt { display: grid; grid-template-columns: 34px 1fr auto; gap: 14px; align-items: center; width: 100%; text-align: left; cursor: pointer; background: var(--paper); border: 1.5px solid var(--line); border-radius: 12px; padding: 14px 16px; font-size: 17px; }

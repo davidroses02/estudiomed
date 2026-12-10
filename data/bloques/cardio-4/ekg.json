@@ -1,0 +1,683 @@
+{
+ "parte": "ekg",
+ "actualizado": "2026-12-10",
+ "preguntas": [
+  {
+   "id": "ekg-16-07",
+   "tema": "Taquiarritmias",
+   "enunciado": "Varón de 26 años, sin antecedentes, que acude a urgencias por **palpitaciones** de algo más de una hora. Está consciente, con PA de 95/60 mmHg. Se muestra su ECG. **¿Cuál es el diagnóstico?**",
+   "opciones": [
+    "Taquicardia paroxística supraventricular por reentrada intranodal.",
+    "Fibrilación auricular en un paciente con síndrome de Wolff-Parkinson-White.",
+    "Taquicardia ventricular.",
+    "Fibrilación ventricular."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "El trazado es una taquicardia **muy rápida** (en algunos tramos más de 250 lpm), **irregular** (los intervalos RR no se repiten) y con **QRS anchos que cambian de anchura y de altura** de un latido a otro. Es la tríada de la **FA preexcitada**: la FA conduce a los ventrículos por la vía accesoria en distinto grado en cada latido. Es peligrosa (puede degenerar en FV) y **no deben darse frenadores del nodo** (digoxina, verapamilo, adenosina). Si está inestable, cardioversión eléctrica.",
+    "**1.** La reentrada intranodal es **regular** y de **QRS estrecho**.",
+    "**3.** La TV monomorfa es **regular** con QRS iguales entre sí.",
+    "**4.** En la FV no hay QRS identificables y el paciente no estaría consciente."
+   ],
+   "fuente": "MIR 2016 (convocatoria 2015), pregunta 7. Respuesta oficial del Ministerio de Sanidad. Trazado recreado para EstudioMed a partir de la descripción del ECG original (no es la imagen del examen)",
+   "url": "https://www.cardioteca.com/ecg-del-mir/9678-ecg-mir-convocatoria-2015-examen-2016-pregunta-7-fibrilacion-auricular-preexcitada.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/fa-preexcitada.svg",
+     "alt": "ECG de 12 derivaciones: taquicardia irregular de QRS ancho y cambiante"
+    }
+   ]
+  },
+  {
+   "id": "ekg-17-06",
+   "tema": "Taquiarritmias",
+   "enunciado": "Paciente de 78 años con un **infarto anterior extenso** antiguo y disfunción ventricular moderada residual, que presenta el ECG que se muestra. **¿Cuál es la primera sospecha diagnóstica?**",
+   "opciones": [
+    "Taquicardia auricular.",
+    "Taquicardia supraventricular por reentrada intranodal.",
+    "Taquicardia ventricular.",
+    "Flutter auricular atípico."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "Es una taquicardia **regular** (unos 180 lpm: menos de 2 cuadros grandes entre QRS) de **QRS ancho** (más de 3 cuadritos, 120 ms). En un paciente con **cardiopatía estructural** (infarto previo), toda taquicardia regular de QRS ancho es una **TV mientras no se demuestre lo contrario**. Además, el eje está desviado hacia arriba y se ven ondas P sueltas que no guardan relación con los QRS (**disociación AV**), un dato muy específico de TV.",
+    "**1, 2 y 4.** Las taquicardias auriculares, la intranodal y el flutter conducen por el sistema de His-Purkinje y dan **QRS estrecho**, salvo que haya un bloqueo de rama previo. Tratarlas como tales cuando es una TV (por ejemplo, con verapamilo) puede ser fatal."
+   ],
+   "fuente": "MIR 2017 (convocatoria 2016), pregunta 6. Respuesta oficial del Ministerio de Sanidad. Trazado recreado para EstudioMed a partir de la descripción del ECG original (no es la imagen del examen)",
+   "url": "https://www.cardioteca.com/ecg-del-mir/9679-ecg-mir-convocatoria-2016-examen-2017-pregunta-6-taquicardia-ventricular.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/tv.svg",
+     "alt": "ECG de 12 derivaciones: taquicardia regular de QRS ancho a unos 180 lpm"
+    }
+   ]
+  },
+  {
+   "id": "ekg-17-07",
+   "tema": "SCASEST",
+   "enunciado": "Mujer de 39 años, embarazada de 34 semanas, en trabajo de parto. Tras la anestesia epidural presenta mareo, con PA de 104/57 mmHg y **FC de 45 lpm**, y se le administran 9 mg de **efedrina** intravenosa. Después nota **palpitaciones y opresión** en la base del cuello. Se muestra su ECG. **¿Qué mecanismo fisiopatológico ha podido contribuir al cuadro?**",
+   "opciones": [
+    "Rotura de una placa con un trombo no oclusivo superpuesto.",
+    "Espasmo de una arteria coronaria epicárdica.",
+    "Isquemia miocárdica por aumento de la demanda de oxígeno.",
+    "Disfunción del endotelio coronario."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "El ECG muestra una **taquicardia sinusal** (unos 125 lpm) con **descenso difuso del ST**, sobre todo en precordiales, sin elevación. Tras un simpaticomimético (efedrina), la taquicardia aumenta el consumo de oxígeno y acorta la diástole (menos perfusión coronaria): es una **isquemia por desequilibrio entre aporte y demanda** (el llamado infarto o isquemia **tipo 2**).",
+    "**1.** La rotura de placa (tipo 1) es poco probable en una mujer joven sin factores de riesgo y con un desencadenante claro.",
+    "**2.** El vasoespasmo típico da **elevación** transitoria del ST.",
+    "**4.** La disfunción endotelial no explica un cuadro agudo desencadenado por la taquicardia."
+   ],
+   "fuente": "MIR 2017 (convocatoria 2016), pregunta 7. Respuesta oficial del Ministerio de Sanidad. Trazado recreado para EstudioMed a partir de la descripción del ECG original (no es la imagen del examen)",
+   "url": "https://www.cardioteca.com/ecg-del-mir/9680-ecg-mir-convocatoria-2016-examen-2017-pregunta-7-isquemia-por-aumento-de-la-demanda-de-oxigeno.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/isquemia-demanda.svg",
+     "alt": "ECG de 12 derivaciones: taquicardia sinusal con descenso del ST en precordiales"
+    }
+   ]
+  },
+  {
+   "id": "ekg-17-09",
+   "tema": "SCACEST e infarto",
+   "enunciado": "Varón de 50 años, diabético y con sobrepeso, con **dolor retroesternal y mandibular de 3 horas** que empezó mientras dormía. Este es su ECG a la llegada. **¿Cuál es el diagnóstico?**",
+   "opciones": [
+    "Infarto anteroseptal agudo.",
+    "Pericarditis aguda.",
+    "Infarto inferior.",
+    "Infarto inferolateral agudo."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "Hay **elevación del ST en II, III y aVF** (cara inferior) y **también en V5–V6** (cara lateral), con **descenso especular en V1–V2** y en aVL. Es un **infarto inferolateral agudo**, habitualmente por oclusión de la coronaria derecha dominante o de la circunfleja.",
+    "**1.** En el anteroseptal la elevación está en V1–V3, que aquí tienen descenso del ST.",
+    "**2.** La pericarditis da una elevación **difusa y cóncava**, sin imagen especular (salvo en aVR y V1).",
+    "**3.** Es incompleta: la elevación en V5–V6 indica que también afecta a la cara lateral."
+   ],
+   "fuente": "MIR 2017 (convocatoria 2016), pregunta 9. Respuesta oficial del Ministerio de Sanidad. Trazado recreado para EstudioMed a partir de la descripción del ECG original (no es la imagen del examen)",
+   "url": "https://www.cardioteca.com/ecg-del-mir/9681-ecg-mir-convocatoria-2016-examen-2017-pregunta-9-infarto-inferolateral-agudo.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/iam-inferolateral.svg",
+     "alt": "ECG de 12 derivaciones: elevación del ST en II, III, aVF, V5 y V6"
+    }
+   ]
+  },
+  {
+   "id": "ekg-17-21",
+   "tema": "Electrocardiografía",
+   "enunciado": "Varón de 65 años con **enfermedad renal crónica** e hipertensión, tratado con **enalapril**, que consulta por malestar general y náuseas, sin dolor torácico. Se muestra su ECG. **¿Qué prueba pediría para confirmar la sospecha?**",
+   "opciones": [
+    "Coronariografía urgente.",
+    "Análisis de sangre con ionograma.",
+    "TC coronaria.",
+    "Ecocardiograma transtorácico."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "Lo más llamativo son las **ondas T altas, estrechas y picudas** («en tienda de campaña»), con ondas **P aplanadas** y un QRS algo ensanchado. En un paciente con **insuficiencia renal** que toma un **IECA**, sugiere una **hiperpotasemia**, que se confirma con un **ionograma**.",
+    "**1 y 3.** No hay clínica ni ECG de síndrome coronario agudo: las T picudas no son isquémicas.",
+    "**4.** El ecocardiograma no diagnostica un trastorno iónico."
+   ],
+   "fuente": "MIR 2017 (convocatoria 2016), pregunta 21. Respuesta oficial del Ministerio de Sanidad. Trazado recreado para EstudioMed a partir de la descripción del ECG original (no es la imagen del examen)",
+   "url": "https://www.cardioteca.com/ecg-del-mir/9682-ecg-mir-convocatoria-2016-examen-2017-pregunta-21-hiperpotasemia.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/hiperk-moderada.svg",
+     "alt": "ECG de 12 derivaciones: ondas T altas y picudas con ondas P aplanadas"
+    }
+   ]
+  },
+  {
+   "id": "ekg-18-01",
+   "tema": "Electrocardiografía",
+   "enunciado": "Varón de 82 años con miocardiopatía dilatada que consulta por **síncopes recurrentes** en la última semana. Se muestra su ECG. **¿Qué alteración presenta?**",
+   "opciones": [
+    "Bloqueo de rama derecha con hemibloqueo posterior.",
+    "Bloqueo de rama derecha con hemibloqueo anterior.",
+    "Bloqueo completo de rama izquierda.",
+    "Bloqueo de rama derecha aislado."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "El QRS es **ancho** (más de 120 ms) y **positivo en V1** con morfología **rsR′**, con S ancha en I y V6: **bloqueo de rama derecha**. Además el **eje está desviado a la izquierda** (positivo en I y aVL, negativo en II, III y aVF): **hemibloqueo anterior izquierdo**. Es un **bloqueo bifascicular**; con síncopes obliga a descartar un bloqueo AV paroxístico (y suele acabar en marcapasos).",
+    "**1.** El hemibloqueo posterior desvía el eje a la **derecha** (negativo en I).",
+    "**3.** En el bloqueo de rama izquierda V1 es **negativo** (rS o QS).",
+    "**4.** Hay además una desviación izquierda del eje que no explica el bloqueo de rama derecha aislado."
+   ],
+   "fuente": "MIR 2018 (convocatoria 2017), pregunta 1. Respuesta oficial del Ministerio de Sanidad. Trazado recreado para EstudioMed a partir de la descripción del ECG original (no es la imagen del examen)",
+   "url": "https://www.cardioteca.com/ecg-del-mir/9683-ecg-mir-convocatoria-2017-examen-2018-pregunta-1-bloqueo-de-rama-derecha-y-hemibloqueo-anterior-izquierdo.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/brd-hbai.svg",
+     "alt": "ECG de 12 derivaciones: QRS ancho con rsR′ en V1 y eje desviado a la izquierda"
+    }
+   ]
+  },
+  {
+   "id": "ekg-18-14",
+   "tema": "Electrocardiografía",
+   "enunciado": "Varón de 83 años con HTA, diabetes, enfermedad renal crónica (FG 32) e IC con FEVI del 30 %, en tratamiento con digoxina, nebivolol, furosemida, **espironolactona**, **enalapril** y otros. Consulta por astenia y diarrea, está deshidratado, con PA de 90/44 mmHg. Analítica: creatinina 3,25 mg/dL, **K⁺ 7,5 mEq/L**, pH 7,31 y bicarbonato 16. Se muestra su ECG. **¿Cuál es la primera medida?**",
+   "opciones": [
+    "Gluconato cálcico al 10 % intravenoso.",
+    "Corregir la acidosis con bicarbonato intravenoso.",
+    "Retirar fármacos y añadir resinas de intercambio iónico.",
+    "Hemodiálisis."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "El ECG muestra una **hiperpotasemia grave**: no se ven ondas P, los **QRS son muy anchos** y las **T enormes y anchas** se funden con el QRS siguiente (patrón que precede a la onda sinusoidal y a la FV). Con alteraciones en el ECG, lo primero es **estabilizar la membrana con gluconato cálcico** intravenoso, que actúa en minutos aunque no baja el potasio.",
+    "**2.** El bicarbonato ayuda a meter potasio en la célula, pero es más lento y no protege de inmediato frente a las arritmias.",
+    "**3.** Retirar los fármacos (IECA, espironolactona) y las resinas son necesarios, pero actúan en horas o días.",
+    "**4.** La hemodiálisis puede hacer falta, pero tarda en ponerse en marcha. Primero se protege el corazón."
+   ],
+   "fuente": "MIR 2018 (convocatoria 2017), pregunta 14. Respuesta oficial del Ministerio de Sanidad. Trazado recreado para EstudioMed a partir de la descripción del ECG original (no es la imagen del examen)",
+   "url": "https://www.cardioteca.com/ecg-del-mir/9684-ecg-mir-convocatoria-2017-examen-2018-pregunta-14-hiperpotasemia-grave-gluconato-calcico.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/hiperk-grave.svg",
+     "alt": "ECG de 12 derivaciones: QRS muy anchos sin ondas P y ondas T enormes"
+    }
+   ]
+  },
+  {
+   "id": "ekg-18-30",
+   "tema": "Shock y parada cardiaca",
+   "enunciado": "En tu primera guardia en una UVI móvil atiendes a un varón de unos 50 años que se ha desplomado bruscamente. Está **inconsciente, no respira y no tiene pulso**. Se está haciendo masaje y ventilación 30:2, y un compañero ha colocado las palas del monitor-desfibrilador, que muestra este ritmo. **¿Cuál es la actuación prioritaria?**",
+   "opciones": [
+    "Seguir con el masaje y aislar la vía aérea con intubación orotraqueal.",
+    "Conseguir un acceso venoso para administrar adrenalina.",
+    "Cargar el desfibrilador, dar una descarga y continuar de inmediato con el masaje.",
+    "Avisar al centro coordinador de emergencias."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "El monitor muestra una **fibrilación ventricular**: ondas caóticas de forma y amplitud variables, a más de 300 por minuto, sin QRS identificables. Es un **ritmo desfibrilable**: la prioridad es la **desfibrilación inmediata** y retomar las compresiones sin comprobar el pulso.",
+    "**1.** La intubación no es prioritaria y retrasaría la descarga.",
+    "**2.** La adrenalina se da tras el tercer choque en los ritmos desfibrilables.",
+    "**4.** Pedir ayuda es importante, pero no puede retrasar la desfibrilación."
+   ],
+   "fuente": "MIR 2018 (convocatoria 2017), pregunta 30. Respuesta oficial del Ministerio de Sanidad. Trazado recreado para EstudioMed a partir de la descripción del ECG original (no es la imagen del examen)",
+   "url": "https://www.cardioteca.com/ecg-del-mir/9685-ecg-mir-convocatoria-2017-examen-2018-pregunta-30-fibrilacion-ventricular-desfibrilar.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/fv.svg",
+     "alt": "Tira de ritmo en II: actividad eléctrica caótica sin complejos QRS identificables"
+    }
+   ]
+  },
+  {
+   "id": "ekg-18-31",
+   "tema": "Taquiarritmias",
+   "enunciado": "Un paciente con la **taquicardia de la primera fila** recibe un fármaco intravenoso, y el registro continuo muestra lo que ocurre después. **¿Qué fármaco se ha administrado?**",
+   "opciones": [
+    "Verapamilo.",
+    "Atenolol.",
+    "Adenosina.",
+    "Digoxina."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "Primero hay una **taquicardia regular de QRS estrecho** sin P visibles (intranodal o por vía accesoria). Tras el fármaco aparece de forma **brusca** una **pausa de varios segundos** con **ondas P no conducidas** (bloqueo AV transitorio) y después **ritmo sinusal**. Ese efecto inmediato y fugaz (segundos) es típico de la **adenosina**, que bloquea el nodo AV durante unos segundos y termina las taquicardias que lo usan.",
+    "**1.** El verapamilo también puede terminarla, pero su efecto es más lento (minutos) y no produce esta pausa fugaz.",
+    "**2.** El atenolol frena progresivamente; no da un bloqueo transitorio brusco.",
+    "**4.** La digoxina actúa en horas."
+   ],
+   "fuente": "MIR 2018 (convocatoria 2017), pregunta 31. Respuesta oficial del Ministerio de Sanidad. Trazado recreado para EstudioMed a partir de la descripción del ECG original (no es la imagen del examen)",
+   "url": "https://www.cardioteca.com/ecg-del-mir/9686-ecg-mir-convocatoria-2017-examen-2018-pregunta-31-adenosina-en-la-taquicardia-supraventricular.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/adenosina.svg",
+     "alt": "Registro continuo de 15 segundos en II: taquicardia regular de QRS estrecho, pausa con ondas P bloqueadas y vuelta a ritmo sinusal",
+     "pie": "Registro continuo, de arriba abajo"
+    }
+   ]
+  },
+  {
+   "id": "ekg-19-06",
+   "tema": "Taquiarritmias",
+   "enunciado": "Mujer de 65 años, con prótesis mecánicas mitral y aórtica y **FA crónica lenta**, que ingresa por IC. Analítica: **K⁺ 3,2 mEq/L** y Ca²⁺ 7,7 mg/dL. Recibe diuréticos intravenosos y una dosis de **levofloxacino**. En observación sufre una **parada** con varios episodios de FV que revierten con choques. Este es el registro durante la parada. **¿Cuál es el diagnóstico más probable?**",
+   "opciones": [
+    "Síndrome de QT largo adquirido y torsades de pointes.",
+    "Infarto agudo de miocardio y taquicardia ventricular polimórfica.",
+    "Fibrilación auricular y aberrancia de rama.",
+    "Taquicardia ventricular monomorfa sostenida."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "Los primeros latidos tienen un **QT muy largo** con T anchas. Una extrasístole cae **sobre la T** y desencadena una **taquicardia ventricular polimorfa** cuyos QRS **cambian de amplitud y parecen girar** alrededor de la línea de base: **torsade de pointes**, que puede degenerar en FV. Las causas aquí son **adquiridas**: **hipopotasemia** e hipocalcemia (diuréticos) y un fármaco que alarga el QT (**quinolona**). El tratamiento agudo es el **sulfato de magnesio**, corregir los iones y retirar los fármacos.",
+    "**2.** No hay datos de infarto, y la TV polimorfa isquémica no se precede de un QT largo.",
+    "**3.** La aberrancia no produce esta arritmia que gira y degenera en FV.",
+    "**4.** La TV monomorfa tiene QRS iguales entre sí."
+   ],
+   "fuente": "MIR 2019 (convocatoria 2018), pregunta 6. Respuesta oficial del Ministerio de Sanidad. Trazado recreado para EstudioMed a partir de la descripción del ECG original (no es la imagen del examen)",
+   "url": "https://www.cardioteca.com/ecg-del-mir/9687-ecg-mir-convocatoria-2018-examen-2019-pregunta-6-qt-largo-adquirido-y-torsades-de-pointes.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/torsades.svg",
+     "alt": "Tira de ritmo en II: dos latidos con QT muy largo y después una taquicardia ventricular polimorfa que gira alrededor de la línea de base"
+    }
+   ]
+  },
+  {
+   "id": "ekg-19-07",
+   "tema": "SCACEST e infarto",
+   "enunciado": "Varón de 57 años, exfumador, con disfunción eréctil tratada con **sildenafilo**, que presenta **dolor torácico opresivo en reposo**. PA de 148/82 mmHg, FC de 85 lpm. Se muestra su ECG. **¿Qué fármaco está contraindicado?**",
+   "opciones": [
+    "Morfina.",
+    "Dinitrato de isosorbida.",
+    "Atenolol.",
+    "Meperidina."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "El ECG muestra **elevación del ST en II, III y aVF** con descenso especular en aVL: **SCACEST inferior**. Los **nitratos** están contraindicados si se ha tomado un **inhibidor de la fosfodiesterasa 5** (sildenafilo) en las 24–48 horas previas, por el riesgo de **hipotensión grave**. En el infarto inferior hay que tener además cuidado con los nitratos si se afecta el VD.",
+    "**1.** La morfina puede usarse para el dolor (con precaución).",
+    "**3.** El betabloqueante no está contraindicado si no hay IC, bradicardia ni bloqueo.",
+    "**4.** La meperidina es una alternativa analgésica, sobre todo si hay bradicardia."
+   ],
+   "fuente": "MIR 2019 (convocatoria 2018), pregunta 7. Respuesta oficial del Ministerio de Sanidad. Trazado recreado para EstudioMed a partir de la descripción del ECG original (no es la imagen del examen)",
+   "url": "https://www.cardioteca.com/ecg-del-mir/9688-ecg-mir-convocatoria-2018-examen-2019-pregunta-7-nitratos-y-sildenafilo-en-el-infarto-inferior.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/iam-inferior.svg",
+     "alt": "ECG de 12 derivaciones: elevación del ST en II, III y aVF con descenso en aVL"
+    }
+   ]
+  },
+  {
+   "id": "ekg-19-09",
+   "tema": "Enfermedades del pericardio",
+   "enunciado": "Mujer de 53 años con **cáncer de mama en estadio IV** que consulta por disnea de reposo de una semana. FR de 28 rpm, **FC de 130 lpm, PA de 80/50 mmHg** e **ingurgitación yugular**. Se muestra su ECG. **Señale la respuesta correcta:**",
+   "opciones": [
+    "El ECG muestra signos de sobrecarga del VD.",
+    "El ritmo es un flutter auricular común con conducción 2:1.",
+    "La prueba de imagen de elección es un ecocardiograma transtorácico urgente.",
+    "Hay que iniciar rápidamente un diurético de asa intravenoso para reducir la congestión."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "El ECG muestra una **taquicardia sinusal** (P delante de cada QRS) con **bajo voltaje** generalizado (QRS de menos de 5 mm en miembros y de menos de 10 mm en precordiales) y T aplanadas. Con cáncer, hipotensión e ingurgitación yugular, sugiere un **derrame pericárdico grave con taponamiento**, que se confirma con un **ecocardiograma urgente** para guiar la pericardiocentesis.",
+    "**1.** No hay eje derecho, R alta en V1 ni otros datos de sobrecarga del VD.",
+    "**2.** Hay ondas P sinusales delante de cada QRS, sin ondas F.",
+    "**4.** En el taponamiento los diuréticos están **contraindicados**: bajan la precarga y pueden precipitar el shock."
+   ],
+   "fuente": "MIR 2019 (convocatoria 2018), pregunta 9. Respuesta oficial del Ministerio de Sanidad. Trazado recreado para EstudioMed a partir de la descripción del ECG original (no es la imagen del examen)",
+   "url": "https://www.cardioteca.com/ecg-del-mir/9689-ecg-mir-convocatoria-2018-examen-2019-pregunta-9-derrame-pericardico-grave.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/bajo-voltaje.svg",
+     "alt": "ECG de 12 derivaciones: taquicardia sinusal con QRS de muy bajo voltaje"
+    }
+   ]
+  },
+  {
+   "id": "ekg-20-18",
+   "tema": "SCACEST e infarto",
+   "enunciado": "Varón de 56 años, fumador, que **hace 7 días** tuvo malestar, dolor centrotorácico y disnea, y ahora está asintomático. Se muestra su ECG. **¿Cuál es el diagnóstico más probable?**",
+   "opciones": [
+    "Tromboembolismo pulmonar.",
+    "Miocardiopatía hipertrófica.",
+    "Necrosis e isquemia subepicárdica anterior.",
+    "Miopericarditis aguda."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "Hay **complejos QS de V1 a V4** (sin onda R) y **ondas Q en V5–V6**: **necrosis** de la cara anterior. Las **ondas T negativas** de V1 a V6 indican **isquemia subepicárdica**, y una leve elevación persistente del ST sugiere un aneurisma. Es un **infarto anterior evolucionado** de hace unos días que no consultó.",
+    "**1.** El TEP da taquicardia, sobrecarga derecha (S1Q3T3, T negativas en V1–V3), no QS anteriores.",
+    "**2.** La miocardiopatía hipertrófica da voltajes altos, no pérdida de R anterior.",
+    "**4.** La miopericarditis da elevación difusa del ST sin ondas Q de necrosis."
+   ],
+   "fuente": "MIR 2020 (convocatoria 2019), pregunta 18. Respuesta oficial del Ministerio de Sanidad. Trazado recreado para EstudioMed a partir de la descripción del ECG original (no es la imagen del examen)",
+   "url": "https://www.cardioteca.com/ecg-del-mir/9690-ecg-mir-convocatoria-2019-examen-2020-pregunta-18-necrosis-e-isquemia-subepicardica-anterior.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/necrosis-anterior.svg",
+     "alt": "ECG de 12 derivaciones: complejos QS de V1 a V4, ondas Q en V5–V6 y ondas T negativas de V1 a V6"
+    }
+   ]
+  },
+  {
+   "id": "ekg-20-27",
+   "tema": "Patología vascular no arteriosclerótica y venosa",
+   "enunciado": "Varón de 56 años con un **cáncer de colon metastásico** en quimioterapia que consulta por **disnea**. FC de 110 lpm, PA de 115/55 mmHg, FR de 29 rpm y **saturación del 89 %**, con murmullo vesicular conservado. Se muestra su ECG. **¿Cuál es la sospecha clínica más probable?**",
+   "opciones": [
+    "Fibrilación auricular.",
+    "Tromboembolismo pulmonar.",
+    "SCASEST.",
+    "Infarto de cara diafragmática (inferior)."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "El ECG muestra **taquicardia sinusal**, **eje derecho**, **bloqueo de rama derecha**, el patrón **S1Q3T3** (S en I, Q y T negativa en III) y **T negativas de V1 a V3**: signos de **sobrecarga aguda del VD**. En un paciente oncológico con disnea e hipoxemia y auscultación pulmonar normal, la sospecha es un **TEP**.",
+    "**1.** El ritmo es sinusal: hay P delante de cada QRS.",
+    "**3.** Las T negativas de V1 a V3 son por sobrecarga derecha, en un contexto que orienta a TEP.",
+    "**4.** La Q en III aislada, sin elevación del ST inferior, no es un infarto inferior."
+   ],
+   "fuente": "MIR 2020 (convocatoria 2019), pregunta 27. Respuesta oficial del Ministerio de Sanidad. Trazado recreado para EstudioMed a partir de la descripción del ECG original (no es la imagen del examen)",
+   "url": "https://www.cardioteca.com/ecg-del-mir/9691-ecg-mir-convocatoria-2019-examen-2020-pregunta-27-tromboembolismo-pulmonar.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/tep.svg",
+     "alt": "ECG de 12 derivaciones: taquicardia sinusal, bloqueo de rama derecha, S en I, Q y T negativa en III"
+    }
+   ]
+  },
+  {
+   "id": "ekg-21-22",
+   "tema": "Taquiarritmias",
+   "enunciado": "Paciente de 60 años con **mareo y sudoración** de media hora. **¿Qué alteración muestra su ECG?**",
+   "opciones": [
+    "Taquicardia sinusal.",
+    "Flutter auricular.",
+    "Extrasístoles auriculares frecuentes.",
+    "Fibrilación auricular."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "El ritmo es **irregularmente irregular** (ningún RR se repite), con **QRS estrechos**, **sin ondas P** y con una línea de base ondulada por la actividad auricular desorganizada (ondas f): **fibrilación auricular**.",
+    "**1.** La taquicardia sinusal es regular, con P sinusales delante de cada QRS.",
+    "**2.** El flutter tiene ondas F regulares en dientes de sierra y suele dar un ritmo regular.",
+    "**3.** Con extrasístoles habría un ritmo sinusal de base con latidos prematuros precedidos de P."
+   ],
+   "fuente": "MIR 2021 (convocatoria 2020), pregunta 22. Respuesta oficial del Ministerio de Sanidad. Trazado recreado para EstudioMed a partir de la descripción del ECG original (no es la imagen del examen)",
+   "url": "https://www.cardioteca.com/ecg-del-mir/9692-ecg-mir-convocatoria-2020-examen-2021-pregunta-22-fibrilacion-auricular.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/fa.svg",
+     "alt": "ECG de 12 derivaciones: ritmo irregular de QRS estrecho sin ondas P"
+    }
+   ]
+  },
+  {
+   "id": "ekg-21-23",
+   "tema": "Enfermedades del pericardio",
+   "enunciado": "Mujer de 25 años con **dolor torácico de 2 días**, febrícula de 37,6 °C, que **empeora en decúbito** y no se modifica con el esfuerzo. PCR algo elevada y leucocitosis moderada. Se muestra su ECG. **Sobre el tratamiento, señale la correcta:**",
+   "opciones": [
+    "Lo más probable es un infarto: avisaría a cardiología para una coronariografía urgente.",
+    "Los fármacos más utilizados son los AINE.",
+    "La colchicina está contraindicada.",
+    "Lo correcto es iniciar un antibiótico empírico con una fluoroquinolona."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "El ECG muestra una **elevación del ST cóncava y difusa** (en casi todas las derivaciones, sin imagen especular) con **descenso del PR**, y descenso del ST en aVR: **pericarditis aguda**. El tratamiento de base son los **AINE** (o AAS) a dosis altas **más colchicina**.",
+    "**1.** No es un infarto: la elevación es difusa, cóncava y sin territorio coronario ni imagen especular.",
+    "**3.** La colchicina está **indicada**: reduce las recurrencias.",
+    "**4.** La mayoría son virales o idiopáticas: no se dan antibióticos empíricos."
+   ],
+   "fuente": "MIR 2021 (convocatoria 2020), pregunta 23. Respuesta oficial del Ministerio de Sanidad. Trazado recreado para EstudioMed a partir de la descripción del ECG original (no es la imagen del examen)",
+   "url": "https://www.cardioteca.com/ecg-del-mir/9693-ecg-mir-convocatoria-2020-examen-2021-pregunta-23-pericarditis-aguda-tratamiento-con-aine.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/pericarditis.svg",
+     "alt": "ECG de 12 derivaciones: elevación cóncava y difusa del ST con descenso del PR y ST descendido en aVR"
+    }
+   ]
+  },
+  {
+   "id": "ekg-22-22",
+   "tema": "SCACEST e infarto",
+   "enunciado": "Mujer de 64 años, diabética, hipertensa y obesa, con **2 horas de dolor torácico** nocturno, sudoración, mareo y vómitos. Está obnubilada, fría, con **PA de 75/30 mmHg**, **ingurgitación yugular que aumenta en inspiración**, pulso paradójico y **pulmones limpios**. Se muestra su ECG (con las precordiales colocadas en el lado derecho). **¿Qué complicación del infarto sospecha?**",
+   "opciones": [
+    "Afectación del ventrículo derecho.",
+    "Rotura del septo interventricular basal.",
+    "Rotura del músculo papilar posteromedial.",
+    "Pseudoaneurisma ventricular inferobasal."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "Hay **elevación del ST en II, III y aVF** (infarto inferior) y también en las **precordiales derechas (V3R–V6R)**: **infarto del VD**, habitualmente por oclusión proximal de la coronaria derecha. Encaja con la clínica: **hipotensión, ingurgitación yugular (con signo de Kussmaul) y pulmones limpios**. Se trata con **volumen** y se evitan los nitratos y los diuréticos.",
+    "**2.** La rotura septal da un soplo holosistólico nuevo con congestión pulmonar y salto oximétrico.",
+    "**3.** La rotura papilar da un edema agudo de pulmón con soplo de insuficiencia mitral.",
+    "**4.** El pseudoaneurisma no explica este cuadro, y el ECG no lo diagnostica."
+   ],
+   "fuente": "MIR 2022 (convocatoria 2021), pregunta 22. Respuesta oficial del Ministerio de Sanidad. Trazado recreado para EstudioMed a partir de la descripción del ECG original (no es la imagen del examen)",
+   "url": "https://www.cardioteca.com/ecg-del-mir/9694-ecg-mir-convocatoria-2021-examen-2022-pregunta-22-infarto-inferior-con-afectacion-del-ventriculo-derecho.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/iam-vd.svg",
+     "alt": "ECG con derivaciones precordiales derechas: elevación del ST en II, III, aVF y en V3R–V6R"
+    }
+   ]
+  },
+  {
+   "id": "ekg-22-23",
+   "tema": "Miocardiopatías y miocarditis",
+   "enunciado": "Varón de 19 años cuyo padre murió súbitamente, con **angina y síncopes de esfuerzo** y palpitaciones al esfuerzo. Se muestra su ECG, y el ecocardiograma confirma una miocardiopatía. Según el tipo que sospecha, **señale la respuesta verdadera:**",
+   "opciones": [
+    "La FEVI es muy frecuentemente inferior al 55 %.",
+    "Se debe a una hipertrofia del septo con obstrucción dinámica del tracto de salida del VI.",
+    "No se asocia a disfunción diastólica.",
+    "El grosor de la pared del VI es normal o está disminuido."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "El ECG muestra **voltajes muy aumentados** (las S de V1–V3 invaden la derivación siguiente) con **ondas T negativas y asimétricas** en las derivaciones izquierdas (I, aVL, V4–V6): **hipertrofia del VI con alteración de la repolarización**. En un joven con historia familiar de muerte súbita y síncopes de esfuerzo, es una **miocardiopatía hipertrófica**, a menudo con **obstrucción dinámica** del tracto de salida.",
+    "**1.** La FEVI suele ser **normal o alta** (ventrículo hipercontráctil).",
+    "**3.** La disfunción **diastólica** es característica y causa la disnea.",
+    "**4.** La pared está **engrosada** (15 mm o más)."
+   ],
+   "fuente": "MIR 2022 (convocatoria 2021), pregunta 23. Respuesta oficial del Ministerio de Sanidad. Trazado recreado para EstudioMed a partir de la descripción del ECG original (no es la imagen del examen)",
+   "url": "https://www.cardioteca.com/ecg-del-mir/9695-ecg-mir-convocatoria-2021-examen-2022-pregunta-23-miocardiopatia-hipertrofica-con-ondas-t-negativas.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/mch-t-neg.svg",
+     "alt": "ECG de 12 derivaciones: voltajes muy aumentados con ondas T negativas asimétricas en I, aVL y V4–V6"
+    }
+   ]
+  },
+  {
+   "id": "ekg-23-04",
+   "tema": "SCASEST",
+   "enunciado": "Mujer de 51 años con diabetes tipo 1, HTA y **enfermedad renal en hemodiálisis**, que durante una sesión presenta **dolor centrotorácico y disnea** súbitos, con constantes normales. Con nitroglicerina intravenosa el dolor cede en 15 minutos. Se muestran los ECG con y sin dolor. Las enzimas no se elevan. **¿Cuál es el diagnóstico y la actitud?**",
+   "opciones": [
+    "SCASEST de alto riesgo: ingreso con monitorización y coronariografía temprana.",
+    "SCASEST de riesgo moderado: ingreso con monitorización y coronariografía diferida (más de 48 horas).",
+    "SCASEST de bajo riesgo: ingreso en planta, prueba de isquemia y coronariografía según el resultado.",
+    "Cambios no diagnósticos atribuidos a la hemodiálisis: no precisa ingreso."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "Con dolor hay **descenso del ST de V4 a V6**, que **desaparece sin dolor**: son **cambios dinámicos del ST**, criterio de **alto riesgo** en el SCASEST (angina inestable). Indica ingreso con monitorización y **coronariografía temprana** (en menos de 24 horas según las guías actuales).",
+    "**2 y 3.** Con cambios dinámicos del ST el riesgo no es moderado ni bajo.",
+    "**4.** Unos cambios que aparecen con el dolor y se normalizan al ceder son isquémicos."
+   ],
+   "fuente": "MIR 2023 (convocatoria 2022), pregunta 4. Respuesta oficial del Ministerio de Sanidad. Trazado recreado para EstudioMed a partir de la descripción del ECG original (no es la imagen del examen)",
+   "url": "https://www.cardioteca.com/ecg-del-mir/9696-ecg-mir-convocatoria-2022-examen-2023-pregunta-4-sindrome-coronario-agudo-sin-elevacion-del-st.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/scasest-1.svg",
+     "alt": "ECG con dolor: taquicardia sinusal con descenso del ST de V4 a V6",
+     "pie": "ECG con dolor"
+    },
+    {
+     "src": "data/bloques/cardio-4/ecg/scasest-2.svg",
+     "alt": "ECG sin dolor: ritmo sinusal sin alteraciones del ST",
+     "pie": "ECG sin dolor, tras nitroglicerina"
+    }
+   ]
+  },
+  {
+   "id": "ekg-23-05",
+   "tema": "Miocardiopatías y miocarditis",
+   "enunciado": "Varón de 57 años sin factores de riesgo con **disnea de esfuerzo estable** desde hace meses. Se muestra su ECG. Se ausculta un **soplo sistólico paraesternal izquierdo que aumenta en intensidad y duración con la maniobra de Valsalva**. **¿Cuál es el diagnóstico más probable?**",
+   "opciones": [
+    "Insuficiencia tricúspide.",
+    "Estenosis aórtica.",
+    "Miocardiopatía hipertrófica.",
+    "Insuficiencia mitral."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "El ECG muestra ritmo sinusal con **eje izquierdo** y una **R en aVL mayor de 11 mm**: **hipertrofia del VI**. El dato clave es el soplo que **aumenta con el Valsalva** (al bajar la precarga): típico de la **miocardiopatía hipertrófica obstructiva**. En un paciente sin HTA, es el diagnóstico más probable.",
+    "**1.** El soplo tricuspídeo aumenta con la inspiración, no con el Valsalva.",
+    "**2.** El soplo de la estenosis aórtica disminuye con el Valsalva.",
+    "**4.** El de la insuficiencia mitral (salvo el prolapso) disminuye con el Valsalva."
+   ],
+   "fuente": "MIR 2023 (convocatoria 2022), pregunta 5. Respuesta oficial del Ministerio de Sanidad. Trazado recreado para EstudioMed a partir de la descripción del ECG original (no es la imagen del examen)",
+   "url": "https://www.cardioteca.com/ecg-del-mir/9697-ecg-mir-convocatoria-2022-examen-2023-pregunta-5-miocardiopatia-hipertrofica-y-maniobra-de-valsalva.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/mch-avl.svg",
+     "alt": "ECG de 12 derivaciones: ritmo sinusal, eje izquierdo y onda R de más de 11 mm en aVL"
+    }
+   ]
+  },
+  {
+   "id": "ekg-24-13",
+   "tema": "Electrocardiografía",
+   "enunciado": "Observe el ECG de 12 derivaciones. **Señale la descripción INCORRECTA:**",
+   "opciones": [
+    "Ritmo auricular desorganizado con respuesta ventricular irregular, compatible con fibrilación auricular.",
+    "Bloqueo bifascicular: bloqueo de rama derecha con hemibloqueo anterior izquierdo.",
+    "Episodios de bloqueo AV de alto grado o completo.",
+    "Elevación significativa del ST en las derivaciones inferiores, sugestiva de isquemia aguda."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "Si hubiera un bloqueo AV completo con FA, el ritmo de escape sería **regular** y lento. Aquí la respuesta ventricular es **irregular**: los impulsos conducen. Por eso la 3 es la descripción incorrecta.",
+    "**1.** Ritmo irregular sin ondas P: fibrilación auricular.",
+    "**2.** QRS ancho con rsR′ en V1 (bloqueo de rama derecha) y eje izquierdo (hemibloqueo anterior): bloqueo bifascicular.",
+    "**4.** Hay elevación del ST en II, III y aVF con descenso en V1–V2: infarto inferior agudo."
+   ],
+   "fuente": "MIR 2024 (convocatoria 2023), pregunta 13. Respuesta oficial del Ministerio de Sanidad. Trazado recreado para EstudioMed a partir de la descripción del ECG original (no es la imagen del examen)",
+   "url": "https://www.cardioteca.com/ecg-del-mir/9698-ecg-mir-convocatoria-2023-examen-2024-pregunta-13-fibrilacion-auricular-e-infarto-inferior.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/fa-bifasc-inferior.svg",
+     "alt": "ECG de 12 derivaciones: ritmo irregular sin P, bloqueo de rama derecha con eje izquierdo y elevación del ST inferior"
+    }
+   ]
+  },
+  {
+   "id": "ekg-25-12",
+   "tema": "Bradiarritmias",
+   "enunciado": "Varón de 80 años, fumador, con **mareos** en los últimos días y un **síncope** con pérdida completa de conciencia de 15–20 segundos. PA de 110/40 mmHg. Se muestra su ECG. **¿Cuál es el diagnóstico?**",
+   "opciones": [
+    "IAMCEST anterior.",
+    "Bloqueo AV de primer grado.",
+    "Bloqueo AV de segundo grado tipo II.",
+    "Bloqueo AV de tercer grado."
+   ],
+   "correcta": 4,
+   "explicacion": [
+    "Las **ondas P** van a su ritmo regular (unos 80 lpm) y los **QRS** a otro más lento y también regular (unos 38 lpm). El **PR cambia** en cada latido (unos muy cortos, otros muy largos) y hay **más P que QRS**: no hay relación entre aurículas y ventrículos (**disociación AV**). Es un **bloqueo AV completo**; con síncope, indicación de **marcapasos**.",
+    "**1.** No hay elevación del ST.",
+    "**2.** En el primer grado todas las P conducen con el mismo PR largo.",
+    "**3.** En el Mobitz II las P que conducen lo hacen con un **PR constante**."
+   ],
+   "fuente": "MIR 2025 (convocatoria 2024), pregunta 12. Respuesta oficial del Ministerio de Sanidad. Trazado recreado para EstudioMed a partir de la descripción del ECG original (no es la imagen del examen)",
+   "url": "https://www.cardioteca.com/ecg-del-mir/9699-ecg-mir-convocatoria-2024-examen-2025-pregunta-12-bloqueo-av-de-tercer-grado.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/bav3.svg",
+     "alt": "ECG de 12 derivaciones: ondas P regulares a unos 80 lpm y QRS regulares a unos 38 lpm sin relación entre ellos"
+    }
+   ]
+  },
+  {
+   "id": "ekg-25-13",
+   "tema": "Taquiarritmias",
+   "enunciado": "Varón de 75 años con HTA, dislipemia y un AIT hace 12 años, con **palpitaciones bruscas desde hace 1 hora**, sin dolor. PA de 180/109 mmHg, **FC de 126 lpm**, tonos rítmicos. Se muestra su ECG. **¿Cuál es el diagnóstico más probable?**",
+   "opciones": [
+    "Fibrilación auricular.",
+    "Flutter auricular.",
+    "Infarto agudo de miocardio.",
+    "Taquicardia ventricular."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "Es una taquicardia **regular de QRS estrecho** en la que, en II, III y aVF, la línea de base forma **dientes de sierra** (ondas F a unos 250 por minuto, negativas en la cara inferior), con **conducción 2:1** (unos 126 lpm). Es un **flutter auricular común**. Pista clásica: una frecuencia ventricular fija cercana a 150 (o a la mitad de la auricular) obliga a buscar ondas F.",
+    "**1.** La FA es irregular y sin ondas F organizadas.",
+    "**3.** No hay elevación del ST.",
+    "**4.** El QRS es estrecho."
+   ],
+   "fuente": "MIR 2025 (convocatoria 2024), pregunta 13. Respuesta oficial del Ministerio de Sanidad. Trazado recreado para EstudioMed a partir de la descripción del ECG original (no es la imagen del examen)",
+   "url": "https://www.cardioteca.com/ecg-del-mir/9700-ecg-mir-convocatoria-2024-examen-2025-pregunta-13-flutter-auricular.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/flutter-21.svg",
+     "alt": "ECG de 12 derivaciones: taquicardia regular a unos 126 lpm con ondas en dientes de sierra en II, III y aVF"
+    }
+   ]
+  },
+  {
+   "id": "ekg-26-10",
+   "tema": "Insuficiencia cardiaca",
+   "enunciado": "Paciente de 70 años con **infarto anterior previo, FEVI del 25 %** y un marcapasos, que llega con **PA de 75/45 mmHg**, saturación del 86 %, **somnolencia**, extremidades frías y edemas. La radiografía muestra un edema agudo de pulmón y este es su ECG. **¿Cuál es el tratamiento más adecuado en la fase aguda?**",
+   "opciones": [
+    "Ventilación no invasiva, furosemida intravenosa y dobutamina o noradrenalina intravenosas.",
+    "Oxígeno con reservorio, furosemida, nitroglicerina intravenosa y betabloqueante.",
+    "Ventilación no invasiva, furosemida, dobutamina o noradrenalina, IECA, espironolactona, estatina y betabloqueante.",
+    "Ventilación no invasiva, furosemida, sacubitrilo/valsartán, empagliflozina, betabloqueante, espironolactona y estatina."
+   ],
+   "correcta": 1,
+   "explicacion": [
+    "El ECG muestra un **ritmo de marcapasos** (una espícula antes de cada QRS ancho) **sin elevación del ST**: no hay un infarto agudo que reperfundir, y la clave está en la clínica. Es una **IC aguda con hipoperfusión y congestión** («fría y húmeda»). En la fase aguda: **ventilación no invasiva**, **diurético intravenoso** y **soporte inotrópico o vasopresor**.",
+    "**2.** Con PA de 75/45 están contraindicados la nitroglicerina y el betabloqueante.",
+    "**3 y 4.** Los fármacos de base de la IC (IECA, ARNI, betabloqueante, iSGLT2) se inician cuando el paciente está estable, no en el shock."
+   ],
+   "fuente": "MIR 2026 (convocatoria 2025), pregunta 10. Respuesta oficial del Ministerio de Sanidad. Trazado recreado para EstudioMed a partir de la descripción del ECG original (no es la imagen del examen)",
+   "url": "https://www.cardioteca.com/ecg-del-mir/9701-ecg-mir-convocatoria-2025-examen-2026-pregunta-10-insuficiencia-cardiaca-aguda-con-hipotension.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/marcapasos.svg",
+     "alt": "ECG de 12 derivaciones: ritmo de marcapasos con espícula antes de cada QRS ancho, sin elevación del ST"
+    }
+   ]
+  },
+  {
+   "id": "ekg-26-11",
+   "tema": "Taquiarritmias",
+   "enunciado": "Paciente con **palpitaciones desde hace 3 horas**. Se muestra su ECG. **¿Cuál es el diagnóstico y la actitud?**",
+   "opciones": [
+    "Fibrilación auricular; cardioversión eléctrica.",
+    "Flutter auricular común; cardioversión si está mal tolerado, y ablación del istmo cavotricuspídeo como primera opción.",
+    "Taquicardia por reentrada intranodal; adenosina intravenosa.",
+    "Fibrilación auricular preexcitada; betabloqueante intravenoso."
+   ],
+   "correcta": 2,
+   "explicacion": [
+    "Se ven **ondas F en dientes de sierra** a unos 300 por minuto, **negativas en II, III y aVF**, con **conducción AV variable** (2:1, 3:1, 4:1), por lo que el ritmo ventricular es irregular. Es un **flutter común** (dependiente del istmo cavotricuspídeo). Si se tolera mal, cardioversión. La **ablación del istmo** es muy eficaz y de primera elección para evitar recurrencias.",
+    "**1.** El ritmo es irregular, pero hay ondas F organizadas: no es una FA.",
+    "**3.** La intranodal es regular y sin ondas F.",
+    "**4.** El QRS es estrecho, y los betabloqueantes están contraindicados en la FA preexcitada."
+   ],
+   "fuente": "MIR 2026 (convocatoria 2025), pregunta 11. Respuesta oficial del Ministerio de Sanidad. Trazado recreado para EstudioMed a partir de la descripción del ECG original (no es la imagen del examen)",
+   "url": "https://www.cardioteca.com/ecg-del-mir/9702-ecg-mir-convocatoria-2025-examen-2026-pregunta-11-flutter-auricular-comun-con-conduccion-variable.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/flutter-variable.svg",
+     "alt": "ECG de 12 derivaciones: ondas F en dientes de sierra a 300 por minuto con conducción AV variable"
+    }
+   ]
+  },
+  {
+   "id": "ekg-26-25",
+   "tema": "Shock y parada cardiaca",
+   "enunciado": "Paciente de 56 años encontrado **inconsciente**, sin respiración normal ni pulso. El monitor muestra este ritmo. **¿Cuál es la siguiente acción?**",
+   "opciones": [
+    "Adrenalina.",
+    "Amiodarona.",
+    "Desfibrilación.",
+    "Cardioversión eléctrica sincronizada."
+   ],
+   "correcta": 3,
+   "explicacion": [
+    "Es una **fibrilación ventricular** (de onda gruesa): actividad caótica sin QRS. Es un ritmo **desfibrilable**: hay que **desfibrilar** cuanto antes y seguir con 2 minutos de compresiones.",
+    "**1 y 2.** La adrenalina y la amiodarona se dan tras el tercer choque si persiste la FV.",
+    "**4.** La descarga **sincronizada** necesita QRS con los que sincronizar (taquicardias con pulso). En la FV no los hay."
+   ],
+   "fuente": "MIR 2026 (convocatoria 2025), pregunta 25. Respuesta oficial del Ministerio de Sanidad. Trazado recreado para EstudioMed a partir de la descripción del ECG original (no es la imagen del examen)",
+   "url": "https://www.cardioteca.com/ecg-del-mir/9703-ecg-mir-convocatoria-2025-examen-2026-pregunta-25-parada-cardiaca-con-ritmo-desfibrilable-desfibrilar.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/fv-gruesa.svg",
+     "alt": "Tira de ritmo en II: fibrilación ventricular de onda gruesa"
+    }
+   ]
+  }
+ ]
+}

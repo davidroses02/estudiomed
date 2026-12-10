@@ -25,7 +25,7 @@ export function entrar(usuario, clave) {
 
 let sesionEnMemoria = null;
 
-/** Devuelve { id, nombre } del usuario con sesión, o null. */
+/** Devuelve { id, nombre, avatar } del usuario con sesión, o null. */
 export function usuarioActual() {
   let id = sesionEnMemoria;
   try {
@@ -33,7 +33,7 @@ export function usuarioActual() {
     if (guardada) id = guardada.usuario;
   } catch (e) { /* JSON roto o sin acceso: sin sesión */ }
   if (!id || !USUARIOS[id]) return null;
-  return { id, nombre: USUARIOS[id].nombre };
+  return { id, nombre: USUARIOS[id].nombre, avatar: USUARIOS[id].avatar || null };
 }
 
 export function salir() {

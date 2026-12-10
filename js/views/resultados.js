@@ -1,7 +1,7 @@
 // =====================================================================
 // views/resultados.js — resultado de un test terminado
 // =====================================================================
-import { h, cabecera, pct, pct1, duracion, filaPorcentaje, rico } from "../ui.js";
+import { h, cabecera, pct, pct1, duracion, filaPorcentaje, rico, figuras } from "../ui.js";
 import { cargarBloque } from "../data.js";
 import { leerProgreso } from "../store.js";
 import { puntuar, agrupar, todosLosItems, claveDe, diaLocal } from "../metrics.js";
@@ -100,6 +100,7 @@ function filaRevisar(it, p) {
   // h() se encarga de "aplanar" las listas de hijos (la explicación es una lista)
   const detalle = h("div", { class: "detail", hidden: true }, p && [
     h("p", {}, rico(p.enunciado)),
+    figuras(p),
     h("p", {}, h("b", {}, `Correcta (${p.correcta}): `), rico(p.opciones[p.correcta - 1])),
     it.eleccion != null && h("p", {}, h("b", {}, `Tu respuesta (${it.eleccion}): `), rico(p.opciones[it.eleccion - 1] ?? "")),
     (Array.isArray(p.explicacion) ? p.explicacion : [p.explicacion]).filter(Boolean).map((t) => h("p", { class: "label" }, rico(t))),

@@ -46,6 +46,23 @@ export function rico(texto) {
   return nodos;
 }
 
+/**
+ * Imágenes de una pregunta (por ejemplo, un ECG). En el JSON:
+ *   "imagenes": [{ "src": "data/bloques/cardio-4/ecg/fa.svg", "alt": "…", "pie": "…" }]
+ * Por seguridad solo se aceptan rutas relativas dentro de data/ con
+ * extensión de imagen (nada de "javascript:" ni de webs externas).
+ */
+const RUTA_IMAGEN = /^data\/[\w\-\/]+\.(svg|png|jpe?g|webp)$/i;
+export function figuras(p) {
+  const lista = Array.isArray(p?.imagenes) ? p.imagenes : [];
+  return lista.filter((im) => im && RUTA_IMAGEN.test(im.src || "")).map((im) =>
+    h("figure", { class: "fig" },
+      h("div", { class: "fig__scroll" },
+        h("a", { href: im.src, target: "_blank", rel: "noopener", title: "Abrir la imagen a tamaño completo" },
+          h("img", { src: im.src, alt: im.alt || "Imagen de la pregunta", loading: "lazy", decoding: "async" }))),
+      h("figcaption", {}, im.pie ? [im.pie, " · "] : null, h("a", { href: im.src, target: "_blank", rel: "noopener" }, "Abrir a tamaño completo"))));
+}
+
 /** 71.43 → "71 %"; null → "—" */
 // (el signo menos tipográfico "−" se lee mejor que el guion "-")
 export const pct = (v) => (v == null ? "—" : `${Math.round(v)} %`.replace("-", "−"));
@@ -125,8 +142,18 @@ export function cabecera(usuario, numReportes, alSalir) {
         botonTema(),
         numReportes > 0 && h("a", { class: "link", href: "#/reportes" }, `Reportes (${numReportes})`),
         h("span", { class: "name" }, usuario.nombre),
-        h("span", { class: "avatar", "aria-hidden": "true" }, usuario.nombre[0]),
+        avatar(usuario),
         h("button", { class: "link", type: "button", onclick: alSalir }, "Salir"))));
+}
+
+/** Circulito de la cabecera: la imagen del usuario si tiene, si no su inicial. */
+function avatar(usuario) {
+  const ruta = usuario.avatar;
+  if (ruta && /^img\/[\w\-\/]+\.(svg|png|jpe?g|webp)$/.test(ruta)) {
+    return h("span", { class: "avatar avatar--img", "aria-hidden": "true" },
+      h("img", { src: ruta, alt: "", width: "34", height: "34" }));
+  }
+  return h("span", { class: "avatar", "aria-hidden": "true" }, usuario.nombre[0]);
 }
 
 /** Mezcla una lista (algoritmo de Fisher–Yates). No modifica la original. */

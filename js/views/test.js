@@ -15,7 +15,7 @@
 // Simulacro: marca (o deja en blanco) y avanza; corrige todo al final.
 //            Si se acaba el tiempo, termina solo.
 // =====================================================================
-import { h, rico, botonTema, reloj } from "../ui.js";
+import { h, rico, botonTema, reloj, figuras } from "../ui.js";
 import { cargarBloque } from "../data.js";
 import { guardarTest, guardarReporte, nuevoId } from "../store.js";
 import { leerTest, guardarEstado, borrarTest } from "../test-state.js";
@@ -231,6 +231,7 @@ export async function pintar(raiz, { usuario, ir }) {
           h("span", { class: `chip chip--${PARTES[p.parte].color}` }, PARTES[p.parte].corto),
           p.tema && h("span", { class: "chip" }, p.tema)),
         h("p", { class: "qtext" }, rico(p.enunciado)),
+        figuras(p),
         h("div", { class: "opts", role: "group", "aria-label": "Opciones" }, opciones),
         corregida && explicacion(p, elegida),
         reportando && formularioReporte(enviarReporte, () => { reportando = false; dibujar(); }),

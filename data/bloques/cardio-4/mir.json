@@ -19,7 +19,19 @@
     "**4.** Unos cambios del ST que aparecen con el dolor y desaparecen al ceder son isquémicos: no se pueden atribuir a la diálisis."
    ],
    "fuente": "MIR 2023 (convocatoria 2022), pregunta 4 de la versión 0. Respuesta oficial del Ministerio de Sanidad; enunciado adaptado y ECG descrito en texto",
-   "url": "https://www.cardioteca.com/ecg-del-mir/9696-ecg-mir-convocatoria-2022-examen-2023-pregunta-4-sindrome-coronario-agudo-sin-elevacion-del-st.html"
+   "url": "https://www.cardioteca.com/ecg-del-mir/9696-ecg-mir-convocatoria-2022-examen-2023-pregunta-4-sindrome-coronario-agudo-sin-elevacion-del-st.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/scasest-1.svg",
+     "alt": "Trazado de ECG de la pregunta",
+     "pie": "ECG con dolor · Trazado recreado para EstudioMed a partir del ECG original"
+    },
+    {
+     "src": "data/bloques/cardio-4/ecg/scasest-2.svg",
+     "alt": "Trazado de ECG de la pregunta",
+     "pie": "ECG sin dolor · Trazado recreado para EstudioMed a partir del ECG original"
+    }
+   ]
   },
   {
    "id": "mir23-005",
@@ -39,7 +51,14 @@
     "**4.** El soplo de la insuficiencia mitral (salvo el prolapso) **disminuye** con el Valsalva."
    ],
    "fuente": "MIR 2023 (convocatoria 2022), pregunta 5 de la versión 0. Respuesta oficial del Ministerio de Sanidad; enunciado adaptado y ECG descrito en texto",
-   "url": "https://www.cardioteca.com/ecg-del-mir/9697-ecg-mir-convocatoria-2022-examen-2023-pregunta-5-miocardiopatia-hipertrofica-y-maniobra-de-valsalva.html"
+   "url": "https://www.cardioteca.com/ecg-del-mir/9697-ecg-mir-convocatoria-2022-examen-2023-pregunta-5-miocardiopatia-hipertrofica-y-maniobra-de-valsalva.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/mch-avl.svg",
+     "alt": "Trazado de ECG de la pregunta",
+     "pie": "Trazado recreado para EstudioMed a partir del ECG original"
+    }
+   ]
   },
   {
    "id": "mir24-013",
@@ -59,7 +78,14 @@
     "**4.** La elevación del ST inferior con imagen especular indica un **infarto inferior agudo**."
    ],
    "fuente": "MIR 2024 (convocatoria 2023), pregunta 13 de la versión 0. Respuesta oficial del Ministerio de Sanidad; enunciado adaptado y ECG descrito en texto",
-   "url": "https://www.cardioteca.com/ecg-del-mir/9698-ecg-mir-convocatoria-2023-examen-2024-pregunta-13-fibrilacion-auricular-e-infarto-inferior.html"
+   "url": "https://www.cardioteca.com/ecg-del-mir/9698-ecg-mir-convocatoria-2023-examen-2024-pregunta-13-fibrilacion-auricular-e-infarto-inferior.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/fa-bifasc-inferior.svg",
+     "alt": "Trazado de ECG de la pregunta",
+     "pie": "Trazado recreado para EstudioMed a partir del ECG original"
+    }
+   ]
   },
   {
    "id": "mir25-012",
@@ -79,7 +105,14 @@
     "**3.** En el Mobitz II las P que conducen lo hacen con un **PR constante**."
    ],
    "fuente": "MIR 2025 (convocatoria 2024), pregunta 12 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado y la imagen descrita en texto",
-   "url": "https://www.redaccionmedica.com/formacion/mir/20250204/examen-mir-al-completo-todas-las-respuestas-definitivas-corregidas/238647_0.html"
+   "url": "https://www.redaccionmedica.com/formacion/mir/20250204/examen-mir-al-completo-todas-las-respuestas-definitivas-corregidas/238647_0.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/bav3.svg",
+     "alt": "Trazado de ECG de la pregunta",
+     "pie": "Trazado recreado para EstudioMed a partir del ECG original"
+    }
+   ]
   },
   {
    "id": "mir25-013",
@@ -99,7 +132,14 @@
     "**4.** El QRS es estrecho."
    ],
    "fuente": "MIR 2025 (convocatoria 2024), pregunta 13 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado y la imagen descrita en texto",
-   "url": "https://www.redaccionmedica.com/formacion/mir/20250204/examen-mir-al-completo-todas-las-respuestas-definitivas-corregidas/238647_0.html"
+   "url": "https://www.redaccionmedica.com/formacion/mir/20250204/examen-mir-al-completo-todas-las-respuestas-definitivas-corregidas/238647_0.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/flutter-21.svg",
+     "alt": "Trazado de ECG de la pregunta",
+     "pie": "Trazado recreado para EstudioMed a partir del ECG original"
+    }
+   ]
   },
   {
    "id": "mir25-014",
@@ -497,7 +537,14 @@
     "**3 y 4.** El IECA, el ARNI, el betabloqueante o el iSGLT2 bajan la PA o deprimen la contractilidad: no se inician en un paciente hipotenso e hipoperfundido."
    ],
    "fuente": "MIR 2026 (convocatoria 2025), pregunta 10 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado y la imagen descrita en texto",
-   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html"
+   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/marcapasos.svg",
+     "alt": "Trazado de ECG de la pregunta",
+     "pie": "Trazado recreado para EstudioMed a partir del ECG original"
+    }
+   ]
   },
   {
    "id": "mir26-011",
@@ -517,7 +564,14 @@
     "**4.** La FA preexcitada es irregular con QRS anchos, y los betabloqueantes están contraindicados en ella."
    ],
    "fuente": "MIR 2026 (convocatoria 2025), pregunta 11 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado y la imagen descrita en texto",
-   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html"
+   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/flutter-variable.svg",
+     "alt": "Trazado de ECG de la pregunta",
+     "pie": "Trazado recreado para EstudioMed a partir del ECG original"
+    }
+   ]
   },
   {
    "id": "mir26-025",
@@ -537,7 +591,14 @@
     "**4.** La descarga **sincronizada** es para taquicardias con pulso. En la FV no hay QRS con los que sincronizar."
    ],
    "fuente": "MIR 2026 (convocatoria 2025), pregunta 25 de la versión 0. Respuesta oficial definitiva del Ministerio de Sanidad; enunciado adaptado y la imagen descrita en texto",
-   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html"
+   "url": "https://www.redaccionmedica.com/formacion/mir/20260126/respuestas-definitivas-bibliografia-del-mir-con-impugnaciones/257915_0.html",
+   "imagenes": [
+    {
+     "src": "data/bloques/cardio-4/ecg/fv-gruesa.svg",
+     "alt": "Trazado de ECG de la pregunta",
+     "pie": "Trazado recreado para EstudioMed a partir del ECG original"
+    }
+   ]
   },
   {
    "id": "mir26-065",

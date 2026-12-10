@@ -9,8 +9,16 @@
 // OJO: esto NO es seguridad. La web es estática y pública: cualquiera
 // que abra las DevTools puede leer este fichero. El login solo sirve
 // para que nadie entre "por despiste". Por eso aquí no va nada secreto.
+// Cada usuario guarda su propio progreso en su navegador (localStorage
+// "em:<usuario>:progreso"), así que nadie pisa los resultados de otro.
+// "avatar" es opcional: una imagen para el circulito de la cabecera. Si
+// no hay, se muestra la inicial del nombre.
 export const USUARIOS = {
-  isa: { clave: "isa", nombre: "Isa" },
+  isa:   { clave: "isa",   nombre: "Isa",      avatar: "img/avatares/nutria.svg" },
+  david: { clave: "david", nombre: "David" },
+  lucia: { clave: "lucia", nombre: "Lucía" },
+  lucip: { clave: "lucip", nombre: "Lucía P." },
+  alba:  { clave: "alba",  nombre: "Alba" },
 };
 
 // --- Las partes que puede tener un bloque ---------------------------
@@ -45,8 +53,15 @@ export const PARTES = {
     descripcion: "Preguntas reales del MIR con la respuesta oficial y su explicación.",
     color: "lilac",
   },
+  ekg: {
+    // Preguntas de electrocardiografía con su trazado (imagen SVG).
+    nombre: "EKG (electrocardiograma)",
+    corto: "EKG",
+    descripcion: "Preguntas con trazado de ECG: ritmos, bloqueos, isquemia e iones.",
+    color: "peach",
+  },
 };
-export const ORDEN_PARTES = ["apuntes", "examenes", "mir", "actualidad"];
+export const ORDEN_PARTES = ["apuntes", "examenes", "mir", "ekg", "actualidad"];
 
 // Colores que puede tener un bloque (deben existir en styles.css como
 // --bar-<color> y --hl-<color>).

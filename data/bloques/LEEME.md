@@ -12,6 +12,8 @@ data/bloques/
 │   ├── apuntes.json      ← parte 1 (opcional)
 │   ├── examenes.json     ← parte 2 (opcional)
 │   ├── mir.json          ← preguntas MIR reales (opcional)
+│   ├── ekg.json          ← preguntas con ECG (opcional)
+│   ├── ecg/              ← las imágenes SVG de los ECG
 │   └── actualidad.json   ← parte 3 (opcional)
 └── _plantilla/           ← ejemplo de formato; no aparece en la web
 ```
@@ -27,7 +29,7 @@ data/bloques/
       "curso": "4.º",
       "color": "pink",
       "descripcion": "Valvulopatías, insuficiencia cardiaca, cardiopatía isquémica…",
-      "partes": ["apuntes", "examenes", "mir", "actualidad"]
+      "partes": ["apuntes", "examenes", "mir", "ekg", "actualidad"]
     }
   ]
 }
@@ -56,5 +58,6 @@ Mira `_plantilla/apuntes.json`. Cada pregunta tiene estos campos:
 | `explicacion` | no | Un texto o una lista de párrafos. |
 | `fuente` | no | De dónde sale la pregunta. |
 | `url` | no | Un enlace a la fuente. Solo se admiten direcciones `https://`. |
+| `imagenes` | no | Lista de imágenes: `[{"src": "data/bloques/cardio-4/ecg/fa.svg", "alt": "…", "pie": "…"}]`. Solo rutas dentro de `data/`. |
 
 Si una pregunta está mal escrita (le falta el enunciado, `correcta` no es un número válido…), la web la ignora y lo avisa en la consola del navegador (F12 → Console).

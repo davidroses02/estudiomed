@@ -1,3 +1,12 @@
 {
-  "bloques": []
+  "bloques": [
+    {
+      "id": "cardio-4",
+      "titulo": "Cardiología",
+      "curso": "4.º",
+      "color": "pink",
+      "descripcion": "Enfermedades cardiovasculares: cardiopatía isquémica, insuficiencia cardiaca, miocardiopatías, valvulopatías, aorta, pericardio, endocarditis, arritmias y estimulación.",
+      "partes": ["apuntes"]
+    }
+  ]
 }

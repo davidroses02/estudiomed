@@ -84,10 +84,19 @@ export async function pintar(raiz, { usuario, ir }) {
 
   function comprobar() {
     cambiar(() => { e.corregidas[e.indice] = true; });
+    mostrarExplicacion();
   }
 
   function dejarEnBlanco() {
     cambiar(() => { e.respuestas[e.indice] = null; e.corregidas[e.indice] = true; });
+    mostrarExplicacion();
+  }
+
+  // En el móvil la explicación queda por debajo de la pantalla: la acercamos
+  // (sin animación si el usuario ha pedido reducir el movimiento).
+  function mostrarExplicacion() {
+    const suave = !window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+    raiz.querySelector(".explain")?.scrollIntoView({ behavior: suave ? "smooth" : "auto", block: "nearest" });
   }
 
   function irA(i) {

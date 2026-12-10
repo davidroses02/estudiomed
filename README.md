@@ -13,7 +13,7 @@ Es una web **estática**: HTML, CSS y JavaScript, sin servidor ni base de datos.
 | --- | --- | --- |
 | Página única | `index.html` | Carga `js/app.js`, que pinta cada pantalla según la URL (`#/inicio`, `#/bloque/...`). |
 | Estilos | `css/styles.css` | Paleta pastel con modo claro y oscuro. Todos los colores son variables (`--algo`). |
-| Login | `js/auth.js`, `js/config.js` | Usuarios `isa`, `david`, `lucia`, `lucip` y `alba` (contraseña = usuario). Cada uno guarda su progreso por separado. Isa tiene avatar de nutria (`img/avatares/nutria.svg`); para dar avatar a otro usuario, añade `avatar: "img/avatares/…"` en `USUARIOS`. Es un login **de cortesía**: cualquiera puede leer el código y no protege nada. |
+| Login | `js/auth.js`, `js/config.js` | Usuarios `isa`, `david`, `lucia`, `lucip`, `alba` y `natalia` (contraseña = usuario). Cada uno guarda su progreso por separado. Isa tiene avatar de nutria (`img/avatares/nutria.svg`); para dar avatar a otro usuario, añade `avatar: "img/avatares/…"` en `USUARIOS`. Es un login **de cortesía**: cualquiera puede leer el código y no protege nada. |
 | Preguntas | `data/bloques/` | Ficheros JSON, uno por parte de cada bloque. Mira `data/bloques/LEEME.md`. |
 | Progreso | `js/store.js` | Se guarda en el `localStorage` del navegador. |
 | Métricas | `js/metrics.js` | Acierto, nota neta tipo MIR, racha, falladas, temas flojos… Son funciones puras con tests. |

@@ -19,6 +19,7 @@ export const USUARIOS = {
   lucia: { clave: "lucia", nombre: "Lucía" },
   lucip: { clave: "lucip", nombre: "Lucía P." },
   alba:  { clave: "alba",  nombre: "Alba" },
+  natalia: { clave: "natalia", nombre: "Natalia" },
 };
 
 // --- Las partes que puede tener un bloque ---------------------------

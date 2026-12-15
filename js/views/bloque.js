@@ -67,7 +67,13 @@ export async function pintar(raiz, { params, usuario, ir }) {
             ? partes.map((p, i) => filaParte(p, i + 1, r.porParte[p], () => practicarParte(p)))
             : h("p", { class: "label", style: "padding:22px" }, "Este bloque aún no tiene preguntas. Pronto las tendrá.")),
         temasFlojos(r.porTema)),
-      configurador(bloque, partes, estado, empezar))));
+      h("div", { class: "side-col" },
+        configurador(bloque, partes, estado, empezar),
+        h("section", { class: "panel fc-promo" },
+          h("h2", {}, "Flashcards"),
+          h("p", { class: "label" }, "Las mismas preguntas, sin opciones: intentas recordar la respuesta y el calendario decide cuándo vuelve cada una."),
+          h("a", { class: "btn btn--ghost btn--block", href: `#/tarjetas/${encodeURIComponent(bloque.id)}`, style: "margin-top:14px" },
+            "Flashcards de este bloque"))))));
 }
 
 function filaParte(parte, numero, datos = { total: 0, hechas: 0, pct: 0, acierto: null }, alPracticar) {
@@ -91,7 +97,8 @@ function temasFlojos(porTema) {
     porTema.length
       ? porTema.slice(0, 5).map((t) => filaPorcentaje(t.clave, t.acierto))
       : h("p", { class: "label", style: "margin-top:8px" },
-          "Cuando respondas preguntas, aquí verás los temas en los que más fallas."));
+          "Cuando respondas preguntas, aquí verás los temas en los que más fallas."),
+    porTema.length > 0 && h("p", { style: "margin-top:14px" }, h("a", { class: "link", href: "#/dominio" }, "Ver el mapa de dominio")));
 }
 
 // Formulario "Hacer un test". Usa inputs reales (checkbox / radio) para

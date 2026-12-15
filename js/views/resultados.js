@@ -8,6 +8,7 @@ import { puntuar, agrupar, todosLosItems, claveDe, diaLocal } from "../metrics.j
 import { salir } from "../auth.js";
 import { crearTest } from "../test-state.js";
 import { PARTES } from "../config.js";
+import { matrizSeguridad, estrategiaMIR } from "../estudio.js";
 
 export async function pintar(raiz, { params, usuario, ir }) {
   const progreso = leerProgreso(usuario.id);
@@ -73,6 +74,8 @@ export async function pintar(raiz, { params, usuario, ir }) {
       stat("Respecto a tu media", diferencia == null ? "—" : `${diferencia > 0 ? "+" : diferencia < 0 ? "−" : ""}${Math.abs(diferencia)}`,
         diferencia == null ? "es tu primer test" : "puntos de acierto")),
 
+    seguridad(test.items),
+
     h("div", { class: "split" },
       h("section", { class: "panel" },
         h("h2", {}, "Por partes"),
@@ -89,6 +92,52 @@ export async function pintar(raiz, { params, usuario, ir }) {
           revisar.length > 0 && h("button", { class: "btn", type: "button", onclick: repetir },
             revisar.length === 1 ? "Repetir la pregunta" : `Repetir las ${revisar.length}`),
           h("a", { class: "btn btn--ghost", href: destino }, unBloque ? "Volver al bloque" : "Volver al inicio"))))));
+}
+
+// «Lo que sabes de verdad» y «¿Te conviene arriesgar?». Solo aparece si
+// en el test se marcó la seguridad de alguna respuesta.
+function seguridad(items) {
+  const m = matrizSeguridad(items);
+  if (!m.total) return null;
+  const casilla = (n, titulo, nota, color) =>
+    h("div", { class: `cell cell--${color}` }, h("b", {}, String(n)), h("span", {}, titulo), h("small", {}, nota));
+  const filas = estrategiaMIR(items);
+  const signo = (v) => (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(2).replace(".", ",");
+  const lose = filas.find((f) => f.id === "se");
+  const duda = filas.find((f) => f.id === "duda");
+
+  let consejo = "Marca la seguridad en más preguntas para ver qué te conviene hacer cuando dudas.";
+  if (duda.n >= 3) {
+    consejo = duda.puntos > 0
+      ? `Cuando dudas aciertas el ${Math.round(duda.acierto)} %: responder esas preguntas te suma puntos. No las dejes en blanco.`
+      : `Cuando dudas aciertas solo el ${Math.round(duda.acierto)} %: en el MIR esas respuestas te restan. Repasa esos temas antes de arriesgar.`;
+  }
+
+  return h("div", { class: "split" },
+    h("section", { class: "panel" },
+      h("h2", {}, "Lo que sabes de verdad"),
+      h("p", { class: "label" }, "Cruzando si acertaste con la seguridad que marcaste antes de responder."),
+      h("div", { class: "matrix", role: "table", "aria-label": "Aciertos según tu seguridad" },
+        h("span", {}), h("span", { class: "matrix__h" }, "Estabas segura"), h("span", { class: "matrix__h" }, "Dudabas o a ciegas"),
+        h("span", { class: "matrix__r" }, "Acertaste"),
+        casilla(m.dominado, "Dominado", "se espacian mucho", "green"),
+        casilla(m.suerte, "Con suerte", "vuelven pronto como flashcard", "yellow"),
+        h("span", { class: "matrix__r" }, "Fallaste"),
+        casilla(m.errorSeguro, "Errores seguros", "lo más importante de repasar", "pink"),
+        casilla(m.aprender, "Por aprender", "vuelven pronto como flashcard", "peach")),
+      m.errorSeguro > 0 && h("p", { style: "margin-top:12px" },
+        h("a", { class: "link", href: "#/errores" }, m.errorSeguro === 1 ? "Ver tu error seguro en el cuaderno" : `Ver tus ${m.errorSeguro} errores seguros en el cuaderno`))),
+    h("section", { class: "panel" },
+      h("h2", {}, "¿Te conviene arriesgar?"),
+      h("p", { class: "label" }, "En el MIR un acierto suma 1 y un fallo resta 1/3. Esto es lo que te aportó cada tipo de respuesta."),
+      h("table", { class: "risk" },
+        h("thead", {}, h("tr", {}, h("th", {}, "Seguridad"), h("th", {}, "Respondidas"), h("th", {}, "Acierto"), h("th", {}, "Puntos por pregunta"))),
+        h("tbody", {}, filas.map((f) => h("tr", {},
+          h("td", {}, f.nombre), h("td", {}, String(f.n)), h("td", {}, pct(f.acierto)),
+          h("td", { class: f.puntos == null ? "" : f.puntos > 0 ? "is-pos" : f.puntos < 0 ? "is-neg" : "" }, f.puntos == null ? "—" : signo(f.puntos)))))),
+      h("p", { class: "tip" }, consejo),
+      lose.n > 0 && h("p", { class: "label", style: "margin-top:10px" },
+        `Cuando dices «Lo sé», aciertas el ${Math.round(lose.acierto)} %.`)));
 }
 
 // Una fila de la lista de falladas, con "Ver" para desplegar la explicación

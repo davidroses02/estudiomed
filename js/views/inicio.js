@@ -8,6 +8,10 @@ import { resumenGlobal } from "../metrics.js";
 import { salir } from "../auth.js";
 import { crearTest } from "../test-state.js";
 import { PARTES, ORDEN_PARTES } from "../config.js";
+import { estadosTarjetas, prevision } from "../fsrs.js";
+import { indicePreguntas, pendientesHoy, nuevasEmpezadasHoy, sinVer, actividadHoy, temasMasOlvidados, testMixto } from "../estudio.js";
+import { claveDe } from "../metrics.js";
+import { activada as syncActivada } from "../sync.js";
 
 const MAX_REPASO = 25;
 
@@ -17,15 +21,17 @@ export async function pintar(raiz, { usuario, ir }) {
   const bloques = await cargarTodos();
   const progreso = leerProgreso(usuario.id);
   const g = resumenGlobal(bloques, progreso.tests);
+  const ahora = Date.now();
+  const estados = estadosTarjetas(progreso);
 
   const alSalir = () => { salir(); ir("/entrar"); };
 
   raiz.replaceChildren(
-    cabecera(usuario, progreso.reportes.length, alSalir),
+    cabecera(usuario, progreso.reportes.length, alSalir, "inicio"),
     h("main", { class: "wrap" },
       saludo(usuario, g, bloques),
       metricas(g),
-      g.falladas.length > 0 && avisoFalladas(g.falladas, ir),
+      repasoDeHoy({ bloques, progreso, estados, ahora, g, ir }),
       h("div", { class: "section-h" },
         h("h2", {}, "Tus bloques"),
         h("span", { class: "label" }, bloques.length === 1 ? "1 bloque" : `${bloques.length} bloques`)),
@@ -34,8 +40,9 @@ export async function pintar(raiz, { usuario, ir }) {
         : h("div", { class: "panel empty" },
             h("h3", {}, "Todavía no hay bloques"),
             h("p", {}, "Cuando David añada el primero (por ejemplo, Cardiología de 4.º) aparecerá aquí con sus preguntas.")),
-      h("p", { class: "label", style: "margin-top:40px" },
-        "Tu progreso se guarda en este navegador: el del móvil y el del ordenador van por separado.")));
+      h("p", { class: "label", style: "margin-top:40px" }, syncActivada()
+        ? "Tu progreso se guarda en este navegador y se sincroniza con tus otros dispositivos."
+        : "Tu progreso se guarda en este navegador: el del móvil y el del ordenador van por separado.")));
 }
 
 function saludo(usuario, g, bloques) {
@@ -68,24 +75,95 @@ function metricas(g) {
     stat("Racha", dias(g.racha.actual), `récord: ${dias(g.racha.record)}`));
 }
 
-function avisoFalladas(falladas, ir) {
-  const n = falladas.length;
-  const cuantas = Math.min(n, MAX_REPASO);
-  const empezar = () => {
-    const preguntas = barajar(falladas).slice(0, cuantas).map((k) => {
-      const [bloque, ...resto] = k.split("/");
-      return { bloque, qid: resto.join("/") };
-    });
-    crearTest({ titulo: "Repaso de falladas", modo: "practica", origen: "#/inicio", preguntas });
+// ---------------------------------------------------------------------
+// «Repaso de hoy»: flashcards pendientes, falladas y test mixto, con la
+// previsión de los próximos días y los temas que más se te olvidan.
+// ---------------------------------------------------------------------
+function repasoDeHoy({ bloques, progreso, estados, ahora, g, ir }) {
+  const porClave = indicePreguntas(bloques);
+  const existentes = new Set(porClave.keys());
+  const pendientes = pendientesHoy(estados, existentes, ahora).length;
+  const empezados = bloques.filter((b) => b.preguntas.some((p) => estados.has(claveDe(b.id, p.id))));
+  const disponibles = sinVer((empezados.length ? empezados : bloques).flatMap((b) => b.preguntas), estados).length;
+  const nuevas = Math.min(disponibles, Math.max(0, progreso.ajustes.nuevasPorDia - nuevasEmpezadasHoy(progreso, ahora)));
+  const hechasHoy = actividadHoy(progreso, ahora);
+  const objetivo = progreso.ajustes.objetivoDiario;
+  const tarjetas = pendientes + nuevas;
+  const vacio = estados.size === 0;
+
+  const mixto = () => {
+    const preguntas = testMixto(bloques, estados, ahora, 20);
+    if (!preguntas.length) return;
+    crearTest({ titulo: "Test mixto", modo: "practica", origen: "#/inicio", preguntas });
     ir("/test");
   };
-  return h("div", { class: "review" },
-    h("div", {},
-      h("b", {}, n === 1 ? "Tienes 1 pregunta fallada por repasar" : `Tienes ${n} preguntas falladas por repasar`),
-      h("div", { class: "label" }, n > MAX_REPASO
-        ? `El repaso coge ${MAX_REPASO} al azar; las demás quedan para el siguiente.`
-        : "Las que aciertes dejarán de aparecer aquí.")),
-    h("button", { class: "btn", type: "button", onclick: empezar }, "Repasar falladas"));
+
+  const tile = (color, titulo, numero, unidad, texto, accion) =>
+    h("div", { class: "today__tile" },
+      h("span", { class: `chip chip--${color}` }, titulo),
+      h("p", { class: "today__num" }, h("b", {}, String(numero)), " ", unidad),
+      h("p", { class: "label" }, texto),
+      accion);
+
+  return h("section", { class: "panel today", "aria-label": "Repaso de hoy" },
+    h("div", { class: "today__head" },
+      h("h2", {}, "Repaso de hoy"),
+      h("div", { class: "today__chips" },
+        h("span", { class: `chip ${hechasHoy >= objetivo ? "chip--green" : "chip--yellow"}` },
+          hechasHoy >= objetivo ? `Objetivo cumplido: ${hechasHoy}` : `Hoy: ${hechasHoy} de ${objetivo}`))),
+    h("div", { class: "today__tiles" },
+      tile("green", "Flashcards", tarjetas, tarjetas === 1 ? "tarjeta" : "tarjetas",
+        vacio ? "Aprende preguntas como tarjetas: el calendario decide cuándo vuelven."
+          : `${pendientes} para repasar${nuevas ? ` y ${nuevas} nuevas` : ""}.`,
+        h("a", { class: tarjetas ? "btn btn--small" : "btn btn--ghost btn--small", href: "#/tarjetas" }, tarjetas ? "Empezar flashcards" : "Ver flashcards")),
+      tile("pink", "Falladas", g.falladas.length, g.falladas.length === 1 ? "pregunta" : "preguntas",
+        g.falladas.length ? "Las que aciertes dejarán de aparecer." : "No tienes preguntas falladas pendientes.",
+        g.falladas.length > 0 && h("button", { class: "btn btn--ghost btn--small", type: "button", onclick: () => repasarFalladas(g.falladas, ir) }, "Repasar falladas")),
+      tile("lilac", "Test mixto", 20, "preguntas",
+        "Mezcla temas y bloques, sobre todo de lo que se te está olvidando.",
+        h("button", { class: "btn btn--ghost btn--small", type: "button", disabled: !bloques.length, onclick: mixto }, "Empezar test mixto"))),
+    !vacio && h("div", { class: "today__more" },
+      grafico7dias(prevision(estados, ahora, 7), ahora),
+      olvidos(temasMasOlvidados(bloques, estados, ahora, 3))));
+}
+
+/** Barras: cuántas tarjetas vencen cada uno de los próximos 7 días. */
+function grafico7dias(cuenta, ahora) {
+  const max = Math.max(1, ...cuenta);
+  const nombreDia = (i) => {
+    if (i === 0) return "Hoy";
+    if (i === 1) return "Mañana";
+    return new Date(ahora + i * 86400000).toLocaleDateString("es-ES", { weekday: "short" }).replace(".", "");
+  };
+  const total = cuenta.reduce((a, b) => a + b, 0);
+  return h("figure", { class: "week" },
+    h("figcaption", {}, h("b", {}, "Próximos 7 días"), h("span", { class: "label" }, `${total} tarjetas`)),
+    h("div", { class: "week__bars", role: "img",
+               "aria-label": cuenta.map((n, i) => `${nombreDia(i)}: ${n}`).join(", ") },
+      cuenta.map((n, i) => h("div", { class: "week__col", title: `${nombreDia(i)}: ${n} ${n === 1 ? "tarjeta" : "tarjetas"}` },
+        h("span", { class: "week__val" }, String(n)),
+        h("span", { class: `week__bar${i === 0 ? " is-today" : ""}`, style: `height:${n ? Math.max(4, (n / max) * 100) : 0}%` }),
+        h("span", { class: "week__day" }, nombreDia(i))))));
+}
+
+function olvidos(temas) {
+  return h("div", { class: "forget" },
+    h("b", {}, "Lo que más se te olvida"),
+    temas.length
+      ? h("ul", {}, temas.map((t) => h("li", {},
+          h("span", {}, t.tema), h("em", { class: t.recuerdo < 65 ? "is-low" : "" }, `${pct(t.recuerdo)} recordado`))))
+      : h("p", { class: "label" }, "Aún no hay datos suficientes."),
+    h("a", { class: "link", href: "#/dominio" }, "Ver el mapa de dominio"));
+}
+
+function repasarFalladas(falladas, ir) {
+  const cuantas = Math.min(falladas.length, MAX_REPASO);
+  const preguntas = barajar(falladas).slice(0, cuantas).map((k) => {
+    const [bloque, ...resto] = k.split("/");
+    return { bloque, qid: resto.join("/") };
+  });
+  crearTest({ titulo: "Repaso de falladas", modo: "practica", origen: "#/inicio", preguntas });
+  ir("/test");
 }
 
 function tarjetaBloque(r) {

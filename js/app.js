@@ -10,6 +10,10 @@
 //   #/test                → el test en curso
 //   #/resultados/<id>     → resultado de un test terminado
 //   #/reportes            → errores reportados en preguntas
+//   #/tarjetas            → flashcards: repaso de hoy y tarjetas nuevas
+//   #/tarjetas/onco       → flashcards nuevas de un bloque
+//   #/errores             → cuaderno de errores (falladas, marcadas, notas)
+//   #/dominio             → mapa de dominio por tema y estrategia MIR
 //
 // Cada vez que cambia el "#", el navegador lanza el evento "hashchange"
 // y aquí pintamos la vista que corresponde.
@@ -26,6 +30,10 @@ import * as bloque from "./views/bloque.js";
 import * as test from "./views/test.js";
 import * as resultados from "./views/resultados.js";
 import * as reportes from "./views/reportes.js";
+import * as tarjetas from "./views/tarjetas.js";
+import * as errores from "./views/errores.js";
+import * as dominio from "./views/dominio.js";
+import * as sync from "./sync.js";
 
 // Patrón de URL → vista. ":id" captura un trozo de la URL.
 const RUTAS = [
@@ -35,7 +43,15 @@ const RUTAS = [
   ["/test", test],
   ["/resultados/:id", resultados],
   ["/reportes", reportes],
+  ["/tarjetas", tarjetas],
+  ["/tarjetas/:id", tarjetas],
+  ["/errores", errores],
+  ["/dominio", dominio],
 ];
+
+// Pantallas con una sesión a medias: no se repintan solas cuando llegan
+// datos de otro dispositivo (se perdería lo que se está haciendo).
+const NO_REPINTAR = ["/test", "/tarjetas"];
 
 const raiz = document.getElementById("app");
 let limpiarVistaAnterior = null;
@@ -72,6 +88,20 @@ async function pintar() {
   }
   if (!vista) return ir("/inicio");
 
+  // Sincronización: se arranca una vez por usuario (y se para al salir)
+  if (usuario && usuarioSync !== usuario.id) {
+    pararSync();
+    usuarioSync = usuario.id;
+    pararSync = sync.arrancar(usuario.id, () => {
+      const actual = location.hash.slice(1) || "/inicio";
+      if (!NO_REPINTAR.some((r) => actual.startsWith(r))) pintar();
+    });
+  } else if (!usuario && usuarioSync) {
+    pararSync();
+    pararSync = () => {};
+    usuarioSync = null;
+  }
+
   // Las vistas con temporizadores devuelven una función para pararlos.
   if (typeof limpiarVistaAnterior === "function") limpiarVistaAnterior();
   limpiarVistaAnterior = null;
@@ -89,9 +119,24 @@ async function pintar() {
   }
 
   window.emTema?.etiquetar();
+  pintarEstadoSync();
   // Al cambiar de pantalla, arriba del todo (como en una web normal)
   window.scrollTo(0, 0);
 }
+
+let usuarioSync = null;
+let pararSync = () => {};
+
+// El texto "Sincronizado" / "Sin conexión" de la cabecera
+function pintarEstadoSync() {
+  const texto = sync.textoEstado();
+  for (const el of document.querySelectorAll(".sync-state")) {
+    el.textContent = texto || "";
+    el.dataset.estado = sync.estadoSync().estado;
+    el.hidden = !texto;
+  }
+}
+window.addEventListener("em:sync", pintarEstadoSync);
 
 window.addEventListener("hashchange", pintar);
 pintar();

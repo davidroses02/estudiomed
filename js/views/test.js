@@ -17,7 +17,8 @@
 // =====================================================================
 import { h, rico, botonTema, reloj, figuras } from "../ui.js";
 import { cargarBloque } from "../data.js";
-import { guardarTest, guardarReporte, nuevoId } from "../store.js";
+import { guardarTest, guardarReporte, nuevoId, leerProgreso, marcar, guardarNota, marcadasActivas, notaDe } from "../store.js";
+import { SEGURIDADES } from "../estudio.js";
 import { leerTest, guardarEstado, borrarTest } from "../test-state.js";
 import { claveDe } from "../metrics.js";
 import { PARTES } from "../config.js";
@@ -56,12 +57,17 @@ export async function pintar(raiz, { usuario, ir }) {
   }
 
   const esSimulacro = e.modo === "simulacro";
+  // Seguridad («Lo sé / Dudo / Ni idea») de cada pregunta. Tests empezados
+  // antes de esta función no la tienen: la creamos vacía.
+  if (!Array.isArray(e.seguridad) || e.seguridad.length !== e.preguntas.length) e.seguridad = e.preguntas.map(() => null);
+  const preguntarSeguridad = leerProgreso(usuario.id).ajustes.preguntarSeguridad;
   const pregunta = (i) => porClave.get(claveDe(e.preguntas[i].bloque, e.preguntas[i].qid));
   const volver = () => (e.origen || "#/inicio").replace(/^#/, "");
 
   // Estado "de pantalla" que no hace falta guardar
   let confirmando = false;   // se ve el cuadro "¿Terminar?"
   let reportando = false;    // se ve el formulario de reporte
+  let anotando = false;      // se ve el cuadro de nota personal
   const reportadas = new Set();
   let relojEl = null;
   let terminado = false;
@@ -80,6 +86,12 @@ export async function pintar(raiz, { usuario, ir }) {
     if (e.corregidas[i]) return;
     // En simulacro, pulsar otra vez la misma opción la desmarca (en blanco)
     cambiar(() => { e.respuestas[i] = esSimulacro && e.respuestas[i] === n ? null : n; });
+  }
+
+  function elegirSeguridad(id) {
+    const i = e.indice;
+    if (!esSimulacro && e.corregidas[i]) return;
+    cambiar(() => { e.seguridad[i] = e.seguridad[i] === id ? null : id; });
   }
 
   function comprobar() {
@@ -102,6 +114,7 @@ export async function pintar(raiz, { usuario, ir }) {
   function irA(i) {
     if (i < 0 || i >= e.preguntas.length) return;
     reportando = false;
+    anotando = false;
     confirmando = false;
     cambiar(() => { e.indice = i; });
     window.scrollTo(0, 0);
@@ -124,6 +137,7 @@ export async function pintar(raiz, { usuario, ir }) {
       .map(({ ref, i, p }) => ({
         bloque: ref.bloque, qid: ref.qid, parte: p.parte, tema: p.tema || null,
         eleccion: e.respuestas[i], correcta: p.correcta,
+        ...(e.seguridad[i] ? { seguridad: e.seguridad[i] } : {}),
       }));
     borrarTest();
     if (!items.length) return ir(volver());
@@ -233,7 +247,9 @@ export async function pintar(raiz, { usuario, ir }) {
         h("p", { class: "qtext" }, rico(p.enunciado)),
         figuras(p),
         h("div", { class: "opts", role: "group", "aria-label": "Opciones" }, opciones),
+        preguntarSeguridad && !corregida && selectorSeguridad(i),
         corregida && explicacion(p, elegida),
+        corregida && cuaderno(i),
         reportando && formularioReporte(enviarReporte, () => { reportando = false; dibujar(); }),
         confirmando && cuadroTerminar(),
         h("div", { class: "qfoot" }, izquierda, derecha),
@@ -257,6 +273,53 @@ export async function pintar(raiz, { usuario, ir }) {
       parrafos.map((t) => h("p", {}, rico(t))),
       (p.fuente || url) && h("p", { class: "src" }, "Fuente: ",
         url ? h("a", { href: url, target: "_blank", rel: "noopener noreferrer" }, p.fuente || url) : p.fuente));
+  }
+
+  // «¿Cuánta seguridad tienes?»: se marca antes de comprobar
+  function selectorSeguridad(i) {
+    const elegida = e.seguridad[i];
+    return h("fieldset", { class: "panel certainty" },
+      h("legend", {}, "¿Cuánta seguridad tienes?"),
+      h("div", { class: "certainty__opts" }, SEGURIDADES.map((s) =>
+        h("button", { type: "button", class: `certainty__btn${elegida === s.id ? " is-on" : ""}`, "data-foco": `seg-${s.id}`,
+                      "aria-pressed": String(elegida === s.id), onclick: () => elegirSeguridad(s.id) },
+          h("b", {}, s.nombre), h("small", {}, s.corto)))),
+      h("p", { class: "label" }, elegida === "duda"
+        ? "Si dudas entre dos, responder compensa: en el MIR, acertar el 50 % suma de media +0,33 por pregunta."
+        : elegida === "nidea"
+          ? "A ciegas entre cuatro, el MIR te da de media 0 puntos: lo mismo que dejarla en blanco."
+          : "Marcarlo es opcional. Sirve para ver qué sabes de verdad y qué aciertas por suerte."));
+  }
+
+  // Guardar en el cuaderno de errores y nota personal (tras corregir)
+  function cuaderno(i) {
+    const ref = e.preguntas[i];
+    const k = claveDe(ref.bloque, ref.qid);
+    const prog = leerProgreso(usuario.id);
+    const estaMarcada = marcadasActivas(prog).has(k);
+    const nota = notaDe(prog, k);
+    if (anotando) {
+      const area = h("textarea", { name: "nota", placeholder: "Por ejemplo: el medular sale de las células C, por eso no sirve la tiroglobulina." }, nota);
+      queueMicrotask(() => area.focus());
+      return h("form", { class: "panel report", onsubmit: (ev) => {
+        ev.preventDefault();
+        guardarNota(usuario.id, k, area.value);
+        anotando = false;
+        dibujar();
+      } },
+        h("label", { class: "label" }, "Tu nota: por qué fallaste o cómo recordarla", area),
+        h("div", { class: "report__actions" },
+          h("button", { class: "btn btn--small", type: "submit" }, "Guardar nota"),
+          h("button", { class: "btn btn--ghost btn--small", type: "button", onclick: () => { anotando = false; dibujar(); } }, "Cancelar")));
+    }
+    return h("div", { class: "notebook" },
+      nota && h("p", { class: "notebook__note" }, h("b", {}, "Tu nota: "), nota),
+      h("div", { class: "notebook__actions" },
+        h("button", { class: "link", type: "button", "data-foco": "marcar", "aria-pressed": String(estaMarcada),
+          onclick: () => { marcar(usuario.id, k, !estaMarcada); dibujar(); } },
+          estaMarcada ? "Quitar del cuaderno de errores" : "Guardar en el cuaderno de errores"),
+        h("button", { class: "link", type: "button", "data-foco": "nota", onclick: () => { anotando = true; dibujar(); } },
+          nota ? "Editar nota" : "Añadir una nota")));
   }
 
   function cuadroTerminar() {

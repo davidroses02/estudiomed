@@ -12,6 +12,17 @@
         "mir",
         "ekg"
       ]
+    },
+    {
+      "id": "onco",
+      "titulo": "Oncología",
+      "color": "green",
+      "descripcion": "Biología, señalización y carcinogénesis, principios del tratamiento y fármacos, toxicidad y soporte, urgencias, síndromes paraneoplásicos, cáncer hereditario y tumores de pulmón, mama, digestivos, urológicos y ginecológicos.",
+      "partes": [
+        "apuntes",
+        "examenes",
+        "mir"
+      ]
     }
   ]
 }

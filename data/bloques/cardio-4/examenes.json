@@ -631,15 +631,15 @@
    "opciones": [
     "El 75 % de los casos son asintomáticos.",
     "Los más frecuentes son los abdominales (en torno al 78 %).",
-    "La intervención está indicada cuando crecen más de 0,5 cm al año en el seguimiento.",
+    "Un crecimiento rápido en el seguimiento (1 cm o más al año) es indicación de intervención.",
     "Todo lo anterior."
    ],
    "correcta": 4,
    "explicacion": [
-    "El examen da por buenas las tres. **La mayoría (en torno al 75 %) se diagnostica de forma casual**, sin síntomas. Los **abdominales infrarrenales** son los más frecuentes. Un **crecimiento rápido** es indicación de reparación, además del diámetro. En las guías actuales, para el aneurisma abdominal ese umbral es de 1 cm al año (o más de 0,5 cm en 6 meses).",
+    "El examen da por buenas las tres. **La mayoría (en torno al 75 %) se diagnostica de forma casual**, sin síntomas. Los **abdominales infrarrenales** son los más frecuentes. Un **crecimiento rápido** es indicación de reparación, además del diámetro. En las guías actuales (ESC), para el aneurisma abdominal ese umbral es de 1 cm o más al año.",
     "**1, 2 y 3.** Cada una es cierta por separado, pero la respuesta que las recoge todas es la 4."
    ],
-   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 35"
+   "fuente": "Examen final de Enfermedades Cardiovasculares (UCO), septiembre de 2019, pregunta 35. Opción 3 actualizada al umbral de crecimiento de las guías actuales (1 cm o más al año)"
   },
   {
    "id": "ex-e19-35",

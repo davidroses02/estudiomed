@@ -1,0 +1,65 @@
+# =====================================================================
+# Publica la web en GitHub Pages en cada "git push".
+# ---------------------------------------------------------------------
+# Antes de subir los ficheros, escribe js/sync-config.js con dos
+# Secrets del repositorio (Settings → Secrets and variables → Actions):
+#   SUPABASE_URL  → https://<tu-proyecto>.supabase.co
+#   SUPABASE_KEY  → la clave PUBLICABLE (sb_publishable_…), nunca la secreta
+# Si no existen, la web se publica igual, sin sincronización.
+#
+# Para que este fichero sea el que publica: Settings → Pages →
+# Build and deployment → Source: "GitHub Actions".
+# =====================================================================
+name: Publicar web
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Escribir la configuración de sincronización
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+        run: |
+          node -e '
+            const url = (process.env.SUPABASE_URL || "").trim().replace(/\/+$/, "");
+            const clave = (process.env.SUPABASE_KEY || "").trim();
+            let rol = "";
+            try { rol = JSON.parse(Buffer.from(clave.split(".")[1] || "", "base64url").toString()).role || ""; } catch (e) {}
+            if (clave.startsWith("sb_secret_") || rol === "service_role") {
+              console.error("SUPABASE_KEY es una clave SECRETA: usa la publicable (sb_publishable_…).");
+              process.exit(1);
+            }
+            require("fs").writeFileSync("js/sync-config.js",
+              "// Generado al publicar. No lo edites.\nexport const SYNC = " + JSON.stringify({ url, clave }) + ";\n");
+            console.log(url && clave ? "Sincronización activada." : "Sin Secrets: web sin sincronización.");
+          '
+
+      - name: Quitar lo que no hace falta publicar
+        run: rm -rf .git .github supabase tests
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: despliegue
+        uses: actions/deploy-pages@v4

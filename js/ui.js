@@ -11,6 +11,7 @@
 //   → <p class="label">Hola <b>Isa</b></p>
 // =====================================================================
 import { UMBRAL_FLOJO, UMBRAL_BIEN } from "./config.js";
+import { textoEstado, estadoSync } from "./sync.js";
 
 export function h(etiqueta, props = {}, ...hijos) {
   const el = document.createElement(etiqueta);
@@ -131,19 +132,34 @@ export function botonTema() {
 }
 
 /**
- * Barra superior de las pantallas "normales".
+ * Barra superior de las pantallas "normales", con las pestañas de
+ * navegación debajo.
  *   numReportes: si > 0, aparece el enlace a Reportes
+ *   activa:      "inicio" | "repaso" | "errores" | "dominio" (pestaña resaltada)
  */
-export function cabecera(usuario, numReportes, alSalir) {
+export function cabecera(usuario, numReportes, alSalir, activa = null) {
+  // [id, enlace, texto, texto corto para el móvil]
+  const pestanas = [
+    ["inicio", "#/inicio", "Inicio", "Inicio"],
+    ["repaso", "#/tarjetas", "Flashcards", "Flashcards"],
+    ["errores", "#/errores", "Cuaderno de errores", "Errores"],
+    ["dominio", "#/dominio", "Mapa de dominio", "Dominio"],
+  ];
   return h("header", { class: "top" },
     h("div", { class: "top__in" },
       h("a", { class: "mark", href: "#/inicio" }, "Estudio", h("i", {}, "Med")),
       h("nav", { class: "user", "aria-label": "Cuenta" },
+        h("span", { class: "sync-state", role: "status", "data-estado": estadoSync().estado, hidden: !textoEstado() }, textoEstado() || ""),
         botonTema(),
         numReportes > 0 && h("a", { class: "link", href: "#/reportes" }, `Reportes (${numReportes})`),
         h("span", { class: "name" }, usuario.nombre),
         avatar(usuario),
-        h("button", { class: "link", type: "button", onclick: alSalir }, "Salir"))));
+        h("button", { class: "link", type: "button", onclick: alSalir }, "Salir"))),
+    h("nav", { class: "tabs", "aria-label": "Secciones" },
+      h("div", { class: "tabs__in" },
+        pestanas.map(([id, href, texto, corto]) =>
+          h("a", { href, class: id === activa ? "is-active" : null, "aria-current": id === activa ? "page" : null, "aria-label": texto },
+            h("span", { class: "t-long" }, texto), h("span", { class: "t-short" }, corto))))));
 }
 
 /** Circulito de la cabecera: la imagen del usuario si tiene, si no su inicial. */

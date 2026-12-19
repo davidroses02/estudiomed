@@ -23,6 +23,17 @@
         "examenes",
         "mir"
       ]
+    },
+    {
+      "id": "orl",
+      "titulo": "Otorrinolaringología",
+      "curso": "4.º",
+      "color": "blue",
+      "descripcion": "Oído, audición y vértigo, nervio facial, nariz y senos, faringe y cávum, laringe y cuello. Preguntas de los exámenes de 2016, 2024 y 2025 y del banco de preguntas.",
+      "partes": [
+        "examenes"
+      ],
+      "letras": true
     }
   ]
 }

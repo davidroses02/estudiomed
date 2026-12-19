@@ -5,6 +5,7 @@ Web de estudio para Medicina: bloques por asignatura con preguntas tipo MIR y se
 - **Fase 1:** el prototipo completo, sin bloques.
 - **Fase 2:** el primer bloque (Cardiología), con apuntes, exámenes, MIR y EKG.
 - **Bloque Oncología:** apuntes del temario (236), exámenes de años anteriores (270) y preguntas MIR de 2023 a 2026 (105), todas con la respuesta verificada.
+- **Bloque Otorrinolaringología:** 253 preguntas de los exámenes de 2016, 2024 y 2025 y del banco de preguntas, con sus 5 opciones (A–E) y la respuesta comprobada.
 - **Herramientas de estudio:** flashcards con repetición espaciada, «Repaso de hoy», seguridad al responder con estrategia MIR, cuaderno de errores, mapa de dominio por tema y sincronización entre dispositivos.
 
 ## Herramientas de estudio

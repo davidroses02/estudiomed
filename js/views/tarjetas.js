@@ -15,7 +15,7 @@
 //      poco más adelante en la misma sesión.
 // La sesión en curso se guarda en sessionStorage (sobrevive a recargar).
 // =====================================================================
-import { h, cabecera, rico, figuras, botonTema, barajar } from "../ui.js";
+import { h, cabecera, rico, figuras, botonTema, barajar, etiqueta } from "../ui.js";
 import { cargarTodos } from "../data.js";
 import { leerProgreso, guardarRepaso, guardarAjustes, marcar, marcadasActivas } from "../store.js";
 import { claveDe } from "../metrics.js";
@@ -254,7 +254,7 @@ function sesionTarjetas(raiz, { usuario, ir, bloques, porClave, sesion }) {
       h("p", { class: "qtext" }, rico(p.enunciado)),
       figuras(p),
       conOpciones && h("ol", { class: "fc-opts" }, p.opciones.map((t, i) =>
-        h("li", { class: volteada && i + 1 === p.correcta ? "is-ok" : null }, h("span", { class: "n" }, String(i + 1)), h("span", {}, rico(t))))));
+        h("li", { class: volteada && i + 1 === p.correcta ? "is-ok" : null }, h("span", { class: "n" }, etiqueta(p, i + 1)), h("span", {}, rico(t))))));
 
     const reverso = volteada && h("div", { class: "fc-back", "aria-live": "polite" },
       h("p", { class: "fc-label" }, "Respuesta"),

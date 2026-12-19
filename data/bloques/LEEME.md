@@ -43,6 +43,7 @@ data/bloques/
 | `color` | no | Uno de estos: `pink`, `blue`, `green`, `yellow`, `lilac`, `peach`. |
 | `descripcion` | no | Una línea con los temas que entran. |
 | `partes` | sí | Las partes que existen. Hay que poner solo las que tengan fichero. |
+| `letras` | no | `true` para mostrar las opciones como A, B, C, D, E (como en los exámenes de la facultad) en lugar de 1, 2, 3, 4. |
 
 ## Fichero de una parte (por ejemplo `apuntes.json`)
 
@@ -53,7 +54,7 @@ Mira `_plantilla/apuntes.json`. Cada pregunta tiene estos campos:
 | `id` | sí | Único dentro del bloque, por ejemplo `ap-001`, `ex-001` o `ac-001`. **No lo cambies nunca**: es lo que relaciona la pregunta con el progreso de Isa. |
 | `tema` | no | Sirve para la métrica «Dónde fallas más». Escríbelo siempre igual: `Arritmias` y `arritmias` cuentan como temas distintos. |
 | `enunciado` | sí | El caso clínico. Admite `**negrita**` y `*cursiva*`. |
-| `opciones` | sí | Una lista con las 4 opciones, como en el MIR actual. |
+| `opciones` | sí | Una lista con las opciones: 4 como en el MIR actual, o 5 si el examen original las tenía. |
 | `correcta` | sí | El número de la opción correcta, **empezando en 1** (1, 2, 3 o 4). |
 | `explicacion` | no | Un texto o una lista de párrafos. |
 | `fuente` | no | De dónde sale la pregunta. |

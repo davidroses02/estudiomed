@@ -1,7 +1,7 @@
 // =====================================================================
 // views/resultados.js — resultado de un test terminado
 // =====================================================================
-import { h, cabecera, pct, pct1, duracion, filaPorcentaje, rico, figuras } from "../ui.js";
+import { h, cabecera, pct, pct1, duracion, filaPorcentaje, rico, figuras, etiqueta } from "../ui.js";
 import { cargarBloque } from "../data.js";
 import { leerProgreso } from "../store.js";
 import { puntuar, agrupar, todosLosItems, claveDe, diaLocal } from "../metrics.js";
@@ -144,14 +144,14 @@ function seguridad(items) {
 function filaRevisar(it, p) {
   const resumen = p ? p.enunciado.replace(/\*/g, "") : "Pregunta que ya no existe";
   const corto = resumen.length > 110 ? resumen.slice(0, 107).trimEnd() + "…" : resumen;
-  const que = it.eleccion == null ? `en blanco, era la ${it.correcta}` : `elegiste la ${it.eleccion}, era la ${it.correcta}`;
+  const que = it.eleccion == null ? `en blanco, era la ${etiqueta(p, it.correcta)}` : `elegiste la ${etiqueta(p, it.eleccion)}, era la ${etiqueta(p, it.correcta)}`;
 
   // h() se encarga de "aplanar" las listas de hijos (la explicación es una lista)
   const detalle = h("div", { class: "detail", hidden: true }, p && [
     h("p", {}, rico(p.enunciado)),
     figuras(p),
-    h("p", {}, h("b", {}, `Correcta (${p.correcta}): `), rico(p.opciones[p.correcta - 1])),
-    it.eleccion != null && h("p", {}, h("b", {}, `Tu respuesta (${it.eleccion}): `), rico(p.opciones[it.eleccion - 1] ?? "")),
+    h("p", {}, h("b", {}, `Correcta (${etiqueta(p, p.correcta)}): `), rico(p.opciones[p.correcta - 1])),
+    it.eleccion != null && h("p", {}, h("b", {}, `Tu respuesta (${etiqueta(p, it.eleccion)}): `), rico(p.opciones[it.eleccion - 1] ?? "")),
     (Array.isArray(p.explicacion) ? p.explicacion : [p.explicacion]).filter(Boolean).map((t) => h("p", { class: "label" }, rico(t))),
   ]);
   const boton = h("button", { class: "link", type: "button", "aria-expanded": "false", disabled: !p, onclick: () => {

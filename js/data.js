@@ -59,7 +59,7 @@ export async function cargarBloque(id) {
         return [];
       }
       return (datos.preguntas || [])
-        .map((p) => ({ ...p, parte, bloque: id }))
+        .map((p) => ({ ...p, parte, bloque: id, letras: Boolean(bloque.letras) }))
         .filter((p) => esValida(p, `${id}/${parte}`));
     })
   );

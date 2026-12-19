@@ -15,9 +15,9 @@
 // Simulacro: marca (o deja en blanco) y avanza; corrige todo al final.
 //            Si se acaba el tiempo, termina solo.
 // =====================================================================
-import { h, rico, botonTema, reloj, figuras } from "../ui.js";
+import { h, etiqueta, rico, botonTema, reloj, figuras } from "../ui.js";
 import { cargarBloque } from "../data.js";
-import { guardarTest, guardarReporte, nuevoId, leerProgreso, marcar, guardarNota, marcadasActivas, notaDe } from "../store.js";
+import { guardarTest, guardarReporte, nuevoId, leerProgreso, marcar as guardarEnCuaderno, guardarNota, marcadasActivas, notaDe } from "../store.js";
 import { SEGURIDADES } from "../estudio.js";
 import { leerTest, guardarEstado, borrarTest } from "../test-state.js";
 import { claveDe } from "../metrics.js";
@@ -199,8 +199,8 @@ export async function pintar(raiz, { usuario, ir }) {
       } else if (n === elegida) clase += " sel";
       return h("button", { class: clase, type: "button", disabled: corregida, "data-foco": `opt${n}`,
                            "aria-pressed": String(n === elegida), onclick: () => marcar(n) },
-        h("span", { class: "n", "aria-hidden": "true" }, String(n)),
-        h("span", {}, h("span", { class: "sr-only" }, `Opción ${n}: `), h("span", { class: "txt" }, rico(texto))),
+        h("span", { class: "n", "aria-hidden": "true" }, etiqueta(p, n)),
+        h("span", {}, h("span", { class: "sr-only" }, `Opción ${etiqueta(p, n)}: `), h("span", { class: "txt" }, rico(texto))),
         porque ? h("span", { class: "why" }, porque) : h("span"));
     });
 
@@ -263,8 +263,9 @@ export async function pintar(raiz, { usuario, ir }) {
 
   function explicacion(p, elegida) {
     const acierto = elegida === p.correcta;
-    const titulo = elegida == null ? `La correcta es la ${p.correcta}`
-      : acierto ? `Correcto: es la ${p.correcta}` : `Es la ${p.correcta}, no la ${elegida}`;
+    const [c, el] = [etiqueta(p, p.correcta), etiqueta(p, elegida)];
+    const titulo = elegida == null ? `La correcta es la ${c}`
+      : acierto ? `Correcto: es la ${c}` : `Es la ${c}, no la ${el}`;
     const parrafos = Array.isArray(p.explicacion) ? p.explicacion : p.explicacion ? [p.explicacion] : [];
     // Solo enlazamos URLs http(s): así un "javascript:..." en el JSON no se ejecutaría
     const url = typeof p.url === "string" && /^https?:\/\//.test(p.url) ? p.url : null;
@@ -316,7 +317,7 @@ export async function pintar(raiz, { usuario, ir }) {
       nota && h("p", { class: "notebook__note" }, h("b", {}, "Tu nota: "), nota),
       h("div", { class: "notebook__actions" },
         h("button", { class: "link", type: "button", "data-foco": "marcar", "aria-pressed": String(estaMarcada),
-          onclick: () => { marcar(usuario.id, k, !estaMarcada); dibujar(); } },
+          onclick: () => { guardarEnCuaderno(usuario.id, k, !estaMarcada); dibujar(); } },
           estaMarcada ? "Quitar del cuaderno de errores" : "Guardar en el cuaderno de errores"),
         h("button", { class: "link", type: "button", "data-foco": "nota", onclick: () => { anotando = true; dibujar(); } },
           nota ? "Editar nota" : "Añadir una nota")));
@@ -365,11 +366,16 @@ export async function pintar(raiz, { usuario, ir }) {
     }
   }
 
-  // Atajos de teclado: 1-4 marcan, Enter = acción principal, ← → en simulacro
+  // Atajos de teclado: 1-5 (o a-e en los bloques con letras) marcan,
+  // Enter = acción principal, ← → en simulacro
   function teclado(ev) {
     if (ev.target.closest("textarea, input")) return;
-    if (/^[1-9]$/.test(ev.key) && Number(ev.key) <= pregunta(e.indice).opciones.length) {
+    const p = pregunta(e.indice);
+    const letra = p.letras && /^[a-h]$/i.test(ev.key) && !ev.ctrlKey && !ev.metaKey ? ev.key.toLowerCase().charCodeAt(0) - 96 : null;
+    if (/^[1-9]$/.test(ev.key) && Number(ev.key) <= p.opciones.length) {
       marcar(Number(ev.key));
+    } else if (letra && letra <= p.opciones.length) {
+      marcar(letra);
     } else if (ev.key === "Enter" && !ev.target.closest("button, a")) {
       raiz.querySelector('[data-foco="principal"]:not(:disabled)')?.click();
     } else if (esSimulacro && ev.key === "ArrowRight" && !ev.target.closest("button")) {

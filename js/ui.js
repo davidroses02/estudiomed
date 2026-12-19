@@ -184,3 +184,12 @@ export function barajar(lista) {
 
 /** "cardiología" → "Cardiología" */
 export const capital = (s) => (s ? s[0].toUpperCase() + s.slice(1) : s);
+
+/**
+ * Cómo se llama la opción n (1, 2, 3…) de una pregunta: «A», «B»… en los
+ * bloques con "letras": true en index.json (exámenes con opciones a-e),
+ * y «1», «2»… en el resto.
+ */
+export function etiqueta(p, n) {
+  return p && p.letras ? "ABCDEFGH"[n - 1] || String(n) : String(n);
+}
